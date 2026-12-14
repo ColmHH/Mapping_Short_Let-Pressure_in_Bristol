@@ -1,0 +1,3207 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='884c54c7680717e60e1864d3a7c0f48e05bc311bf51442bde5d256848fcab8c4' _.fcp.WorkbookFingerprinting.true...creator-author-id='884c54c7680717e60e1864d3a7c0f48e05bc311bf51442bde5d256848fcab8c4' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='884c54c7680717e60e1864d3a7c0f48e05bc311bf51442bde5d256848fcab8c4' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='884c54c7680717e60e1864d3a7c0f48e05bc311bf51442bde5d256848fcab8c4' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <Layers />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SpatialFileLayer />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+        <calculation class='tableau' formula='3' />
+        <members>
+          <member value='3' />
+          <member value='5' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='listings_dashboard' inline='true' name='federated.0075rq5017tufn175jpo70hc47pj' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='listings_dashboard' name='textscan.1a1rm5n0jjzckv1don8q108z25g3'>
+            <connection class='textscan' directory='C:/Users/chheb/OneDrive/Documents/Programming/Mapping_Short_Let-Pressure_in_Bristol/data/tableau' filename='listings_dashboard.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1a1rm5n0jjzckv1don8q108z25g3' name='listings_dashboard.csv' table='[listings_dashboard#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+            <column datatype='string' name='neighbourhood_cleansed' ordinal='0' />
+            <column datatype='string' name='room_type' ordinal='1' />
+            <column datatype='boolean' name='is_entire_home' ordinal='2' />
+            <column datatype='boolean' name='is_operator' ordinal='3' />
+            <column datatype='integer' name='calculated_host_listings_count' ordinal='4' />
+            <column datatype='integer' name='availability_365' ordinal='5' />
+            <column datatype='real' name='review_scores_rating' ordinal='6' />
+            <column datatype='integer' name='number_of_reviews' ordinal='7' />
+            <column datatype='integer' name='accommodates' ordinal='8' />
+            <column datatype='boolean' name='from_previous_scrape' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;£&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>neighbourhood_cleansed</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[neighbourhood_cleansed]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>neighbourhood_cleansed</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>room_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[room_type]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>room_type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_entire_home</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_entire_home]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>is_entire_home</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_operator</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_operator]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>is_operator</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>calculated_host_listings_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[calculated_host_listings_count]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>calculated_host_listings_count</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>availability_365</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[availability_365]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>availability_365</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_scores_rating</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[review_scores_rating]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>review_scores_rating</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>number_of_reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[number_of_reviews]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>number_of_reviews</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>accommodates</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[accommodates]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>accommodates</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>from_previous_scrape</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[from_previous_scrape]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>from_previous_scrape</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='II' datatype='table' name='[__tableau_internal_object_id__].[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]' role='measure' type='quantitative' />
+      <column caption='Accommodates' datatype='integer' name='[accommodates]' role='measure' type='quantitative' />
+      <column caption='Availability 365' datatype='integer' name='[availability_365]' role='measure' type='quantitative' />
+      <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+      <column caption='From Previous Scrape' datatype='boolean' name='[from_previous_scrape]' role='dimension' type='nominal' />
+      <column caption='Is Entire Home' datatype='boolean' name='[is_entire_home]' role='dimension' type='nominal' />
+      <column caption='Is Operator' datatype='boolean' name='[is_operator]' role='dimension' type='nominal' />
+      <column caption='Neighbourhood Cleansed' datatype='string' name='[neighbourhood_cleansed]' role='dimension' type='nominal' />
+      <column caption='Number Of Reviews' datatype='integer' name='[number_of_reviews]' role='measure' type='quantitative' />
+      <column caption='Review Scores Rating' datatype='real' name='[review_scores_rating]' role='measure' type='quantitative' />
+      <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_GB' class='hyper' dbname='C:/Users/chheb/AppData/Local/Temp/TableauTemp/#TableauTemp_0r22jis0nsqn2q17vtgb207ajvj5.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 02:11:58 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>neighbourhood_cleansed</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[neighbourhood_cleansed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>neighbourhood_cleansed</remote-alias>
+              <ordinal>0</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>34</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>room_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[room_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>room_type</remote-alias>
+              <ordinal>1</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_entire_home</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_entire_home]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_entire_home</remote-alias>
+              <ordinal>2</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_operator</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_operator]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_operator</remote-alias>
+              <ordinal>3</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>calculated_host_listings_count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[calculated_host_listings_count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>calculated_host_listings_count</remote-alias>
+              <ordinal>4</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>availability_365</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[availability_365]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>availability_365</remote-alias>
+              <ordinal>5</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>365</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_scores_rating</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[review_scores_rating]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>review_scores_rating</remote-alias>
+              <ordinal>6</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>103</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>number_of_reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[number_of_reviews]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>number_of_reviews</remote-alias>
+              <ordinal>7</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>292</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>accommodates</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[accommodates]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>accommodates</remote-alias>
+              <ordinal>8</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>from_previous_scrape</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[from_previous_scrape]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>from_previous_scrape</remote-alias>
+              <ordinal>9</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_B829E1F714BE42589F787537BED30359]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Kingdom&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='II' id='listings_dashboard.csv_B829E1F714BE42589F787537BED30359'>
+            <properties context=''>
+              <relation connection='textscan.1a1rm5n0jjzckv1don8q108z25g3' name='listings_dashboard.csv' table='[listings_dashboard#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+                  <column datatype='string' name='neighbourhood_cleansed' ordinal='0' />
+                  <column datatype='string' name='room_type' ordinal='1' />
+                  <column datatype='boolean' name='is_entire_home' ordinal='2' />
+                  <column datatype='boolean' name='is_operator' ordinal='3' />
+                  <column datatype='integer' name='calculated_host_listings_count' ordinal='4' />
+                  <column datatype='integer' name='availability_365' ordinal='5' />
+                  <column datatype='real' name='review_scores_rating' ordinal='6' />
+                  <column datatype='integer' name='number_of_reviews' ordinal='7' />
+                  <column datatype='integer' name='accommodates' ordinal='8' />
+                  <column datatype='boolean' name='from_previous_scrape' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='listings_dashboard.csv+ (Multiple Connections)' inline='true' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='listings_dashboard' name='textscan.0oylwgy1y2pk7t1dexlhp1fc2ss0'>
+            <connection class='textscan' directory='C:/Users/chheb/OneDrive/Documents/Programming/Mapping_Short_Let-Pressure_in_Bristol/data/tableau' filename='listings_dashboard.csv' password='' server='' />
+          </named-connection>
+          <named-connection caption='neighbourhoods' name='ogrdirect.07dadzl1nabjci1gjhvcf0z0iobl'>
+            <connection class='ogrdirect' directory='C:/Users/chheb/OneDrive/Documents/Programming/Mapping_Short_Let-Pressure_in_Bristol/data/tableau' filename='neighbourhoods.geojson' password='' server='' tablename='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.0oylwgy1y2pk7t1dexlhp1fc2ss0' name='listings_dashboard.csv' table='[listings_dashboard#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+              <column datatype='string' name='neighbourhood_cleansed' ordinal='0' />
+              <column datatype='string' name='room_type' ordinal='1' />
+              <column datatype='boolean' name='is_entire_home' ordinal='2' />
+              <column datatype='boolean' name='is_operator' ordinal='3' />
+              <column datatype='integer' name='calculated_host_listings_count' ordinal='4' />
+              <column datatype='integer' name='availability_365' ordinal='5' />
+              <column datatype='real' name='review_scores_rating' ordinal='6' />
+              <column datatype='integer' name='number_of_reviews' ordinal='7' />
+              <column datatype='integer' name='accommodates' ordinal='8' />
+              <column datatype='boolean' name='from_previous_scrape' ordinal='9' />
+            </columns>
+          </relation>
+          <relation connection='ogrdirect.07dadzl1nabjci1gjhvcf0z0iobl' name='neighbourhoods.geojson' table='[neighbourhoods.geojson]' type='table'>
+            <columns>
+              <column datatype='string' name='neighbourhood' ordinal='0' />
+              <column datatype='string' name='neighbourhood_group' ordinal='1' />
+              <column datatype='spatial' name='Geometry' ordinal='2' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;£&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>neighbourhood_cleansed</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[neighbourhood_cleansed]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>neighbourhood_cleansed</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>room_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[room_type]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>room_type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_entire_home</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_entire_home]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>is_entire_home</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_operator</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_operator]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>is_operator</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>calculated_host_listings_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[calculated_host_listings_count]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>calculated_host_listings_count</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>availability_365</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[availability_365]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>availability_365</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_scores_rating</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[review_scores_rating]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>review_scores_rating</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>number_of_reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[number_of_reviews]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>number_of_reviews</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>accommodates</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[accommodates]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>accommodates</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>from_previous_scrape</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[from_previous_scrape]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>from_previous_scrape</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>neighbourhood</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[neighbourhood]</local-name>
+            <parent-name>[neighbourhoods.geojson]</parent-name>
+            <remote-alias>neighbourhood</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>neighbourhood_group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[neighbourhood_group]</local-name>
+            <parent-name>[neighbourhoods.geojson]</parent-name>
+            <remote-alias>neighbourhood_group</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Geometry</remote-name>
+            <remote-type>8</remote-type>
+            <local-name>[Geometry]</local-name>
+            <parent-name>[neighbourhoods.geojson]</parent-name>
+            <remote-alias>Geometry</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>spatial</local-type>
+            <aggregation>Collect</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+      </column>
+      <column caption='Operator share' datatype='real' default-format='p0%' name='[Calculation_0404345807257602]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG(INT([Calculation_0404345807163393]))' />
+      </column>
+      <column caption='Operator share (30+ listings)' datatype='real' default-format='p0%' name='[Calculation_0404345812377603]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF COUNT([accommodates]) &gt;= 30 THEN [Calculation_0404345807257602] END' />
+      </column>
+      <column caption='Small area' datatype='boolean' name='[Calculation_0404345818808324]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='COUNT([accommodates]) &lt; 30' />
+      </column>
+      <column caption='Host type' datatype='string' name='[Calculation_0404345840087045]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Calculation_0404345807163393] THEN &quot;Operator&quot; ELSE &quot;Casual&quot; END' />
+      </column>
+      <column caption='operator listings' datatype='integer' name='[Calculation_0404345851510793]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(INT([Calculation_0404345807163393]))' />
+      </column>
+      <column caption='listings_dashboard.csv' datatype='table' name='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' role='measure' type='quantitative' />
+      <column caption='neighbourhoods.geojson' datatype='table' name='[__tableau_internal_object_id__].[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]' role='measure' type='quantitative' />
+      <column caption='Accommodates' datatype='integer' name='[accommodates]' role='measure' type='quantitative' />
+      <column caption='Availability 365' datatype='integer' name='[availability_365]' role='measure' type='quantitative' />
+      <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+      <column caption='From Previous Scrape' datatype='boolean' name='[from_previous_scrape]' role='dimension' type='nominal' />
+      <column caption='Is Entire Home' datatype='boolean' name='[is_entire_home]' role='dimension' type='nominal' />
+      <column caption='Is Operator' datatype='boolean' name='[is_operator]' role='dimension' type='nominal' />
+      <column caption='Neighbourhood' datatype='string' name='[neighbourhood]' role='dimension' type='nominal' />
+      <column caption='Neighbourhood Cleansed' datatype='string' name='[neighbourhood_cleansed]' role='dimension' type='nominal' />
+      <column caption='Neighbourhood Group' datatype='string' name='[neighbourhood_group]' role='dimension' type='nominal' />
+      <column caption='Number Of Reviews' datatype='integer' name='[number_of_reviews]' role='measure' type='quantitative' />
+      <column caption='Review Scores Rating' datatype='real' name='[review_scores_rating]' role='measure' type='quantitative' />
+      <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+      <column-instance column='[Calculation_0404345840087045]' derivation='None' name='[none:Calculation_0404345840087045:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_GB' class='hyper' dbname='C:/Users/chheb/AppData/Local/Temp/TableauTemp/#TableauTemp_0nlkcrn0bu8wyu14h07my19l61v2.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 02:12:23 PM' username='tableau_internal_user'>
+          <relation type='collection'>
+            <relation name='listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689' table='[Extract].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' type='table' />
+            <relation name='neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F' table='[Extract].[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]' type='table' />
+          </relation>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>neighbourhood_cleansed</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[neighbourhood_cleansed]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>neighbourhood_cleansed</remote-alias>
+              <ordinal>0</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>34</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>room_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[room_type]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>room_type</remote-alias>
+              <ordinal>1</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_entire_home</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_entire_home]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>is_entire_home</remote-alias>
+              <ordinal>2</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_operator</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_operator]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>is_operator</remote-alias>
+              <ordinal>3</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>calculated_host_listings_count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[calculated_host_listings_count]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>calculated_host_listings_count</remote-alias>
+              <ordinal>4</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>availability_365</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[availability_365]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>availability_365</remote-alias>
+              <ordinal>5</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>365</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_scores_rating</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[review_scores_rating]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>review_scores_rating</remote-alias>
+              <ordinal>6</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>103</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>number_of_reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[number_of_reviews]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>number_of_reviews</remote-alias>
+              <ordinal>7</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>292</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>accommodates</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[accommodates]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>accommodates</remote-alias>
+              <ordinal>8</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>from_previous_scrape</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[from_previous_scrape]</local-name>
+              <parent-name>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</parent-name>
+              <remote-alias>from_previous_scrape</remote-alias>
+              <ordinal>9</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>neighbourhood</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[neighbourhood]</local-name>
+              <parent-name>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</parent-name>
+              <remote-alias>neighbourhood</remote-alias>
+              <ordinal>10</ordinal>
+              <family>neighbourhoods.geojson</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>34</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>neighbourhood_group</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[neighbourhood_group]</local-name>
+              <parent-name>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</parent-name>
+              <remote-alias>neighbourhood_group</remote-alias>
+              <ordinal>11</ordinal>
+              <family>neighbourhoods.geojson</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Geometry</remote-name>
+              <remote-type>128</remote-type>
+              <local-name>[Geometry]</local-name>
+              <parent-name>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</parent-name>
+              <remote-alias>Geometry</remote-alias>
+              <ordinal>12</ordinal>
+              <family>neighbourhoods.geojson</family>
+              <local-type>spatial</local-type>
+              <aggregation>Collect</aggregation>
+              <approx-count>34</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_0404345840087045:nk]' type='palette'>
+            <map to='#b07aa1'>
+              <bucket>&quot;Operator&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Casual&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Kingdom&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+          <calculation class='tableau' formula='3' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='listings_dashboard.csv' id='listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689'>
+            <properties context=''>
+              <relation connection='textscan.0oylwgy1y2pk7t1dexlhp1fc2ss0' name='listings_dashboard.csv' table='[listings_dashboard#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+                  <column datatype='string' name='neighbourhood_cleansed' ordinal='0' />
+                  <column datatype='string' name='room_type' ordinal='1' />
+                  <column datatype='boolean' name='is_entire_home' ordinal='2' />
+                  <column datatype='boolean' name='is_operator' ordinal='3' />
+                  <column datatype='integer' name='calculated_host_listings_count' ordinal='4' />
+                  <column datatype='integer' name='availability_365' ordinal='5' />
+                  <column datatype='real' name='review_scores_rating' ordinal='6' />
+                  <column datatype='integer' name='number_of_reviews' ordinal='7' />
+                  <column datatype='integer' name='accommodates' ordinal='8' />
+                  <column datatype='boolean' name='from_previous_scrape' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689' table='[Extract].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' type='table' />
+            </properties>
+          </object>
+          <object caption='neighbourhoods.geojson' id='neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F'>
+            <properties context=''>
+              <relation connection='ogrdirect.07dadzl1nabjci1gjhvcf0z0iobl' name='neighbourhoods.geojson' table='[neighbourhoods.geojson]' type='table'>
+                <columns>
+                  <column datatype='string' name='neighbourhood' ordinal='0' />
+                  <column datatype='string' name='neighbourhood_group' ordinal='1' />
+                  <column datatype='spatial' name='Geometry' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F' table='[Extract].[neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[neighbourhood_cleansed]' />
+              <expression op='[neighbourhood]' />
+            </expression>
+            <first-end-point object-id='listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689' />
+            <second-end-point object-id='neighbourhoods.geojson_1BC27B5D6F054855B10097473B80BE4F' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+    <datasource caption='listings_dashboard (2)' inline='true' name='federated.0coi7kh12flskp11azmte16o2ost' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='listings_dashboard' name='textscan.127ctz91xe4mx51258j060bjl1r5'>
+            <connection class='textscan' directory='C:/Users/chheb/OneDrive/Documents/Programming/Mapping_Short_Let-Pressure_in_Bristol/data/tableau' filename='listings_dashboard.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.127ctz91xe4mx51258j060bjl1r5' name='listings_dashboard.csv' table='[listings_dashboard#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+            <column datatype='string' name='neighbourhood_cleansed' ordinal='0' />
+            <column datatype='string' name='room_type' ordinal='1' />
+            <column datatype='boolean' name='is_entire_home' ordinal='2' />
+            <column datatype='boolean' name='is_operator' ordinal='3' />
+            <column datatype='integer' name='calculated_host_listings_count' ordinal='4' />
+            <column datatype='integer' name='availability_365' ordinal='5' />
+            <column datatype='real' name='review_scores_rating' ordinal='6' />
+            <column datatype='integer' name='number_of_reviews' ordinal='7' />
+            <column datatype='integer' name='accommodates' ordinal='8' />
+            <column datatype='boolean' name='from_previous_scrape' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;£&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>neighbourhood_cleansed</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[neighbourhood_cleansed]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>neighbourhood_cleansed</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>room_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[room_type]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>room_type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_entire_home</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_entire_home]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>is_entire_home</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_operator</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_operator]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>is_operator</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>calculated_host_listings_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[calculated_host_listings_count]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>calculated_host_listings_count</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>availability_365</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[availability_365]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>availability_365</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_scores_rating</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[review_scores_rating]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>review_scores_rating</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>number_of_reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[number_of_reviews]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>number_of_reviews</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>accommodates</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[accommodates]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>accommodates</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>from_previous_scrape</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[from_previous_scrape]</local-name>
+            <parent-name>[listings_dashboard.csv]</parent-name>
+            <remote-alias>from_previous_scrape</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Operator (selected threshold' datatype='boolean' name='[Calculation_0404345844727815]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+      </column>
+      <column caption='Host type' datatype='real' name='[Calculation_0404345844899848]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Operator (selected threshold)] THEN &quot;Operator&quot; ELSE &quot;Casual&quot; END' />
+      </column>
+      <column caption='II.csv' datatype='table' name='[__tableau_internal_object_id__].[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]' role='measure' type='quantitative' />
+      <column caption='Accommodates' datatype='integer' name='[accommodates]' role='measure' type='quantitative' />
+      <column caption='Availability 365' datatype='integer' name='[availability_365]' role='measure' type='quantitative' />
+      <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+      <column caption='From Previous Scrape' datatype='boolean' name='[from_previous_scrape]' role='dimension' type='nominal' />
+      <column caption='Is Entire Home' datatype='boolean' name='[is_entire_home]' role='dimension' type='nominal' />
+      <column caption='Is Operator' datatype='boolean' name='[is_operator]' role='dimension' type='nominal' />
+      <column caption='Neighbourhood Cleansed' datatype='string' name='[neighbourhood_cleansed]' role='dimension' type='nominal' />
+      <column caption='Number Of Reviews' datatype='integer' name='[number_of_reviews]' role='measure' type='quantitative' />
+      <column caption='Review Scores Rating' datatype='real' name='[review_scores_rating]' role='measure' type='quantitative' />
+      <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_GB' class='hyper' dbname='C:/Users/chheb/AppData/Local/Temp/TableauTemp/#TableauTemp_1pgekz40iywsaj19moadv00iwj0u.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 02:13:10 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>neighbourhood_cleansed</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[neighbourhood_cleansed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>neighbourhood_cleansed</remote-alias>
+              <ordinal>0</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>34</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>room_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[room_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>room_type</remote-alias>
+              <ordinal>1</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_entire_home</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_entire_home]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_entire_home</remote-alias>
+              <ordinal>2</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_operator</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_operator]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_operator</remote-alias>
+              <ordinal>3</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>calculated_host_listings_count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[calculated_host_listings_count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>calculated_host_listings_count</remote-alias>
+              <ordinal>4</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>availability_365</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[availability_365]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>availability_365</remote-alias>
+              <ordinal>5</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>365</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_scores_rating</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[review_scores_rating]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>review_scores_rating</remote-alias>
+              <ordinal>6</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>103</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>number_of_reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[number_of_reviews]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>number_of_reviews</remote-alias>
+              <ordinal>7</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>292</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>accommodates</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[accommodates]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>accommodates</remote-alias>
+              <ordinal>8</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>from_previous_scrape</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[from_previous_scrape]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>from_previous_scrape</remote-alias>
+              <ordinal>9</ordinal>
+              <family>listings_dashboard.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Kingdom&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+          <calculation class='tableau' formula='3' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='II.csv' id='listings_dashboard.csv_8EFA6693AF214A09AB7ABB2617472BD8'>
+            <properties context=''>
+              <relation connection='textscan.127ctz91xe4mx51258j060bjl1r5' name='listings_dashboard.csv' table='[listings_dashboard#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+                  <column datatype='string' name='neighbourhood_cleansed' ordinal='0' />
+                  <column datatype='string' name='room_type' ordinal='1' />
+                  <column datatype='boolean' name='is_entire_home' ordinal='2' />
+                  <column datatype='boolean' name='is_operator' ordinal='3' />
+                  <column datatype='integer' name='calculated_host_listings_count' ordinal='4' />
+                  <column datatype='integer' name='availability_365' ordinal='5' />
+                  <column datatype='real' name='review_scores_rating' ordinal='6' />
+                  <column datatype='integer' name='number_of_reviews' ordinal='7' />
+                  <column datatype='integer' name='accommodates' ordinal='8' />
+                  <column datatype='boolean' name='from_previous_scrape' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='model_coefficients' inline='true' name='federated.1hacibl0lqu5o710jig960zrssx2' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='model_coefficients' name='textscan.0hcd7380lyah9m1cfr9ec0jd6elj'>
+            <connection class='textscan' directory='C:/Users/chheb/OneDrive/Documents/Programming/Mapping_Short_Let-Pressure_in_Bristol/data/tableau' filename='model_coefficients.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0hcd7380lyah9m1cfr9ec0jd6elj' name='model_coefficients.csv' table='[model_coefficients#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+            <column datatype='string' name='feature' ordinal='0' />
+            <column datatype='real' name='coefficient' ordinal='1' />
+            <column datatype='real' name='odds_ratio' ordinal='2' />
+            <column datatype='string' name='direction' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[model_coefficients.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;£&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>feature</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[feature]</local-name>
+            <parent-name>[model_coefficients.csv]</parent-name>
+            <remote-alias>feature</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>coefficient</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[coefficient]</local-name>
+            <parent-name>[model_coefficients.csv]</parent-name>
+            <remote-alias>coefficient</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>odds_ratio</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[odds_ratio]</local-name>
+            <parent-name>[model_coefficients.csv]</parent-name>
+            <remote-alias>odds_ratio</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>direction</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[direction]</local-name>
+            <parent-name>[model_coefficients.csv]</parent-name>
+            <remote-alias>direction</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='model_coefficients.csv' datatype='table' name='[__tableau_internal_object_id__].[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]' role='measure' type='quantitative' />
+      <column caption='Coefficient' datatype='real' name='[coefficient]' role='measure' type='quantitative' />
+      <column caption='Direction' datatype='string' name='[direction]' role='dimension' type='nominal' />
+      <column caption='Feature' datatype='string' name='[feature]' role='dimension' type='nominal' />
+      <column caption='Odds Ratio' datatype='real' name='[odds_ratio]' role='measure' type='quantitative' />
+      <column-instance column='[direction]' derivation='None' name='[none:direction:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_GB' class='hyper' dbname='C:/Users/chheb/AppData/Local/Temp/TableauTemp/#TableauTemp_1oossah1rkzkvu14y23w20cn9uvu.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 02:33:26 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>feature</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[feature]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>feature</remote-alias>
+              <ordinal>0</ordinal>
+              <family>model_coefficients.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>coefficient</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[coefficient]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>coefficient</remote-alias>
+              <ordinal>1</ordinal>
+              <family>model_coefficients.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>odds_ratio</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[odds_ratio]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>odds_ratio</remote-alias>
+              <ordinal>2</ordinal>
+              <family>model_coefficients.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>direction</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[direction]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>direction</remote-alias>
+              <ordinal>3</ordinal>
+              <family>model_coefficients.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:direction:nk]' type='palette'>
+            <map to='#b07aa1'>
+              <bucket>&quot;Towards operator&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Towards casual&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Kingdom&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='model_coefficients.csv' id='model_coefficients.csv_7B13F633CA2643FE9DD4504E90B589B3'>
+            <properties context=''>
+              <relation connection='textscan.0hcd7380lyah9m1cfr9ec0jd6elj' name='model_coefficients.csv' table='[model_coefficients#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_GB' separator=','>
+                  <column datatype='string' name='feature' ordinal='0' />
+                  <column datatype='real' name='coefficient' ordinal='1' />
+                  <column datatype='real' name='odds_ratio' ordinal='2' />
+                  <column datatype='string' name='direction' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <shared-views>
+    <shared-view name='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+      <datasources>
+        <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+        <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+        <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]'>
+        <groupfilter function='level-members' level='[none:room_type:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Availiability'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Difference in availiability</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+              <calculation class='tableau' formula='3' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+            </column>
+            <column caption='Host type' datatype='string' name='[Calculation_0404345840087045]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_0404345807163393] THEN &quot;Operator&quot; ELSE &quot;Casual&quot; END' />
+            </column>
+            <column caption='Availability 365' datatype='integer' name='[availability_365]' role='measure' type='quantitative' />
+            <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+            <column-instance column='[availability_365]' derivation='Median' name='[med:availability_365:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0404345840087045]' derivation='None' name='[none:Calculation_0404345840087045:nk]' pivot='key' type='nominal' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:availability_365:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:availability_365:qk]' field-type='quantitative' max='503.03606557377049' min='109.63606557377048' range-type='fixed' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:availability_365:qk]' scope='rows' value='Median Availability' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' value='359' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' />
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:availability_365:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='wrap' value='on' />
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='size' value='1.1974033117294312' />
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:availability_365:qk]</rows>
+        <cols>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]</cols>
+      </table>
+      <simple-id uuid='{45B4A729-E9F2-4181-B229-D23066E2F366}' />
+    </worksheet>
+    <worksheet name='Coefficients'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>What did our model pick out?</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='model_coefficients' name='federated.1hacibl0lqu5o710jig960zrssx2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1hacibl0lqu5o710jig960zrssx2'>
+            <column caption='Coefficient' datatype='real' name='[coefficient]' role='measure' type='quantitative' />
+            <column caption='Direction' datatype='string' name='[direction]' role='dimension' type='nominal' />
+            <column caption='Feature' datatype='string' name='[feature]' role='dimension' type='nominal' />
+            <column-instance column='[direction]' derivation='None' name='[none:direction:nk]' pivot='key' type='nominal' />
+            <column-instance column='[feature]' derivation='None' name='[none:feature:nk]' pivot='key' type='nominal' />
+            <column caption='Odds Ratio' datatype='real' name='[odds_ratio]' role='measure' type='quantitative' />
+            <column-instance column='[coefficient]' derivation='Sum' name='[sum:coefficient:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[odds_ratio]' derivation='Sum' name='[sum:odds_ratio:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1hacibl0lqu5o710jig960zrssx2].[none:direction:nk]' />
+              <tooltip column='[federated.1hacibl0lqu5o710jig960zrssx2].[sum:odds_ratio:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='457' />
+                <format attr='maxwidth' value='457' />
+                <format attr='minheight' value='140' />
+                <format attr='maxheight' value='140' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1hacibl0lqu5o710jig960zrssx2].[none:feature:nk]</rows>
+        <cols>[federated.1hacibl0lqu5o710jig960zrssx2].[sum:coefficient:qk]</cols>
+      </table>
+      <simple-id uuid='{330DAB96-0532-4D95-8F81-4D9D695B1ED7}' />
+    </worksheet>
+    <worksheet name='KPI 2'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+              <calculation class='tableau' formula='3' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+            </column>
+            <column caption='operator listings' datatype='integer' name='[Calculation_0404345851510793]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(INT([Calculation_0404345807163393]))' />
+            </column>
+            <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0404345851510793]' derivation='User' name='[usr:Calculation_0404345851510793:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='46' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345851510793:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0' fontname='Benton Sans Book'>Operator listings (hosts with 3+ listings):</run>
+                <run fontalignment='0'><![CDATA[
+<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345851510793:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{CA24D121-E5BA-4497-ADC6-77353347CD35}' />
+    </worksheet>
+    <worksheet name='KPI 3'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+              <calculation class='tableau' formula='3' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+            </column>
+            <column caption='Operator share' datatype='real' default-format='p0%' name='[Calculation_0404345807257602]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG(INT([Calculation_0404345807163393]))' />
+            </column>
+            <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0404345807257602]' derivation='User' name='[usr:Calculation_0404345807257602:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0'>Operator share</run>
+                <run fontalignment='0'><![CDATA[:
+<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C8EDC1E6-4E67-4183-B9E6-DEDE8689A8D0}' />
+    </worksheet>
+    <worksheet name='KPIs 1'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column-instance column='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]' pivot='key' type='quantitative' />
+            <column caption='listings_dashboard.csv' datatype='table' name='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' role='measure' type='quantitative' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0'>Active Listings:</run>
+                <run fontalignment='0'><![CDATA[ 
+<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C6E0AAD6-8E85-4159-A5EE-B3D1497C7D15}' />
+    </worksheet>
+    <worksheet name='Map'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Operator share by neighbourhood</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+            <datasource name='Parameters' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+              <calculation class='tableau' formula='3' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+            </column>
+            <column caption='Operator share' datatype='real' default-format='p0%' name='[Calculation_0404345807257602]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG(INT([Calculation_0404345807163393]))' />
+            </column>
+            <column caption='Operator share (30+ listings)' datatype='real' default-format='p0%' name='[Calculation_0404345812377603]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF COUNT([accommodates]) &gt;= 30 THEN [Calculation_0404345807257602] END' />
+            </column>
+            <column datatype='spatial' name='[Geometry]' role='measure' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]' pivot='key' type='quantitative' />
+            <column caption='listings_dashboard.csv' datatype='table' name='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' role='measure' type='quantitative' />
+            <column caption='Accommodates' datatype='integer' name='[accommodates]' role='measure' type='quantitative' />
+            <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+            <column-instance column='[Geometry]' derivation='Collect' name='[clct:Geometry:nk]' pivot='key' type='nominal' />
+            <column caption='Neighbourhood' datatype='string' name='[neighbourhood]' role='dimension' type='nominal' />
+            <column-instance column='[neighbourhood]' derivation='None' name='[none:neighbourhood:nk]' pivot='key' type='nominal' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0404345807257602]' derivation='User' name='[usr:Calculation_0404345807257602:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0404345812377603]' derivation='User' name='[usr:Calculation_0404345812377603:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]' value='p0%' />
+            <format attr='text-format' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345812377603:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]' min='0.0' palette='purple_10_0' type='interpolated' />
+            <encoding attr='color' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345812377603:qk]' palette='purple_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes customization-axis='layer'>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[clct:Geometry:nk]' />
+              <lod column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]' />
+            </encodings>
+          </pane>
+          <pane generated-title='neighbourhoods.geojson (2)' id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[clct:Geometry:nk]' />
+              <lod column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]' />
+              <geometry column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[clct:Geometry:nk]' />
+            </encodings>
+          </pane>
+          <pane generated-title='neighbourhoods.geojson' id='0' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345812377603:qk]' />
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345812377603:qk]' />
+              <lod column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[clct:Geometry:nk]' />
+              <lod column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]' />
+              <tooltip column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]' />
+              <tooltip column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]' />
+              <geometry column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[clct:Geometry:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Neighbourhood:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#898989' fontname='Benton Sans Book'>No. of listings</run>
+                <run fontcolor='#898989'>:</run>
+                <run fontcolor='#757575'>Æ&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'><![CDATA[Operator share: 	<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[Latitude (generated)]</rows>
+        <cols>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{7C8269AF-F750-4FFD-A248-9724CA35D7A2}' />
+    </worksheet>
+    <worksheet name='Ranking'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Listings per neighbourhood</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+              <calculation class='tableau' formula='3' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+            </column>
+            <column caption='Operator share' datatype='real' default-format='p0%' name='[Calculation_0404345807257602]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG(INT([Calculation_0404345807163393]))' />
+            </column>
+            <column caption='Small area' datatype='boolean' name='[Calculation_0404345818808324]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='COUNT([accommodates]) &lt; 30' />
+            </column>
+            <column-instance column='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]' pivot='key' type='quantitative' />
+            <column caption='listings_dashboard.csv' datatype='table' name='[__tableau_internal_object_id__].[listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689]' role='measure' type='quantitative' />
+            <column caption='Accommodates' datatype='integer' name='[accommodates]' role='measure' type='quantitative' />
+            <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+            <column caption='Neighbourhood' datatype='string' name='[neighbourhood]' role='dimension' type='nominal' />
+            <column-instance column='[neighbourhood]' derivation='None' name='[none:neighbourhood:nk]' pivot='key' type='nominal' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0404345807257602]' derivation='User' name='[usr:Calculation_0404345807257602:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0404345818808324]' derivation='User' name='[usr:Calculation_0404345818808324:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345818808324:nk]' />
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Neighbourhood:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>no. of listings:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[__tableau_internal_object_id__].[cnt:listings_dashboard.csv_72BA653631694D58B5BA5DF429D44689:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Operator share:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Small area:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345818808324:nk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]</rows>
+        <cols>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345807257602:qk]</cols>
+      </table>
+      <simple-id uuid='{20035B98-4A83-47CB-8ABC-5202512C2AA6}' />
+    </worksheet>
+    <worksheet name='Ratings'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Difference in ratings</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+              <calculation class='tableau' formula='3' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Operator (selected threshold)' datatype='boolean' name='[Calculation_0404345807163393]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[calculated_host_listings_count] &gt;= [Parameters].[Parameter 0404345806196736]' />
+            </column>
+            <column caption='Host type' datatype='string' name='[Calculation_0404345840087045]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_0404345807163393] THEN &quot;Operator&quot; ELSE &quot;Casual&quot; END' />
+            </column>
+            <column caption='Calculated Host Listings Count' datatype='integer' name='[calculated_host_listings_count]' role='measure' type='quantitative' />
+            <column-instance column='[review_scores_rating]' derivation='Median' name='[med:review_scores_rating:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0404345840087045]' derivation='None' name='[none:Calculation_0404345840087045:nk]' pivot='key' type='nominal' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Review Scores Rating' datatype='real' name='[review_scores_rating]' role='measure' type='quantitative' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' value='428' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' />
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:review_scores_rating:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.7031491994857788' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:review_scores_rating:qk]</rows>
+        <cols>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]</cols>
+      </table>
+      <simple-id uuid='{26CC9233-46F8-40ED-B898-07A18B981AA6}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+            <column caption='Is Operator' datatype='boolean' name='[is_operator]' role='dimension' type='nominal' />
+            <column-instance column='[review_scores_rating]' derivation='Median' name='[med:review_scores_rating:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[is_operator]' derivation='None' name='[none:is_operator:nk]' pivot='key' type='nominal' />
+            <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+            <column caption='Review Scores Rating' datatype='real' name='[review_scores_rating]' role='measure' type='quantitative' />
+            <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[med:review_scores_rating:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:is_operator:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{A68FB5A2-D803-4201-901F-7DA9CB024353}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Where do professional short-let operators concentrate in Bristol?</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='1500' maxwidth='1600' minheight='560' minwidth='420' sizing-mode='range' />
+      <datasources>
+        <datasource name='Parameters' />
+        <datasource caption='listings_dashboard.csv+ (Multiple Connections)' name='federated.0jsn9s20109ao01f6g27y1dg4u9z' />
+      </datasources>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Operator threshold' datatype='integer' name='[Parameter 0404345806196736]' param-domain-type='list' role='measure' type='quantitative' value='3'>
+          <calculation class='tableau' formula='3' />
+          <members>
+            <member value='3' />
+            <member value='5' />
+          </members>
+        </column>
+      </datasource-dependencies>
+      <datasource-dependencies datasource='federated.0jsn9s20109ao01f6g27y1dg4u9z'>
+        <column-instance column='[room_type]' derivation='None' name='[none:room_type:nk]' pivot='key' type='nominal' />
+        <column caption='Room Type' datatype='string' name='[room_type]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='33153' id='1' name='Map' w='52786' x='63' y='32397' />
+        <zone h='10799' id='2' name='Map' pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345812377603:qk]' type-v2='color' w='8766' x='43456' y='32613' />
+        <zone h='7559' id='3' mode='compact' param='[Parameters].[Parameter 0404345806196736]' type-v2='paramctrl' w='13024' x='74577' y='2376' />
+        <zone h='37257' id='4' name='Ranking' w='45272' x='53788' y='30778' />
+        <zone h='8207' id='5' name='Ranking' pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345818808324:nk]' type-v2='color' w='8766' x='90858' y='20626' />
+        <zone h='9611' id='6' name='KPIs 1' w='5886' x='564' y='22246' />
+        <zone h='18035' id='7' name='KPIs 1' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]' type-v2='filter' w='10019' x='88291' y='1512' />
+        <zone h='7883' id='8' name='KPI 2' w='22605' x='16844' y='23974' />
+        <zone h='7883' id='9' name='KPI 3' w='10645' x='5949' y='23434' />
+        <zone h='33261' id='10' name='Ratings' w='22542' x='188' y='66091' />
+        <zone h='8207' id='11' name='Ratings' pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' type-v2='color' w='8766' x='74890' y='9287' />
+        <zone h='33261' id='12' name='Availiability' w='21979' x='24922' y='66415' />
+        <zone h='31425' id='13' name='Coefficients' w='50219' x='49405' y='68143' />
+        <zone h='8207' id='14' name='Coefficients' pane-specification-id='0' param='[federated.1hacibl0lqu5o710jig960zrssx2].[none:direction:nk]' type-v2='color' w='11522' x='88103' y='83585' />
+        <zone h='24730' id='15' type-v2='text' w='73763' x='626' y='324'>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Where do short-let operators concentrate in Bristol?</run>
+            <run>Æ&#10;&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Active Airbnb listings, 22 September 2026. Operators hold 3+ listings (adjust to 5+ via the threshold control).</run>
+            <run>Æ&#10;&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Data: Inside Airbnb, Bristol, compiled 22 September 2026 (downloaded 12 October 2026), </run>
+            <run auto-url='true' fontcolor='#0000ff' fontname='Benton Sans Book' hyperlink='tabdoc:load-url url=&amp;quot;https://insideairbnb.com/get-the-data/&amp;quot;' underline='true'>https://insideairbnb.com/get-the-data/</run>
+            <run auto-url='true' fontcolor='#000000' fontname='Benton Sans Book' hyperlink='tabdoc:load-url url=&amp;quot;.&amp;quot;'>.</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'> Licensed under CC BY 4.0 (</run>
+            <run auto-url='true' fontcolor='#0000ff' fontname='Benton Sans Book' hyperlink='tabdoc:load-url url=&amp;quot;https://creativecommons.org/licenses/by/4.0/&amp;quot;' underline='true'>https://creativecommons.org/licenses/by/4.0/</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>). Changes made: listings filtered to active listings, columns removed, host IDs replaced with pseudonymous keys, and new fields derived. This is an independent project and is not endorsed by Inside Airbnb.</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <simple-id uuid='{ED13294F-1221-4046-92EB-66DBEE1D03CD}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='137'>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:is_operator:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0A9C629D-C454-4D8F-84B6-A260B2A89999}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Availiability'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Coefficients'>
+          <highlight>
+            <color-one-way>
+              <field>[federated.1hacibl0lqu5o710jig960zrssx2].[none:direction:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='KPI 2' />
+        <viewpoint name='KPI 3' />
+        <viewpoint name='KPIs 1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Map'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Ranking'>
+          <highlight>
+            <color-one-way>
+              <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345818808324:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Ratings'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='15' />
+      <simple-id uuid='{AD9255A4-4D1A-4601-86D8-A466ADF126E6}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Availiability'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='compact' param='[Parameters].[Parameter 0404345806196736]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7730FA0E-C011-4785-882B-1CB30EE350A7}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Coefficients'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1hacibl0lqu5o710jig960zrssx2].[none:direction:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1hacibl0lqu5o710jig960zrssx2].[none:direction:nk]</field>
+            <field>[federated.1hacibl0lqu5o710jig960zrssx2].[none:feature:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{FE2AC78E-2DB1-4A6B-AE0A-51136F2F5DA6}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='compact' param='[Parameters].[Parameter 0404345806196736]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D26611D9-F315-47AC-A502-F195B8CC1A03}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8154F8B3-5D43-4839-987F-5748FFDABF43}' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPIs 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]' type='filter' />
+            <card mode='compact' param='[Parameters].[Parameter 0404345806196736]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:room_type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{FAA5E826-F7C8-4EFD-AAEB-CB55A2EBB0CB}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='248'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='compact' param='[Parameters].[Parameter 0404345806196736]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345812377603:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B4DD848F-1120-4DD8-AF29-B94145C26CA3}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Ranking'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345818808324:nk]' type='color' />
+            <card mode='compact' param='[Parameters].[Parameter 0404345806196736]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:neighbourhood:nk]</field>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[usr:Calculation_0404345818808324:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8E053BCE-CECF-45D1-A23A-E034F62C22F8}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Ratings'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='compact' param='[Parameters].[Parameter 0404345806196736]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0jsn9s20109ao01f6g27y1dg4u9z].[none:Calculation_0404345840087045:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{04CDD82B-79D9-4047-B639-5A3E9CBE7681}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      D028cFJP2DePAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='74' name='Sheet 2' width='164'>
+      iVBORw0KGgoAAAANSUhEUgAAAKQAAABKCAYAAAA1+/+zAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAQ80lEQVR4nO2ce1xU1drHv41yHWa460GQfL2NGMeD0sdzPpYa+VpZ3i3MsDyaeUvLTLyH
+      2luSaBpxUvH1BoXmBdF6FVQ0yvAoYqahphIMNaDAcBEYBqaZPe8fyOgICITS1rO/fzHPetaz
+      1v7w22utvfZ69iNms9mMhIRIkP3ZHZCQuB1JkBKiQhKkhKiQBCkhKiRBSogKSZASokISpISo
+      kAQpISokQUqICkmQEqJCEqSEqJAEKSEqJEFKiApJkBKiQhKkhKiQBCkhKiRBSogKSZASokIS
+      pISokAQpISokQUqICkmQEqJCEqSEqJAEKSEqJEFKiApJkBKiQhKkhKho25hDenp6a/RDQgKA
+      R6SPTUmICWnKlhAVkiAlRIUkSAlRIQlSQlSITJAFZCQnk5xR8Gd35KGmsrKS33///Z7GLC8v
+      RxCERv0EQbirb6PbPnfl1FqGf/hNA4VBLP7qHf7erIA/s3vBAg68sIZ0/3Yt6trDTmxsLF9+
+      +SX9+/dn4cKFjfoLgsCuXbvYvHkzJSUlyGQyVCoVn3/+eR2/5ORkNm3ahFqtRhAElEolI0eO
+      ZMqUKdjb21v5Hjx4kMjISEvMAQMGsGTJElxcXKziGgwGYmNjiY2NpbKyEhsbG0aPHs2sWbOs
+      YrZshKwuJS8vj8JyU4vCSDSPK1eukJiYiL+/Pzdu3GjUXxAENm3axL59+/jss89IT08nJSWF
+      Pn36oNFoLH46nY65c+eyefNmJk+ezPHjx0lLS2PDhg2cPn2aNWvWWI1sSUlJREVF8d5775GW
+      lsbRo0d55JFHCA0NRafTWbW/bds2vvrqK6Kjo0lPTyc+Pp4LFy7w0UcfYTQab3XW3BK+DTMH
+      BgaaX9mmblGY2wKawwIDzYFh396jeA8flZWV5jfffNMcHx9vjo6ONs+fP7/ROleuXDEHBweb
+      s7OzrezV1dXmDz/80Gwymcxms9mcn59v3r59u1mv19eJcenSJXNwcLA5NzfXbDabzTdu3DCP
+      Hz/eHB8fb+VXXFxsDgkJMe/fv99iy8nJMY8aNcp88uRJK9/s7GzzyJEjzenp6RZby6bsJmOg
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

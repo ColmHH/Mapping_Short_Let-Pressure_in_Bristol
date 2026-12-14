@@ -1,0 +1,9 @@
+before,after
+int64,str
+str,boolean
+str,boolean
+str,boolean
+str,float64
+str,boolean
+str,datetime64[us]
+str,datetime64[us]

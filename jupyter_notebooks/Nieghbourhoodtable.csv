@@ -1,0 +1,11 @@
+neighbourhood_cleansed,listings,operator_listings,operator_share,operator_share_5,entire_home_share,median_availability_365,median_min_nights,median_rating,all_listings,small_area
+Central,231,146,0.632,0.515,0.853,281.0,1.0,4.72,254,False
+Clifton Down,166,102,0.614,0.476,0.886,264.5,2.0,4.835,176,False
+Lawrence Hill,119,70,0.588,0.513,0.807,260.0,1.0,4.75,142,False
+Hotwells & Harbourside,104,59,0.567,0.51,0.913,294.0,2.0,4.75,111,False
+Horfield,76,42,0.553,0.382,0.487,198.5,2.0,4.84,83,False
+Cotham,112,54,0.482,0.357,0.741,209.5,2.0,4.83,130,False
+Clifton,173,78,0.451,0.364,0.931,246.0,2.0,4.81,205,False
+Southville,133,58,0.436,0.353,0.692,155.0,2.0,4.88,153,False
+Ashley,273,118,0.432,0.311,0.7,160.0,2.0,4.87,314,False
+Stockwood,14,6,0.429,0.357,0.571,86.5,1.0,4.885,17,True

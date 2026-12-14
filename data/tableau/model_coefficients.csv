@@ -1,0 +1,8 @@
+feature,coefficient,odds_ratio,direction
+Review rating,-0.504,0.6,Towards casual
+Number of reviews,-0.178,0.84,Towards casual
+Rating missing,-0.083,0.92,Towards casual
+Superhost,0.062,1.06,Towards operator
+Entire home,0.147,1.16,Towards operator
+Capacity (guests),0.197,1.22,Towards operator
+Days available,0.217,1.24,Towards operator

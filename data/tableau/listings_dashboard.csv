@@ -1,0 +1,2562 @@
+neighbourhood_cleansed,room_type,is_entire_home,is_operator,calculated_host_listings_count,availability_365,review_scores_rating,number_of_reviews,accommodates,from_previous_scrape
+Windmill Hill,Private room,False,True,5,7,4.77,215,2,False
+Southville,Private room,False,False,1,38,4.73,61,1,False
+Easton,Private room,False,True,3,234,4.79,53,2,False
+Brislington West,Private room,False,False,2,0,4.9,60,1,True
+Ashley,Entire home/apt,True,False,1,353,4.85,413,5,False
+Ashley,Private room,False,False,1,293,4.89,210,1,False
+Redland,Entire home/apt,True,False,2,327,4.9,544,5,False
+Clifton,Entire home/apt,True,False,2,299,4.84,551,4,False
+Redland,Entire home/apt,True,False,2,313,4.87,493,5,False
+Ashley,Private room,False,False,2,17,4.9,394,1,False
+Clifton,Private room,False,False,2,185,4.92,114,2,False
+Knowle,Private room,False,False,2,328,4.91,89,1,False
+Avonmouth & Lawrence Weston,Private room,False,True,3,228,4.92,51,2,False
+Lawrence Hill,Private room,False,False,1,95,4.88,315,2,False
+Windmill Hill,Private room,False,True,5,0,4.84,120,2,True
+Cotham,Entire home/apt,True,False,2,19,4.96,118,2,False
+Eastville,Private room,False,False,1,54,4.91,402,2,False
+Ashley,Private room,False,True,3,113,4.9,385,2,False
+Clifton,Private room,False,False,2,240,4.33,15,2,False
+Clifton,Private room,False,False,2,267,4.83,165,1,False
+Southmead,Private room,False,False,2,38,4.79,520,2,False
+Ashley,Private room,False,False,1,365,4.68,486,2,False
+Redland,Entire home/apt,True,True,3,84,4.69,45,1,False
+Lawrence Hill,Private room,False,False,1,237,4.77,96,1,False
+Clifton Down,Private room,False,False,2,0,4.62,37,1,True
+Clifton,Entire home/apt,True,False,1,271,4.94,17,6,False
+Ashley,Private room,False,False,2,29,4.96,193,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,365,4.67,43,4,False
+Clifton Down,Private room,False,False,1,228,4.94,191,2,False
+Cotham,Private room,False,False,1,214,4.93,778,2,False
+Southville,Private room,False,False,2,83,4.84,267,2,False
+Southville,Entire home/apt,True,False,1,73,4.88,160,2,False
+Windmill Hill,Entire home/apt,True,False,1,0,4.91,22,2,True
+Hotwells & Harbourside,Private room,False,False,2,365,4.87,385,2,False
+Ashley,Private room,False,False,1,269,4.89,46,1,False
+Southville,Private room,False,False,1,81,4.9,62,2,False
+Redland,Entire home/apt,True,False,1,151,5.0,17,8,False
+Redland,Private room,False,False,2,300,4.81,452,2,False
+Redland,Entire home/apt,True,True,3,172,4.8,5,8,False
+Clifton,Private room,False,False,1,90,4.91,11,1,False
+Ashley,Private room,False,False,1,306,4.61,59,2,False
+Ashley,Entire home/apt,True,False,1,208,4.27,62,5,False
+Clifton Down,Entire home/apt,True,False,1,157,4.96,745,2,False
+Lawrence Hill,Entire home/apt,True,False,1,308,4.72,846,2,False
+Cotham,Private room,False,False,1,279,4.89,18,1,False
+Clifton,Entire home/apt,True,False,1,104,4.88,152,2,False
+Hotwells & Harbourside,Private room,False,False,2,18,4.87,401,2,False
+Redland,Entire home/apt,True,False,1,263,5.0,4,10,False
+Clifton,Entire home/apt,True,False,1,264,4.93,140,2,False
+Avonmouth & Lawrence Weston,Private room,False,True,3,237,4.84,82,2,False
+Clifton Down,Private room,False,False,2,365,4.87,121,2,False
+Bishopston & Ashley Down,Private room,False,False,2,0,4.9,291,2,True
+Knowle,Entire home/apt,True,True,3,215,4.74,533,4,False
+Bishopston & Ashley Down,Private room,False,False,2,128,4.95,391,1,False
+Redland,Private room,False,False,1,213,4.85,461,2,False
+Ashley,Private room,False,False,1,365,,0,2,True
+Horfield,Private room,False,False,1,70,4.87,214,2,False
+Ashley,Entire home/apt,True,False,1,0,4.5,6,4,True
+Ashley,Entire home/apt,True,False,1,286,4.58,19,6,False
+Windmill Hill,Private room,False,True,5,14,4.83,109,1,False
+Brislington East,Private room,False,False,1,363,4.55,31,1,False
+Bedminster,Private room,False,False,1,211,4.96,329,2,False
+Southville,Private room,False,False,2,260,4.8,30,1,False
+Knowle,Entire home/apt,True,False,1,352,4.72,265,4,False
+Windmill Hill,Private room,False,False,1,20,4.59,69,2,False
+Brislington West,Entire home/apt,True,False,1,344,5.0,3,8,False
+Clifton Down,Entire home/apt,True,False,1,357,4.87,128,4,False
+Westbury-on-Trym & Henleaze,Private room,False,False,2,350,4.95,568,2,False
+Central,Entire home/apt,True,False,2,335,4.84,526,2,False
+Central,Private room,False,False,1,316,5.0,4,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,2,147,4.93,14,2,False
+Stoke Bishop,Entire home/apt,True,False,1,346,4.91,177,2,False
+Clifton Down,Private room,False,False,1,309,4.95,331,2,False
+Ashley,Entire home/apt,True,False,1,289,4.97,31,10,False
+Hillfields,Private room,False,False,1,84,5.0,14,1,False
+Ashley,Entire home/apt,True,True,4,107,4.81,117,4,False
+Ashley,Entire home/apt,True,False,1,363,4.85,13,4,False
+Windmill Hill,Private room,False,False,2,278,5.0,161,2,False
+Southville,Shared room,False,True,7,299,5.0,1,5,False
+Knowle,Private room,False,True,3,158,4.78,23,3,False
+Cotham,Entire home/apt,True,False,1,227,4.66,250,4,False
+Clifton,Entire home/apt,True,False,1,113,4.91,237,2,False
+Southmead,Private room,False,True,4,358,5.0,7,2,False
+Brislington West,Entire home/apt,True,False,1,323,4.79,540,5,False
+Hotwells & Harbourside,Private room,False,False,2,126,4.94,31,4,False
+Southville,Private room,False,False,2,239,4.83,320,1,False
+Cotham,Entire home/apt,True,False,2,54,4.78,85,4,False
+Brislington West,Private room,False,False,1,314,4.83,41,2,False
+Ashley,Entire home/apt,True,False,1,260,4.9,1339,4,False
+Clifton,Entire home/apt,True,False,1,66,4.79,48,4,False
+St George West,Entire home/apt,True,False,1,0,4.92,38,2,True
+Southville,Private room,False,False,2,266,4.93,229,1,False
+Lawrence Hill,Entire home/apt,True,False,2,319,4.65,595,4,False
+Ashley,Entire home/apt,True,False,2,100,4.64,67,6,False
+Easton,Entire home/apt,True,False,2,0,4.69,16,4,True
+Central,Entire home/apt,True,True,3,62,4.69,35,4,False
+Central,Entire home/apt,True,True,3,62,4.68,73,4,False
+Easton,Private room,False,False,2,83,4.8,5,2,False
+Windmill Hill,Entire home/apt,True,False,2,21,4.87,451,4,False
+Eastville,Private room,False,True,6,82,4.68,56,1,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,90,5.0,1,5,False
+Windmill Hill,Private room,False,False,2,0,4.89,376,1,True
+Clifton,Entire home/apt,True,False,1,3,4.81,435,4,False
+Stoke Bishop,Private room,False,True,3,54,4.78,135,2,True
+Ashley,Private room,False,False,1,107,4.94,173,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,110,4.88,26,4,False
+Redland,Entire home/apt,True,False,1,263,5.0,3,8,False
+Central,Entire home/apt,True,False,1,316,4.72,481,4,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,314,4.74,242,4,False
+Cotham,Private room,False,False,2,23,5.0,55,1,False
+Horfield,Private room,False,False,2,338,4.84,233,2,False
+Horfield,Private room,False,False,2,338,4.84,167,1,False
+Bedminster,Private room,False,False,1,66,4.93,330,2,False
+Ashley,Entire home/apt,True,True,4,52,4.34,83,1,False
+Bishopston & Ashley Down,Private room,False,False,1,50,4.9,293,1,False
+Eastville,Private room,False,False,1,90,4.61,23,2,False
+Southville,Entire home/apt,True,True,3,364,4.93,254,2,False
+Southville,Entire home/apt,True,False,1,316,4.59,272,4,False
+Southmead,Private room,False,False,1,0,4.88,158,2,True
+Clifton Down,Entire home/apt,True,False,2,45,4.72,136,3,False
+Clifton,Entire home/apt,True,False,1,308,4.56,212,14,False
+Clifton Down,Private room,False,False,1,51,4.79,993,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,230,5.0,17,2,False
+Windmill Hill,Private room,False,False,2,1,4.99,78,2,True
+Clifton,Entire home/apt,True,True,129,332,4.65,337,2,False
+Eastville,Private room,False,True,6,41,4.79,81,1,False
+Eastville,Private room,False,True,6,352,4.83,72,1,False
+Ashley,Entire home/apt,True,True,4,53,4.43,54,2,False
+Redland,Private room,False,False,1,365,5.0,33,2,True
+Cotham,Private room,False,True,3,138,4.8,483,2,False
+Cotham,Entire home/apt,True,False,1,106,4.96,51,2,False
+Brislington West,Private room,False,False,1,167,4.91,78,2,False
+Horfield,Private room,False,False,2,362,4.97,117,2,False
+Ashley,Entire home/apt,True,False,1,2,4.98,65,5,True
+Ashley,Entire home/apt,True,True,4,53,4.4,45,2,False
+Southville,Private room,False,False,2,82,4.88,252,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,332,4.98,148,16,False
+Lockleaze,Private room,False,False,2,363,4.96,304,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,0,4.91,244,5,True
+Redland,Entire home/apt,True,False,1,50,4.9,940,2,False
+Ashley,Entire home/apt,True,False,1,0,4.91,504,2,False
+Clifton Down,Entire home/apt,True,False,1,0,4.92,1121,2,True
+Clifton,Private room,False,False,2,355,4.71,34,2,False
+Clifton,Entire home/apt,True,True,129,317,4.36,234,2,False
+Easton,Entire home/apt,True,False,1,0,4.75,118,4,True
+Windmill Hill,Entire home/apt,True,False,1,338,4.65,384,6,False
+St George Troopers Hill,Private room,False,False,2,3,4.79,393,2,False
+Ashley,Private room,False,False,2,95,4.76,150,2,False
+Ashley,Entire home/apt,True,True,4,52,4.38,73,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,6,4.96,23,1,False
+Ashley,Entire home/apt,True,False,1,115,4.94,243,16,False
+Stockwood,Private room,False,False,2,364,5.0,4,1,False
+Hillfields,Entire home/apt,True,False,1,0,4.74,84,4,True
+Ashley,Entire home/apt,True,False,1,177,4.85,33,2,False
+Eastville,Private room,False,True,6,53,4.8,76,1,False
+Ashley,Entire home/apt,True,False,1,341,4.89,300,4,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,203,4.92,102,2,False
+Easton,Private room,False,False,2,0,4.82,72,1,True
+Central,Entire home/apt,True,True,129,324,4.41,93,2,False
+Central,Entire home/apt,True,True,129,331,4.49,120,2,False
+Central,Entire home/apt,True,True,129,340,4.39,113,2,False
+Central,Entire home/apt,True,True,129,291,4.34,90,2,False
+Ashley,Entire home/apt,True,True,28,85,4.83,52,3,False
+Windmill Hill,Private room,False,False,2,1,4.98,104,2,True
+Windmill Hill,Private room,False,False,2,1,5.0,118,1,True
+Cotham,Private room,False,True,4,351,4.91,33,2,False
+Hotwells & Harbourside,Private room,False,True,4,269,4.86,104,2,False
+Ashley,Private room,False,False,1,23,4.97,67,1,False
+Ashley,Entire home/apt,True,False,1,185,4.66,209,2,True
+Central,Private room,False,True,4,281,4.97,87,2,False
+Hotwells & Harbourside,Private room,False,True,4,276,4.95,57,3,False
+Easton,Private room,False,True,3,252,4.7,37,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,250,4.97,35,16,False
+Redland,Entire home/apt,True,False,1,242,4.86,169,8,False
+Frome Vale,Entire home/apt,True,False,1,75,4.77,430,2,False
+Southmead,Private room,False,False,2,44,4.82,464,1,False
+Central,Entire home/apt,True,False,2,332,4.65,588,4,False
+Central,Entire home/apt,True,False,1,279,4.86,397,6,False
+Ashley,Private room,False,False,1,358,4.51,37,1,False
+Horfield,Private room,False,False,1,346,5.0,122,1,False
+Hengrove & Whitchurch Park,Entire home/apt,True,False,1,252,4.83,438,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,307,4.33,6,4,False
+Clifton,Private room,False,False,1,11,4.87,226,1,True
+Southmead,Private room,False,True,3,81,4.17,18,1,False
+Central,Private room,False,False,2,222,4.94,622,2,False
+Bishopsworth,Private room,False,True,3,90,4.88,42,2,False
+Central,Entire home/apt,True,False,1,336,4.9,262,8,False
+Avonmouth & Lawrence Weston,Private room,False,False,1,270,5.0,4,1,False
+Ashley,Entire home/apt,True,True,3,42,5.0,16,6,False
+Clifton,Entire home/apt,True,False,1,0,4.64,125,4,True
+Windmill Hill,Private room,False,False,1,18,5.0,21,1,False
+Lawrence Hill,Entire home/apt,True,False,1,210,4.9,571,2,False
+Hillfields,Private room,False,False,1,42,4.67,15,1,False
+Redland,Entire home/apt,True,False,2,173,,0,5,False
+Brislington East,Entire home/apt,True,False,1,70,4.92,183,5,False
+Hartcliffe & Withywood,Private room,False,False,1,45,4.87,314,2,False
+Cotham,Entire home/apt,True,False,1,71,4.94,230,2,False
+Bedminster,Private room,False,False,1,298,4.79,61,1,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,54,4.79,116,4,False
+Clifton,Entire home/apt,True,False,1,73,4.81,180,4,False
+Windmill Hill,Entire home/apt,True,False,1,231,4.87,400,4,False
+Eastville,Private room,False,True,6,52,4.72,68,1,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,356,4.79,34,2,False
+Ashley,Entire home/apt,True,False,1,5,5.0,13,8,False
+Cotham,Private room,False,False,2,264,4.97,117,2,False
+Horfield,Entire home/apt,True,False,1,186,4.67,3,3,False
+Henbury & Brentry,Private room,False,False,1,253,4.84,128,1,False
+Cotham,Entire home/apt,True,False,1,285,4.98,446,4,False
+Cotham,Private room,False,False,1,243,4.46,65,2,False
+Clifton Down,Entire home/apt,True,False,1,150,4.79,340,2,False
+Knowle,Private room,False,True,3,270,,0,1,False
+Knowle,Entire home/apt,True,True,3,88,4.57,7,4,False
+Filwood,Entire home/apt,True,False,1,337,4.69,262,4,False
+St George Troopers Hill,Entire home/apt,True,False,2,1,4.93,15,2,True
+Windmill Hill,Private room,False,False,1,364,4.96,269,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,4,16,4.97,192,16,False
+Hillfields,Entire home/apt,True,False,1,181,4.9,68,6,False
+Clifton,Private room,False,False,1,363,4.77,393,2,False
+Knowle,Entire home/apt,True,False,1,0,4.93,395,2,True
+Southville,Private room,False,False,1,241,4.97,301,2,False
+St George West,Private room,False,False,1,340,4.74,263,2,False
+Central,Private room,False,True,129,87,4.35,84,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,90,,0,5,False
+Central,Private room,False,False,1,70,4.91,527,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,263,,0,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,276,4.66,341,10,False
+St George West,Entire home/apt,True,False,1,69,4.31,13,4,False
+Central,Private room,False,False,1,12,4.94,35,2,True
+Windmill Hill,Entire home/apt,True,False,1,261,4.88,335,2,False
+Bishopston & Ashley Down,Private room,False,False,1,60,4.98,52,2,False
+Ashley,Private room,False,False,1,60,4.96,244,2,True
+Horfield,Private room,False,True,4,0,4.9,10,2,True
+St George Troopers Hill,Private room,False,False,1,264,4.97,32,1,False
+Ashley,Private room,False,False,2,76,4.95,220,2,False
+Bishopsworth,Private room,False,True,3,160,5.0,5,2,False
+Redland,Entire home/apt,True,False,1,23,4.96,80,4,False
+Brislington West,Private room,False,False,1,358,4.99,296,2,False
+Stoke Bishop,Private room,False,True,3,170,4.81,37,2,False
+Southville,Entire home/apt,True,True,3,364,4.94,238,4,False
+Cotham,Private room,False,False,2,24,4.96,47,2,False
+Frome Vale,Private room,False,False,1,180,4.95,583,2,False
+Lawrence Hill,Private room,False,False,1,41,4.97,401,2,False
+Easton,Entire home/apt,True,False,1,23,4.73,30,3,False
+Windmill Hill,Entire home/apt,True,False,1,86,5.0,8,8,False
+Central,Entire home/apt,True,True,6,295,4.57,7,4,False
+Easton,Private room,False,False,1,344,5.0,11,2,False
+Clifton Down,Entire home/apt,True,True,129,335,4.42,238,2,False
+Easton,Entire home/apt,True,False,1,299,4.6,482,4,False
+Ashley,Entire home/apt,True,False,1,9,4.73,26,5,False
+Central,Entire home/apt,True,True,5,312,4.77,245,4,False
+St George Central,Entire home/apt,True,False,1,250,4.54,61,2,False
+St George Troopers Hill,Entire home/apt,True,False,1,40,4.86,281,2,False
+Central,Private room,False,True,129,179,4.09,45,2,False
+Central,Entire home/apt,True,True,129,289,4.35,219,2,False
+Central,Entire home/apt,True,True,129,274,4.19,70,2,False
+Central,Entire home/apt,True,True,129,293,4.09,66,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,10,4.89,47,8,False
+Horfield,Private room,False,True,4,1,4.67,3,1,True
+Avonmouth & Lawrence Weston,Private room,False,False,2,163,5.0,29,2,False
+Windmill Hill,Entire home/apt,True,False,1,82,5.0,7,4,False
+Ashley,Entire home/apt,True,False,1,318,4.51,241,6,False
+Central,Entire home/apt,True,False,1,274,4.64,1312,4,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,266,4.82,11,8,False
+Ashley,Entire home/apt,True,False,1,4,4.97,31,6,True
+St George Troopers Hill,Private room,False,False,1,314,4.9,77,1,False
+Ashley,Entire home/apt,True,False,1,32,4.92,211,4,False
+Central,Private room,False,False,2,239,4.94,535,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,2,0,4.85,120,1,True
+Lawrence Hill,Entire home/apt,True,True,3,4,4.83,138,3,True
+Central,Entire home/apt,True,True,5,300,4.77,198,6,False
+Bishopston & Ashley Down,Private room,False,False,1,277,4.94,420,2,False
+Lawrence Hill,Private room,False,False,1,259,4.65,109,2,False
+Ashley,Entire home/apt,True,False,1,6,4.91,244,2,True
+Ashley,Entire home/apt,True,False,1,70,4.68,465,2,False
+Central,Entire home/apt,True,False,1,190,4.85,311,2,False
+Ashley,Entire home/apt,True,False,1,50,4.92,98,3,False
+Central,Entire home/apt,True,False,1,61,4.74,831,6,False
+Central,Entire home/apt,True,True,6,297,4.68,25,2,False
+Central,Entire home/apt,True,True,6,281,4.7,23,4,False
+Cotham,Entire home/apt,True,False,1,12,4.94,107,2,True
+Central,Entire home/apt,True,True,6,2,5.0,1,2,True
+Central,Entire home/apt,True,True,6,297,4.83,12,3,False
+Central,Entire home/apt,True,True,6,69,4.67,6,4,False
+Ashley,Private room,False,True,4,202,4.8,100,6,False
+Cotham,Entire home/apt,True,True,3,75,4.82,79,7,False
+Redland,Entire home/apt,True,False,1,58,4.99,71,6,False
+Cotham,Private room,False,False,1,238,4.89,250,1,False
+Filwood,Private room,False,False,1,30,4.86,66,2,False
+Knowle,Private room,False,True,3,0,4.81,32,1,True
+Clifton Down,Entire home/apt,True,True,4,286,4.84,37,4,False
+Clifton Down,Entire home/apt,True,True,4,0,5.0,17,4,True
+Hotwells & Harbourside,Entire home/apt,True,False,1,296,4.98,500,2,False
+Eastville,Private room,False,False,1,346,4.88,33,2,False
+Ashley,Private room,False,False,2,147,4.93,75,2,False
+Bedminster,Private room,False,False,1,170,4.95,126,1,False
+Brislington West,Hotel room,False,True,65,363,4.54,50,4,False
+Brislington West,Entire home/apt,True,True,65,363,4.41,75,4,False
+Brislington West,Entire home/apt,True,True,65,361,4.53,81,4,False
+Brislington West,Entire home/apt,True,True,65,363,4.51,69,4,False
+Windmill Hill,Private room,False,True,5,25,4.9,72,2,False
+Ashley,Entire home/apt,True,False,1,0,4.93,42,4,True
+Clifton,Private room,False,False,1,0,4.94,335,2,True
+Clifton Down,Entire home/apt,True,False,1,286,4.79,393,2,False
+Lockleaze,Private room,False,False,1,243,4.72,447,2,False
+Redland,Entire home/apt,True,False,1,268,5.0,12,9,False
+Bishopston & Ashley Down,Private room,False,False,1,205,4.94,410,2,False
+Eastville,Entire home/apt,True,False,1,337,4.97,201,2,False
+St George West,Entire home/apt,True,False,1,68,4.8,449,2,False
+Southville,Entire home/apt,True,False,1,363,5.0,18,5,True
+Westbury-on-Trym & Henleaze,Private room,False,False,1,55,4.9,125,2,False
+Bishopston & Ashley Down,Private room,False,False,1,64,4.98,64,2,False
+Lockleaze,Private room,False,True,5,355,4.04,25,2,False
+Cotham,Private room,False,False,2,17,5.0,11,2,False
+Bishopston & Ashley Down,Private room,False,False,1,76,4.92,141,5,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,342,4.84,346,6,False
+Ashley,Entire home/apt,True,False,1,352,4.77,167,4,False
+Southville,Private room,False,False,2,247,4.93,14,1,False
+St George West,Private room,False,True,3,314,4.53,62,2,False
+St George West,Private room,False,True,3,331,4.4,77,2,False
+Lawrence Hill,Private room,False,True,4,325,4.97,322,2,False
+Ashley,Private room,False,False,1,11,4.96,410,2,True
+Clifton Down,Entire home/apt,True,True,129,333,4.75,106,2,False
+Clifton Down,Private room,False,True,129,347,4.57,221,2,False
+Clifton,Entire home/apt,True,True,129,344,4.74,73,2,False
+Clifton Down,Entire home/apt,True,True,129,330,4.72,64,2,False
+Clifton Down,Entire home/apt,True,True,129,316,4.77,90,2,False
+Windmill Hill,Entire home/apt,True,False,1,31,4.79,14,2,False
+Brislington West,Entire home/apt,True,False,1,316,4.83,185,4,False
+Southville,Entire home/apt,True,False,1,0,4.83,18,6,True
+Southmead,Entire home/apt,True,False,1,116,4.95,186,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,301,4.97,141,5,False
+St George West,Entire home/apt,True,False,1,336,4.75,247,4,False
+Central,Entire home/apt,True,False,1,302,4.74,447,6,False
+Central,Entire home/apt,True,False,1,68,4.92,381,6,False
+Clifton,Entire home/apt,True,False,1,117,4.95,691,2,False
+Southville,Private room,False,False,1,12,5.0,36,1,True
+Central,Entire home/apt,True,False,1,306,4.84,147,4,False
+Ashley,Entire home/apt,True,False,1,16,4.75,244,2,False
+Clifton Down,Entire home/apt,True,True,129,0,4.93,30,10,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,28,344,4.49,43,5,False
+Bishopsworth,Entire home/apt,True,True,3,75,4.6,25,6,False
+Redland,Entire home/apt,True,False,1,138,4.53,282,6,False
+Clifton,Entire home/apt,True,True,129,318,4.4,217,2,False
+Cotham,Private room,False,True,3,139,4.82,451,2,False
+Cotham,Private room,False,True,3,138,4.79,487,2,False
+Windmill Hill,Private room,False,False,1,59,4.98,281,4,False
+Lockleaze,Private room,False,False,2,89,4.91,22,1,True
+Horfield,Private room,False,True,4,263,4.84,103,2,False
+Brislington West,Private room,False,False,1,257,4.96,49,2,False
+Lawrence Hill,Entire home/apt,True,False,1,232,4.68,226,3,False
+Easton,Entire home/apt,True,True,3,62,4.96,91,6,False
+Clifton Down,Private room,False,False,1,50,4.74,90,2,False
+Redland,Private room,False,False,1,88,4.5,2,1,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,48,4.97,369,2,False
+St George West,Private room,False,True,3,329,4.25,4,2,False
+St George Troopers Hill,Entire home/apt,True,False,1,327,4.87,513,9,False
+Clifton,Entire home/apt,True,False,1,0,4.97,34,4,True
+Eastville,Entire home/apt,True,False,2,263,4.67,3,6,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,357,4.81,141,6,False
+Southville,Entire home/apt,True,False,2,337,4.89,88,8,False
+Lawrence Hill,Entire home/apt,True,True,65,348,4.55,40,4,False
+Lawrence Hill,Entire home/apt,True,True,65,353,4.15,48,4,False
+Lawrence Hill,Entire home/apt,True,True,65,268,3.82,33,3,False
+Cotham,Entire home/apt,True,True,28,75,4.78,46,2,False
+Clifton,Private room,False,False,1,29,5.0,56,1,False
+Frome Vale,Private room,False,False,1,126,5.0,36,1,False
+Filwood,Private room,False,False,1,39,4.97,255,2,False
+Eastville,Private room,False,False,2,260,4.98,41,2,False
+Clifton Down,Entire home/apt,True,True,20,84,4.8,103,16,False
+Central,Entire home/apt,True,True,3,62,4.76,17,2,False
+Clifton,Entire home/apt,True,False,1,270,4.88,469,4,False
+Windmill Hill,Entire home/apt,True,False,1,306,4.97,173,6,False
+Filwood,Private room,False,False,1,178,4.85,353,2,False
+St George West,Private room,False,False,1,55,4.98,201,1,False
+Cotham,Entire home/apt,True,True,65,365,4.2,15,6,False
+Cotham,Entire home/apt,True,True,65,365,4.45,11,6,False
+Cotham,Entire home/apt,True,True,65,361,4.58,50,6,False
+Cotham,Entire home/apt,True,True,65,355,4.33,15,6,False
+Cotham,Entire home/apt,True,True,5,339,4.49,116,2,False
+Knowle,Private room,False,False,2,363,5.0,1,2,False
+Cotham,Entire home/apt,True,True,65,327,4.53,40,6,False
+Central,Entire home/apt,True,True,65,361,4.67,70,6,False
+Cotham,Entire home/apt,True,True,65,361,4.6,45,6,False
+Cotham,Entire home/apt,True,True,65,352,4.63,117,6,False
+Avonmouth & Lawrence Weston,Private room,False,False,2,163,5.0,5,2,False
+Lockleaze,Entire home/apt,True,False,1,233,4.49,176,1,False
+Redland,Entire home/apt,True,False,1,188,4.99,181,2,False
+Clifton,Entire home/apt,True,True,3,114,4.87,287,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,129,360,4.4,53,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,129,357,4.24,33,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,129,354,4.53,76,2,False
+Clifton,Entire home/apt,True,False,1,266,4.56,152,4,False
+Windmill Hill,Entire home/apt,True,False,1,364,4.96,135,4,False
+Central,Entire home/apt,True,False,2,314,4.87,382,2,False
+St George Central,Entire home/apt,True,True,3,59,4.93,102,3,False
+Ashley,Entire home/apt,True,False,1,358,4.6,5,9,False
+Clifton,Entire home/apt,True,True,3,17,4.77,132,7,False
+Filwood,Private room,False,False,1,334,4.9,81,1,False
+Ashley,Entire home/apt,True,False,2,8,4.89,45,2,False
+Lawrence Hill,Entire home/apt,True,True,129,333,4.18,89,2,False
+Central,Entire home/apt,True,False,1,270,,0,4,False
+Redland,Entire home/apt,True,False,1,275,4.94,205,6,False
+Cotham,Private room,False,False,1,0,4.92,26,2,True
+Windmill Hill,Private room,False,False,1,67,4.93,473,2,False
+Clifton,Entire home/apt,True,False,2,313,4.96,82,2,False
+Central,Entire home/apt,True,False,2,311,4.92,77,2,False
+Frome Vale,Private room,False,False,1,365,5.0,1,1,True
+Hengrove & Whitchurch Park,Entire home/apt,True,False,2,82,4.85,13,1,False
+Filwood,Entire home/apt,True,False,1,301,4.76,203,5,False
+Ashley,Entire home/apt,True,False,2,98,4.72,25,8,False
+Clifton,Entire home/apt,True,True,65,87,4.68,63,4,False
+Clifton,Entire home/apt,True,True,65,308,4.77,48,4,False
+Clifton,Entire home/apt,True,True,65,318,4.58,67,6,False
+Clifton,Entire home/apt,True,True,65,331,4.69,48,6,False
+Easton,Entire home/apt,True,False,2,80,4.5,18,4,False
+Clifton Down,Entire home/apt,True,False,2,243,4.99,496,4,False
+Ashley,Entire home/apt,True,True,4,118,4.61,36,4,False
+Ashley,Entire home/apt,True,False,1,55,5.0,13,6,False
+Clifton,Entire home/apt,True,True,3,80,4.96,155,5,True
+Southville,Entire home/apt,True,False,1,1,4.93,175,2,True
+St George Troopers Hill,Private room,False,False,1,220,4.53,78,1,False
+Cotham,Private room,False,False,2,144,4.72,68,2,False
+Brislington East,Entire home/apt,True,False,1,277,4.91,295,2,False
+Southmead,Entire home/apt,True,False,2,363,4.65,43,6,False
+Horfield,Private room,False,True,4,31,4.8,5,1,False
+Windmill Hill,Entire home/apt,True,False,1,339,4.9,738,2,False
+Ashley,Entire home/apt,True,True,20,21,4.87,39,10,False
+Clifton Down,Entire home/apt,True,True,4,312,5.0,5,2,False
+Cotham,Private room,False,False,2,298,4.75,55,2,False
+Clifton Down,Private room,False,False,1,19,4.88,118,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,90,,0,5,False
+Clifton,Entire home/apt,True,True,65,320,4.32,25,2,False
+Clifton,Entire home/apt,True,True,65,317,4.33,9,2,False
+Easton,Entire home/apt,True,False,1,136,4.88,8,6,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,2,148,4.78,81,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,2,351,4.93,29,2,False
+Filwood,Private room,False,False,1,235,4.92,135,2,False
+Ashley,Entire home/apt,True,False,1,352,4.89,195,2,False
+Ashley,Entire home/apt,True,False,1,321,4.96,419,6,False
+Southville,Entire home/apt,True,False,1,84,4.97,192,1,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,324,4.92,62,2,False
+Easton,Entire home/apt,True,False,2,5,4.79,62,4,True
+Stockwood,Private room,False,False,2,24,4.89,53,2,False
+Hillfields,Entire home/apt,True,False,1,236,4.86,196,4,False
+Henbury & Brentry,Entire home/apt,True,False,2,203,4.69,181,4,False
+Knowle,Entire home/apt,True,False,1,353,5.0,20,8,False
+Bishopsworth,Entire home/apt,True,True,3,168,4.75,24,2,False
+Clifton Down,Entire home/apt,True,True,28,350,4.47,83,6,False
+Ashley,Private room,False,False,1,159,4.98,126,2,False
+Ashley,Private room,False,True,13,79,4.74,104,1,False
+Clifton,Entire home/apt,True,False,1,64,4.92,268,4,False
+Ashley,Entire home/apt,True,False,2,0,4.81,146,4,True
+Southville,Entire home/apt,True,False,1,155,4.87,365,2,False
+Lawrence Hill,Entire home/apt,True,True,47,358,4.69,226,4,False
+Ashley,Private room,False,True,13,77,4.82,118,1,False
+Ashley,Private room,False,True,13,54,4.83,80,1,False
+Bedminster,Entire home/apt,True,False,1,221,4.99,356,2,False
+Frome Vale,Entire home/apt,True,False,1,263,,0,7,False
+Lockleaze,Entire home/apt,True,True,22,90,4.79,47,9,False
+Ashley,Entire home/apt,True,False,1,56,4.93,27,2,True
+Westbury-on-Trym & Henleaze,Private room,False,False,2,265,4.87,31,1,False
+Easton,Private room,False,False,1,74,4.92,75,1,False
+Easton,Entire home/apt,True,False,1,334,4.47,208,5,False
+Horfield,Private room,False,True,4,349,4.87,134,2,False
+Eastville,Private room,False,False,1,245,4.67,15,1,False
+Westbury-on-Trym & Henleaze,Private room,False,False,2,265,4.85,40,3,False
+Clifton Down,Entire home/apt,True,True,4,267,4.89,71,2,False
+Knowle,Private room,False,True,3,174,4.83,30,1,False
+Lockleaze,Entire home/apt,True,False,2,127,4.75,8,4,False
+Clifton Down,Entire home/apt,True,False,1,105,4.95,554,2,False
+Cotham,Entire home/apt,True,True,5,354,4.59,148,2,False
+Ashley,Entire home/apt,True,False,1,0,4.89,27,2,True
+Ashley,Entire home/apt,True,True,9,348,4.7,20,6,False
+Brislington West,Entire home/apt,True,False,1,254,4.88,78,6,False
+Southmead,Private room,False,True,3,96,5.0,2,1,False
+Clifton Down,Entire home/apt,True,True,4,262,4.86,138,2,False
+Redland,Entire home/apt,True,False,1,249,4.97,240,4,False
+Bishopsworth,Private room,False,False,1,88,4.57,23,1,False
+Lockleaze,Private room,False,False,1,67,4.82,226,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,358,5.0,18,8,False
+Horfield,Private room,False,True,4,300,4.69,106,2,False
+Central,Entire home/apt,True,True,3,327,4.87,237,2,False
+Central,Entire home/apt,True,False,1,276,4.69,58,2,False
+Central,Entire home/apt,True,False,1,105,5.0,25,4,False
+Clifton Down,Entire home/apt,True,True,4,226,4.89,114,2,False
+Redland,Entire home/apt,True,False,1,43,5.0,25,9,False
+Lawrence Hill,Entire home/apt,True,True,47,241,4.84,349,6,False
+Horfield,Entire home/apt,True,False,1,270,4.67,3,1,False
+Cotham,Entire home/apt,True,False,2,255,4.82,111,4,False
+Central,Entire home/apt,True,True,3,345,4.9,254,2,False
+Clifton Down,Entire home/apt,True,True,4,268,4.9,108,2,False
+Clifton Down,Entire home/apt,True,True,129,268,4.66,93,2,False
+Clifton Down,Entire home/apt,True,True,129,324,4.41,95,2,False
+Clifton Down,Entire home/apt,True,True,129,352,4.43,42,2,False
+Clifton Down,Entire home/apt,True,True,129,347,4.31,51,2,False
+Redland,Private room,False,False,2,285,4.91,308,6,False
+Clifton,Entire home/apt,True,False,1,21,4.83,375,4,False
+Hartcliffe & Withywood,Private room,False,False,1,269,,0,1,False
+Easton,Private room,False,False,2,83,4.78,218,2,False
+Clifton,Entire home/apt,True,False,1,89,4.95,19,2,False
+Central,Entire home/apt,True,True,4,0,4.84,49,2,True
+Bishopsworth,Private room,False,False,1,77,4.95,77,2,False
+Ashley,Entire home/apt,True,False,2,267,4.95,259,2,False
+Cotham,Entire home/apt,True,True,4,316,4.91,929,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,162,4.96,80,2,False
+Clifton Down,Entire home/apt,True,True,129,303,4.29,70,2,False
+Ashley,Entire home/apt,True,False,1,0,4.93,54,2,True
+Central,Entire home/apt,True,False,1,256,4.81,291,4,False
+Clifton Down,Entire home/apt,True,True,129,109,4.57,239,2,False
+Cotham,Entire home/apt,True,True,47,103,4.87,159,4,False
+Easton,Entire home/apt,True,False,1,165,4.72,83,4,False
+Southville,Private room,False,False,1,57,4.57,7,1,False
+Redland,Entire home/apt,True,False,1,149,5.0,355,2,False
+Ashley,Private room,False,False,1,31,4.99,94,1,False
+Ashley,Entire home/apt,True,True,20,21,5.0,5,8,False
+Central,Entire home/apt,True,True,20,301,4.75,60,2,False
+Brislington West,Private room,False,False,2,365,,0,2,False
+Cotham,Entire home/apt,True,True,20,21,4.83,30,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,51,4.93,153,4,False
+Southville,Entire home/apt,True,True,22,86,4.79,81,6,False
+Easton,Entire home/apt,True,True,129,329,4.62,13,2,False
+Easton,Entire home/apt,True,True,129,339,4.44,32,4,False
+Easton,Entire home/apt,True,True,129,337,4.45,29,4,False
+Easton,Entire home/apt,True,True,129,357,4.33,15,4,False
+Easton,Entire home/apt,True,True,129,354,4.63,38,4,False
+Easton,Entire home/apt,True,True,129,349,4.17,18,4,False
+Easton,Entire home/apt,True,True,129,354,4.19,27,4,False
+Easton,Entire home/apt,True,True,129,337,4.39,28,4,False
+Easton,Entire home/apt,True,True,129,329,4.47,30,3,False
+Redland,Private room,False,False,1,326,4.99,73,1,False
+Southville,Entire home/apt,True,True,65,343,4.85,72,2,False
+Southville,Entire home/apt,True,False,1,153,4.91,67,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,5,365,4.57,23,4,False
+Central,Entire home/apt,True,True,13,325,4.77,374,6,False
+Clifton Down,Entire home/apt,True,False,1,39,4.83,30,4,False
+Cotham,Entire home/apt,True,True,5,348,4.62,157,3,False
+Knowle,Private room,False,False,2,54,4.9,39,1,False
+Lockleaze,Private room,False,False,2,80,4.88,60,2,False
+Central,Entire home/apt,True,False,1,76,4.84,99,4,False
+Southville,Entire home/apt,True,False,2,311,4.9,50,7,False
+Filwood,Private room,False,False,1,75,4.98,51,1,False
+Southville,Entire home/apt,True,False,2,340,4.81,107,2,False
+Southville,Entire home/apt,True,False,2,340,4.7,43,2,False
+Central,Entire home/apt,True,False,1,283,4.8,5,4,True
+Clifton Down,Entire home/apt,True,True,4,310,4.88,901,2,False
+Clifton,Entire home/apt,True,True,28,338,4.49,76,9,False
+Frome Vale,Entire home/apt,True,True,28,354,4.4,58,5,False
+Hengrove & Whitchurch Park,Private room,False,False,1,69,4.89,19,2,False
+Clifton Down,Entire home/apt,True,True,129,330,4.34,35,2,False
+Clifton Down,Entire home/apt,True,True,129,82,4.43,35,2,False
+Clifton Down,Entire home/apt,True,True,129,342,4.48,42,2,False
+Clifton Down,Entire home/apt,True,False,1,0,4.89,331,4,True
+Ashley,Entire home/apt,True,False,1,0,4.93,15,2,True
+Frome Vale,Entire home/apt,True,False,1,364,4.71,17,2,True
+Ashley,Private room,False,False,1,177,4.96,45,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,91,4.73,401,4,False
+Eastville,Entire home/apt,True,False,1,179,4.7,10,6,False
+Eastville,Private room,False,False,1,137,4.89,53,1,False
+Ashley,Entire home/apt,True,True,11,306,4.88,171,9,False
+Ashley,Entire home/apt,True,False,2,15,4.77,115,4,False
+Ashley,Entire home/apt,True,True,11,240,4.89,235,14,False
+Ashley,Entire home/apt,True,True,11,234,4.92,108,16,False
+Ashley,Entire home/apt,True,True,11,329,4.92,252,9,False
+Clifton,Entire home/apt,True,True,5,342,4.76,29,6,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,355,4.79,153,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,365,4.81,37,9,False
+Central,Private room,False,True,4,359,4.69,16,2,False
+Ashley,Entire home/apt,True,False,1,244,4.96,26,2,False
+Redland,Entire home/apt,True,False,1,12,4.97,66,4,False
+Ashley,Entire home/apt,True,True,11,332,4.72,210,6,False
+Bedminster,Entire home/apt,True,False,1,0,4.99,180,4,True
+Central,Entire home/apt,True,False,1,20,4.83,417,2,False
+Windmill Hill,Entire home/apt,True,False,1,178,5.0,4,4,False
+St George West,Private room,False,False,2,0,4.97,30,1,True
+St George West,Entire home/apt,True,False,2,0,4.98,40,2,True
+Central,Entire home/apt,True,True,18,303,4.42,19,16,False
+Clifton,Entire home/apt,True,True,5,60,4.61,160,2,False
+Clifton,Entire home/apt,True,False,1,24,4.6,119,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,287,4.67,9,5,False
+Ashley,Entire home/apt,True,True,11,321,4.69,176,4,False
+Central,Entire home/apt,True,False,1,337,4.84,256,4,False
+Ashley,Private room,False,False,1,5,4.69,36,2,False
+Avonmouth & Lawrence Weston,Private room,False,True,4,365,5.0,7,2,False
+Filwood,Entire home/apt,True,False,1,358,4.5,2,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,2,280,4.88,558,6,False
+Ashley,Private room,False,False,1,179,4.6,25,6,False
+Horfield,Private room,False,False,1,242,4.88,160,2,False
+Clifton,Entire home/apt,True,False,1,22,4.5,2,5,False
+Clifton,Entire home/apt,True,False,1,73,4.97,137,2,False
+Southville,Entire home/apt,True,True,3,0,4.57,76,4,True
+Windmill Hill,Private room,False,False,1,31,4.96,117,2,False
+Southville,Entire home/apt,True,False,2,25,4.58,77,4,False
+Knowle,Private room,False,False,1,174,5.0,129,2,False
+Clifton,Entire home/apt,True,False,1,0,4.89,47,4,True
+Ashley,Entire home/apt,True,True,17,293,4.51,96,2,False
+Easton,Private room,False,False,2,35,4.99,77,2,False
+Frome Vale,Private room,False,False,2,23,4.72,86,2,False
+Stoke Bishop,Entire home/apt,True,False,1,254,4.8,56,6,False
+Ashley,Private room,False,False,1,45,4.94,89,2,False
+Frome Vale,Entire home/apt,True,False,1,323,4.68,81,2,False
+Bishopston & Ashley Down,Private room,False,False,1,348,4.96,77,2,False
+Frome Vale,Private room,False,False,2,80,4.83,121,2,False
+Clifton Down,Entire home/apt,True,False,1,362,4.8,61,5,False
+Ashley,Private room,False,True,4,359,4.81,268,2,False
+Hillfields,Entire home/apt,True,True,22,75,4.88,8,7,False
+Ashley,Entire home/apt,True,False,2,265,4.91,77,4,False
+Central,Private room,False,False,1,241,4.95,99,1,False
+Ashley,Private room,False,True,4,88,4.74,194,2,False
+Ashley,Private room,False,True,4,350,4.69,185,2,False
+Southville,Entire home/apt,True,False,1,32,4.94,18,6,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,120,4.73,15,2,False
+Lawrence Hill,Entire home/apt,True,False,1,166,4.94,83,4,False
+St George Troopers Hill,Entire home/apt,True,False,2,245,4.92,190,2,False
+Clifton,Entire home/apt,True,False,1,305,4.93,248,7,False
+Central,Entire home/apt,True,False,1,310,4.84,230,4,False
+Central,Entire home/apt,True,False,1,365,4.63,24,4,False
+Lawrence Hill,Entire home/apt,True,True,17,330,4.43,99,2,False
+Bishopston & Ashley Down,Entire home/apt,True,True,25,0,4.81,53,4,True
+Ashley,Entire home/apt,True,True,17,295,4.61,97,4,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,48,4.89,94,6,False
+Ashley,Entire home/apt,True,True,11,344,4.85,266,6,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,94,4.85,240,4,False
+Horfield,Entire home/apt,True,False,1,262,4.75,185,2,False
+Central,Private room,False,False,1,328,4.96,26,2,False
+Redland,Entire home/apt,True,False,1,57,4.78,114,2,False
+Clifton Down,Entire home/apt,True,False,1,17,4.96,51,4,False
+Eastville,Private room,False,True,3,43,4.91,11,1,False
+Southville,Entire home/apt,True,False,1,341,4.76,42,4,False
+Ashley,Private room,False,True,3,180,4.94,18,2,False
+Horfield,Entire home/apt,True,False,1,86,4.93,301,2,False
+Lawrence Hill,Entire home/apt,True,True,129,322,4.61,49,6,False
+Bishopsworth,Private room,False,True,3,336,4.84,25,2,False
+Bishopsworth,Private room,False,True,3,356,4.86,28,1,False
+Bishopsworth,Private room,False,True,3,89,4.89,9,3,False
+St George West,Private room,False,False,1,87,5.0,10,1,False
+Hillfields,Entire home/apt,True,False,1,85,4.97,33,4,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,58,4.99,71,6,False
+Windmill Hill,Entire home/apt,True,False,1,125,4.76,49,2,False
+Brislington West,Entire home/apt,True,False,1,28,4.98,40,10,False
+Clifton,Entire home/apt,True,False,2,193,4.89,46,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,307,4.97,192,2,False
+Ashley,Private room,False,False,1,96,4.91,22,2,False
+Hillfields,Entire home/apt,True,True,5,327,4.87,23,7,False
+Ashley,Private room,False,True,3,337,4.77,22,1,False
+Ashley,Entire home/apt,True,True,17,309,4.33,54,2,False
+Knowle,Private room,False,False,1,362,,0,1,False
+St George Central,Entire home/apt,True,False,1,157,4.91,105,4,False
+Lockleaze,Entire home/apt,True,False,2,260,4.86,44,6,False
+Southville,Entire home/apt,True,True,3,0,4.95,39,6,True
+Clifton Down,Entire home/apt,True,True,5,332,4.43,23,4,False
+Central,Entire home/apt,True,True,33,268,3.96,23,4,False
+Central,Entire home/apt,True,True,33,206,4.0,8,2,False
+Central,Entire home/apt,True,True,33,272,4.22,9,2,False
+Clifton Down,Entire home/apt,True,True,33,270,4.5,10,2,False
+Central,Entire home/apt,True,True,33,277,4.51,111,2,False
+Clifton Down,Entire home/apt,True,True,33,273,4.48,159,4,False
+Clifton Down,Entire home/apt,True,True,33,273,4.33,9,2,False
+Central,Entire home/apt,True,True,33,277,4.53,410,4,False
+Central,Entire home/apt,True,True,33,256,4.3,77,4,False
+Clifton Down,Entire home/apt,True,True,33,226,4.61,163,4,False
+Clifton,Entire home/apt,True,True,33,278,3.98,56,2,False
+Clifton,Entire home/apt,True,True,33,279,4.28,131,2,False
+Clifton,Entire home/apt,True,True,33,240,4.13,94,4,False
+Eastville,Private room,False,False,1,365,5.0,1,1,True
+Bishopston & Ashley Down,Entire home/apt,True,False,2,365,4.71,7,5,False
+Southville,Entire home/apt,True,False,1,253,4.92,218,2,False
+Easton,Entire home/apt,True,False,1,267,5.0,1,4,False
+Windmill Hill,Entire home/apt,True,False,1,31,4.69,65,4,False
+Frome Vale,Entire home/apt,True,False,1,33,4.5,14,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,0,4.95,76,4,True
+Southville,Private room,False,True,8,150,4.87,38,1,True
+Lawrence Hill,Entire home/apt,True,False,1,260,4.98,334,3,False
+St George West,Entire home/apt,True,False,1,252,4.83,42,4,False
+Clifton,Entire home/apt,True,False,1,77,4.73,79,3,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,267,4.72,100,4,False
+Windmill Hill,Private room,False,False,1,214,5.0,6,2,False
+Lawrence Hill,Entire home/apt,True,False,1,0,4.55,67,6,True
+Bedminster,Private room,False,False,1,24,4.98,129,1,False
+Easton,Entire home/apt,True,False,1,168,4.87,47,2,False
+Southmead,Entire home/apt,True,False,2,318,4.78,40,5,False
+Ashley,Entire home/apt,True,True,28,88,4.24,17,4,False
+Cotham,Private room,False,False,2,150,4.97,33,1,False
+Bedminster,Private room,False,True,9,318,4.6,20,3,False
+Southville,Private room,False,True,9,327,4.67,9,3,False
+Southville,Private room,False,True,9,320,4.8,40,3,False
+Southville,Private room,False,True,9,308,4.7,23,3,False
+Southville,Private room,False,True,9,312,4.82,68,4,False
+Bedminster,Entire home/apt,True,True,9,292,4.87,115,16,False
+Central,Private room,False,False,2,9,4.68,247,1,False
+Redland,Entire home/apt,True,False,1,294,4.99,285,2,False
+Redland,Entire home/apt,True,False,1,65,5.0,13,7,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,364,4.76,17,2,False
+St George Central,Entire home/apt,True,True,18,346,4.37,89,13,False
+Hotwells & Harbourside,Entire home/apt,True,True,17,344,4.54,41,2,False
+St George West,Entire home/apt,True,True,13,0,4.9,81,4,True
+Clifton Down,Entire home/apt,True,False,1,358,4.84,49,2,False
+Central,Entire home/apt,True,False,2,0,4.68,19,4,True
+Bedminster,Private room,False,False,1,152,4.95,147,1,False
+Knowle,Private room,False,False,2,342,4.96,71,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,358,4.85,26,9,False
+Cotham,Entire home/apt,True,False,1,39,4.8,182,2,False
+Bishopsworth,Private room,False,True,3,345,,0,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,0,4.43,35,4,True
+St George West,Entire home/apt,True,False,2,9,5.0,23,2,True
+Clifton Down,Entire home/apt,True,True,47,125,4.98,89,4,False
+Clifton Down,Entire home/apt,True,True,47,105,4.98,150,4,False
+Clifton Down,Entire home/apt,True,True,47,318,4.94,107,4,False
+Brislington West,Private room,False,False,1,357,4.87,127,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,17,331,4.4,25,2,False
+Ashley,Entire home/apt,True,True,11,335,4.79,177,6,False
+Ashley,Entire home/apt,True,False,2,16,4.73,15,4,True
+Frome Vale,Entire home/apt,True,False,1,236,4.88,89,5,False
+Eastville,Entire home/apt,True,False,1,69,4.92,24,8,False
+Hotwells & Harbourside,Entire home/apt,True,True,17,336,4.31,32,2,False
+Clifton Down,Entire home/apt,True,True,47,112,4.96,146,4,False
+Stoke Bishop,Entire home/apt,True,False,1,276,5.0,56,2,False
+Central,Entire home/apt,True,False,1,237,4.47,152,2,False
+Stockwood,Entire home/apt,True,True,22,21,4.54,13,8,False
+Ashley,Entire home/apt,True,False,1,287,4.96,534,3,False
+Clifton Down,Entire home/apt,True,True,47,116,4.93,68,4,False
+Clifton Down,Entire home/apt,True,True,47,105,4.99,138,8,False
+Clifton Down,Entire home/apt,True,True,47,125,4.95,103,4,False
+Redland,Entire home/apt,True,False,1,266,5.0,1,6,False
+Cotham,Entire home/apt,True,False,1,318,4.89,263,2,False
+Bishopsworth,Entire home/apt,True,False,1,268,4.0,1,2,False
+Southville,Entire home/apt,True,False,2,0,4.83,30,8,True
+Clifton Down,Private room,False,False,1,339,4.84,19,2,False
+Easton,Entire home/apt,True,False,1,0,4.96,24,8,True
+Brislington West,Entire home/apt,True,False,1,0,4.88,43,6,True
+Clifton,Entire home/apt,True,False,1,135,4.93,231,2,False
+Stoke Bishop,Entire home/apt,True,True,28,346,4.77,61,4,False
+Redland,Entire home/apt,True,False,1,18,5.0,14,8,False
+Brislington East,Entire home/apt,True,True,22,67,4.57,35,4,False
+Ashley,Private room,False,False,1,364,5.0,3,2,False
+Henbury & Brentry,Private room,False,False,1,365,4.72,18,2,False
+Knowle,Entire home/apt,True,False,1,318,4.83,18,4,False
+Ashley,Entire home/apt,True,False,1,3,5.0,33,4,False
+Stoke Bishop,Private room,False,True,3,77,4.67,54,1,True
+Windmill Hill,Entire home/apt,True,False,1,11,4.4,47,4,True
+Stoke Bishop,Private room,False,False,1,57,4.91,43,2,False
+Bedminster,Entire home/apt,True,False,1,307,4.64,101,4,False
+Ashley,Entire home/apt,True,False,1,179,4.77,22,2,False
+Cotham,Entire home/apt,True,False,1,11,5.0,3,2,False
+Easton,Entire home/apt,True,False,1,178,5.0,2,5,False
+Clifton Down,Entire home/apt,True,True,47,135,4.95,61,4,False
+Cotham,Entire home/apt,True,True,47,141,4.79,58,4,False
+Stockwood,Entire home/apt,True,True,22,90,4.56,16,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,350,4.5,10,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,332,4.64,11,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,277,1.0,1,2,False
+Central,Entire home/apt,True,True,33,301,4.57,7,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,344,4.2,5,1,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,317,4.5,4,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,311,4.33,3,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,303,3.5,2,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,346,4.0,4,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,353,4.45,20,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,33,291,3.33,3,2,False
+Southville,Entire home/apt,True,True,129,153,4.47,70,4,False
+Eastville,Entire home/apt,True,False,1,359,,0,4,False
+Cotham,Entire home/apt,True,False,1,358,,0,5,False
+Cotham,Entire home/apt,True,False,1,362,4.95,22,7,False
+Clifton,Entire home/apt,True,False,1,349,4.74,135,4,False
+Bishopston & Ashley Down,Private room,False,False,2,334,4.94,89,2,False
+Ashley,Entire home/apt,True,True,47,329,4.78,136,6,False
+Avonmouth & Lawrence Weston,Private room,False,False,1,22,4.94,94,1,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,180,5.0,1,5,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,159,4.0,1,6,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,361,4.83,12,10,False
+Eastville,Entire home/apt,True,True,3,26,4.88,33,2,False
+Windmill Hill,Entire home/apt,True,False,1,361,5.0,1,4,False
+Southville,Entire home/apt,True,True,9,326,4.84,44,12,False
+Brislington West,Entire home/apt,True,True,3,355,4.91,55,10,False
+Hotwells & Harbourside,Private room,False,False,1,0,4.96,156,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,137,4.5,2,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,365,,0,4,True
+Brislington West,Private room,False,False,1,327,4.98,213,1,False
+Clifton,Entire home/apt,True,True,129,305,4.1,21,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,142,4.85,20,2,False
+St George Central,Entire home/apt,True,False,2,121,4.46,82,5,False
+Clifton Down,Entire home/apt,True,True,47,60,4.94,107,4,False
+Windmill Hill,Private room,False,True,5,1,4.69,26,1,True
+Clifton Down,Entire home/apt,True,False,2,277,4.75,4,2,False
+Cotham,Private room,False,False,1,364,4.89,109,4,False
+Clifton,Entire home/apt,True,False,1,284,4.73,22,2,False
+Southville,Entire home/apt,True,True,9,331,4.87,53,6,False
+Windmill Hill,Entire home/apt,True,True,5,178,4.18,11,5,False
+Ashley,Entire home/apt,True,False,1,6,4.98,53,4,False
+Brislington East,Entire home/apt,True,False,1,19,4.89,47,8,False
+Clifton Down,Entire home/apt,True,True,22,178,4.67,3,6,False
+Southville,Entire home/apt,True,True,9,334,4.86,35,6,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,364,4.56,27,8,False
+Redland,Entire home/apt,True,False,1,0,5.0,20,4,True
+Ashley,Private room,False,False,1,56,4.87,252,1,False
+Bedminster,Private room,False,False,1,64,4.93,321,2,False
+Clifton Down,Entire home/apt,True,False,1,267,4.96,163,2,False
+St George Central,Private room,False,False,2,0,4.76,55,2,True
+Ashley,Entire home/apt,True,True,28,355,4.29,14,4,False
+Frome Vale,Private room,False,False,1,69,4.97,279,1,False
+St George Central,Entire home/apt,True,False,1,88,4.5,2,2,False
+Central,Entire home/apt,True,False,1,206,4.98,60,3,False
+Windmill Hill,Private room,False,False,1,356,5.0,18,4,False
+Redland,Entire home/apt,True,False,1,173,4.72,18,6,False
+Cotham,Entire home/apt,True,False,1,0,5.0,4,4,True
+Hotwells & Harbourside,Entire home/apt,True,False,1,315,4.85,123,2,False
+Redland,Private room,False,True,4,323,4.92,83,2,False
+Brislington East,Entire home/apt,True,False,1,281,5.0,29,16,False
+Lawrence Hill,Entire home/apt,True,True,33,264,4.48,77,4,False
+Lawrence Hill,Entire home/apt,True,True,33,262,4.72,201,6,False
+Lawrence Hill,Entire home/apt,True,True,33,265,4.55,118,6,False
+Lawrence Hill,Entire home/apt,True,True,33,272,4.75,104,8,False
+Southville,Private room,False,False,2,0,5.0,46,1,True
+Ashley,Private room,False,False,1,56,5.0,30,4,False
+Hartcliffe & Withywood,Private room,False,False,1,269,,0,2,False
+Bishopsworth,Private room,False,False,1,363,4.87,97,2,False
+Clifton Down,Entire home/apt,True,False,2,225,4.64,44,5,False
+Central,Entire home/apt,True,True,129,330,4.64,42,2,False
+Ashley,Entire home/apt,True,True,47,322,4.81,140,8,False
+Ashley,Entire home/apt,True,True,17,308,4.77,35,2,False
+Central,Entire home/apt,True,False,1,44,4.78,63,2,False
+Brislington West,Entire home/apt,True,False,1,362,4.63,27,6,False
+Central,Entire home/apt,True,True,129,255,4.43,160,2,False
+Ashley,Private room,False,True,3,329,4.93,15,1,False
+Central,Private room,False,False,1,238,4.91,128,1,False
+Windmill Hill,Entire home/apt,True,False,1,317,4.9,104,4,False
+Henbury & Brentry,Entire home/apt,True,True,22,90,4.82,11,7,False
+Windmill Hill,Entire home/apt,True,True,3,2,4.2,10,6,False
+St George Central,Entire home/apt,True,False,1,358,5.0,1,2,False
+Hengrove & Whitchurch Park,Private room,False,False,1,354,4.95,62,2,False
+Avonmouth & Lawrence Weston,Private room,False,True,4,365,5.0,13,2,False
+Avonmouth & Lawrence Weston,Private room,False,True,4,365,5.0,4,2,False
+Ashley,Entire home/apt,True,False,1,328,4.83,12,4,False
+Clifton,Entire home/apt,True,True,3,33,4.87,103,2,False
+Clifton Down,Entire home/apt,True,False,1,116,4.93,104,2,False
+Eastville,Private room,False,True,3,39,4.81,52,1,False
+Avonmouth & Lawrence Weston,Private room,False,True,4,359,4.9,21,1,False
+Southmead,Entire home/apt,True,False,2,0,4.95,19,2,True
+Cotham,Entire home/apt,True,False,1,318,4.95,172,4,False
+Knowle,Entire home/apt,True,False,1,87,5.0,3,4,False
+Lawrence Hill,Entire home/apt,True,True,129,345,4.45,89,4,False
+Cotham,Entire home/apt,True,False,1,338,4.98,112,4,False
+Clifton,Entire home/apt,True,False,1,336,4.76,148,2,False
+Clifton Down,Entire home/apt,True,False,1,312,4.9,21,4,False
+Bedminster,Private room,False,False,1,84,4.93,237,2,False
+Central,Entire home/apt,True,True,129,55,4.41,17,2,False
+Clifton,Entire home/apt,True,False,1,283,4.85,116,4,False
+Central,Entire home/apt,True,False,2,31,4.81,54,4,False
+Cotham,Entire home/apt,True,True,22,164,5.0,3,4,False
+Ashley,Private room,False,True,4,89,4.47,47,2,False
+Ashley,Entire home/apt,True,True,5,73,4.49,72,2,False
+Cotham,Entire home/apt,True,False,1,73,4.9,134,7,True
+Clifton Down,Entire home/apt,True,True,4,8,,0,3,True
+Ashley,Entire home/apt,True,True,5,88,4.25,36,2,False
+Southville,Entire home/apt,True,True,47,287,4.92,226,6,False
+Central,Entire home/apt,True,True,129,295,4.57,54,2,False
+Clifton Down,Entire home/apt,True,False,1,312,4.91,159,8,False
+Stoke Bishop,Entire home/apt,True,False,2,209,4.9,60,11,False
+Ashley,Entire home/apt,True,True,5,74,4.24,41,2,False
+Ashley,Entire home/apt,True,True,5,75,4.51,51,2,False
+Hengrove & Whitchurch Park,Entire home/apt,True,True,4,351,4.95,170,6,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,81,4.76,67,6,False
+Brislington West,Entire home/apt,True,False,1,224,4.72,170,6,False
+Ashley,Private room,False,True,4,204,4.78,69,4,False
+Central,Private room,False,True,3,348,4.92,26,2,False
+Cotham,Entire home/apt,True,True,5,360,4.29,24,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,171,4.97,66,1,False
+Bedminster,Private room,False,False,1,79,4.96,111,2,False
+Frome Vale,Private room,False,False,1,352,4.92,149,2,False
+Ashley,Entire home/apt,True,True,17,320,4.44,27,2,False
+Ashley,Entire home/apt,True,True,17,308,4.29,41,2,False
+Stoke Bishop,Entire home/apt,True,False,1,363,5.0,7,8,False
+Clifton Down,Entire home/apt,True,True,3,23,4.71,48,5,False
+Brislington West,Private room,False,False,1,358,,0,1,False
+Ashley,Private room,False,True,4,204,4.85,87,4,False
+Clifton Down,Entire home/apt,True,False,1,0,4.97,35,6,True
+Clifton Down,Entire home/apt,True,True,3,204,4.35,97,3,False
+Eastville,Private room,False,True,3,0,4.76,17,2,True
+Ashley,Entire home/apt,True,False,1,0,5.0,13,2,True
+Bishopston & Ashley Down,Private room,False,False,1,298,4.92,131,2,False
+Horfield,Private room,False,True,4,233,4.74,34,2,False
+Frome Vale,Entire home/apt,True,False,1,236,4.94,71,2,False
+Ashley,Private room,False,True,13,57,4.78,69,1,False
+Clifton Down,Entire home/apt,True,True,47,95,5.0,19,12,False
+Central,Entire home/apt,True,True,129,130,4.58,81,2,False
+Brislington West,Entire home/apt,True,True,3,0,4.69,151,5,True
+Clifton,Entire home/apt,True,True,47,0,4.91,149,4,True
+Ashley,Private room,False,True,7,1,4.88,221,1,True
+Central,Entire home/apt,True,True,33,279,3.8,10,1,False
+Bishopston & Ashley Down,Entire home/apt,True,False,2,324,4.87,278,6,False
+Horfield,Private room,False,False,1,272,5.0,3,2,False
+Clifton Down,Entire home/apt,True,True,4,340,4.59,86,4,False
+Filwood,Private room,False,False,1,364,3.67,3,2,False
+Bishopsworth,Entire home/apt,True,False,1,235,4.95,61,4,False
+Southville,Entire home/apt,True,False,1,129,4.92,50,6,False
+Central,Private room,False,False,1,364,,0,4,False
+Eastville,Private room,False,True,3,37,4.82,104,1,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,364,4.93,14,6,False
+Brislington West,Private room,False,True,7,0,4.73,22,1,True
+Lockleaze,Private room,False,False,2,248,4.99,78,2,False
+St George West,Entire home/apt,True,False,1,102,4.86,21,2,False
+Windmill Hill,Entire home/apt,True,False,1,311,4.92,368,2,False
+Brislington East,Entire home/apt,True,False,1,362,,0,6,False
+Ashley,Entire home/apt,True,False,1,364,,0,10,False
+Henbury & Brentry,Private room,False,False,2,359,4.22,18,1,False
+Ashley,Private room,False,False,1,354,4.87,15,2,False
+Windmill Hill,Entire home/apt,True,False,1,146,4.94,34,4,False
+Southville,Entire home/apt,True,False,1,299,4.98,238,2,False
+Frome Vale,Entire home/apt,True,False,1,0,4.82,62,4,True
+Hengrove & Whitchurch Park,Private room,False,False,1,40,5.0,6,2,False
+Central,Entire home/apt,True,True,20,328,4.78,68,2,False
+Brislington East,Entire home/apt,True,False,1,0,5.0,24,2,True
+Windmill Hill,Entire home/apt,True,False,1,86,4.83,265,2,False
+Eastville,Entire home/apt,True,False,1,73,5.0,4,6,False
+Henbury & Brentry,Private room,False,False,1,15,5.0,3,2,True
+Ashley,Private room,False,False,1,320,4.82,202,2,False
+Southville,Entire home/apt,True,False,1,0,5.0,3,8,True
+Clifton,Entire home/apt,True,True,3,194,4.93,83,4,False
+St George Troopers Hill,Private room,False,False,1,236,5.0,1,1,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,180,,0,5,False
+Lawrence Hill,Entire home/apt,True,True,20,362,3.9,10,4,False
+Easton,Entire home/apt,True,True,20,357,3.91,22,4,False
+Lawrence Hill,Entire home/apt,True,True,20,356,4.43,42,6,False
+Lawrence Hill,Entire home/apt,True,True,20,159,4.25,12,4,False
+Lawrence Hill,Entire home/apt,True,True,20,180,4.55,11,6,False
+Lawrence Hill,Entire home/apt,True,True,20,159,4.82,17,6,False
+Lawrence Hill,Entire home/apt,True,True,20,178,4.5,32,8,False
+Lawrence Hill,Entire home/apt,True,True,20,172,4.57,60,8,False
+Clifton,Entire home/apt,True,True,20,170,4.42,26,6,False
+Frome Vale,Entire home/apt,True,False,2,89,4.5,2,7,False
+Redland,Private room,False,False,2,37,4.99,107,2,False
+Avonmouth & Lawrence Weston,Private room,False,False,1,359,4.83,52,2,False
+Knowle,Entire home/apt,True,False,1,314,4.76,29,4,False
+Redland,Entire home/apt,True,False,1,259,5.0,14,8,False
+Bedminster,Private room,False,False,1,346,5.0,3,1,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,337,5.0,4,2,False
+St George Central,Entire home/apt,True,False,1,337,4.93,114,10,False
+Ashley,Private room,False,False,1,0,4.9,67,1,True
+Henbury & Brentry,Private room,False,False,2,359,5.0,2,2,False
+Ashley,Entire home/apt,True,True,12,0,4.11,36,1,True
+Central,Entire home/apt,True,True,3,303,4.87,110,2,False
+Lawrence Hill,Entire home/apt,True,True,20,150,4.5,14,4,False
+Ashley,Private room,False,True,7,0,4.91,129,1,True
+Filwood,Entire home/apt,True,False,1,89,5.0,2,6,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,348,4.92,150,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,330,4.89,161,4,False
+Knowle,Private room,False,True,3,364,5.0,2,1,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,335,5.0,6,8,False
+Ashley,Private room,False,True,7,1,4.97,71,1,True
+Stoke Bishop,Private room,False,False,1,138,5.0,5,1,False
+Brislington West,Entire home/apt,True,False,2,365,,0,3,False
+Clifton,Entire home/apt,True,True,3,246,4.8,114,2,False
+Cotham,Private room,False,True,3,255,4.9,59,1,False
+Clifton,Entire home/apt,True,False,1,59,5.0,3,2,False
+Clifton,Entire home/apt,True,False,1,0,4.97,160,2,True
+Ashley,Entire home/apt,True,True,17,321,4.59,17,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,30,4.2,5,4,False
+Brislington West,Entire home/apt,True,False,2,365,,0,3,False
+Southville,Private room,False,False,1,333,4.94,68,2,False
+Clifton Down,Private room,False,False,1,64,4.91,122,2,False
+Horfield,Private room,False,True,7,275,4.84,283,1,False
+Southville,Private room,False,False,2,317,4.38,8,3,False
+Frome Vale,Entire home/apt,True,False,1,337,4.98,231,4,False
+Clifton,Entire home/apt,True,True,3,252,4.81,64,2,False
+Central,Entire home/apt,True,True,129,269,4.03,39,2,False
+Clifton,Entire home/apt,True,False,2,0,5.0,20,2,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,365,,0,5,False
+Clifton,Entire home/apt,True,True,20,162,4.0,7,6,False
+Redland,Private room,False,False,1,199,4.94,66,4,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,278,4.91,35,5,False
+Clifton,Entire home/apt,True,True,3,288,5.0,2,9,False
+Redland,Entire home/apt,True,False,2,343,4.91,185,4,False
+Lockleaze,Private room,False,False,1,340,5.0,2,2,False
+Easton,Private room,False,False,2,0,4.83,12,2,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,90,5.0,1,5,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,11,4.88,49,4,False
+Central,Entire home/apt,True,True,5,0,4.62,85,4,True
+Ashley,Private room,False,False,1,160,4.94,116,2,False
+Southville,Entire home/apt,True,False,1,318,4.93,30,4,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,15,4.93,127,4,False
+St George Central,Private room,False,True,5,358,4.32,22,2,False
+Frome Vale,Entire home/apt,True,False,1,23,5.0,5,2,False
+Clifton Down,Entire home/apt,True,True,4,353,4.64,84,2,False
+Cotham,Entire home/apt,True,False,1,349,4.94,186,5,False
+Ashley,Entire home/apt,True,False,1,0,4.83,6,4,True
+Bishopston & Ashley Down,Private room,False,False,2,179,,0,2,False
+Central,Entire home/apt,True,True,18,322,4.56,25,6,False
+Clifton Down,Entire home/apt,True,False,1,204,4.79,139,3,False
+Central,Entire home/apt,True,False,1,317,4.84,123,6,False
+Central,Entire home/apt,True,False,1,333,4.78,74,3,False
+Cotham,Entire home/apt,True,False,1,62,4.94,102,2,False
+Clifton,Entire home/apt,True,False,2,241,4.61,257,4,False
+Southville,Entire home/apt,True,False,1,306,4.99,74,2,False
+Horfield,Entire home/apt,True,False,1,76,4.86,22,8,False
+Ashley,Entire home/apt,True,False,1,0,5.0,7,4,True
+Hotwells & Harbourside,Entire home/apt,True,False,1,302,4.94,79,6,False
+Hartcliffe & Withywood,Entire home/apt,True,True,5,180,5.0,4,4,False
+Hartcliffe & Withywood,Entire home/apt,True,True,5,188,5.0,9,4,False
+Lawrence Hill,Entire home/apt,True,False,1,0,4.59,34,2,True
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,334,4.87,247,2,False
+Stockwood,Private room,False,False,1,359,4.93,147,1,False
+Horfield,Private room,False,True,4,34,,0,2,False
+Central,Entire home/apt,True,True,129,0,4.17,6,6,True
+Hartcliffe & Withywood,Entire home/apt,True,True,5,365,4.2,5,4,False
+Clifton,Entire home/apt,True,True,129,303,4.45,51,2,False
+Clifton,Entire home/apt,True,True,129,274,4.56,86,2,False
+Clifton,Entire home/apt,True,True,129,300,4.66,32,2,False
+Clifton,Entire home/apt,True,True,129,342,4.52,71,2,False
+Clifton,Entire home/apt,True,True,129,316,4.66,32,2,False
+Bishopsworth,Entire home/apt,True,False,1,158,4.94,50,5,False
+Central,Entire home/apt,True,True,20,308,4.81,101,2,False
+Central,Entire home/apt,True,False,1,338,4.93,100,4,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,325,5.0,13,7,False
+Henbury & Brentry,Entire home/apt,True,True,22,90,5.0,7,4,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,361,4.86,22,7,False
+Windmill Hill,Entire home/apt,True,False,1,254,4.89,19,4,False
+Knowle,Entire home/apt,True,False,1,15,4.93,190,4,False
+Ashley,Entire home/apt,True,True,3,339,4.77,98,2,False
+Frome Vale,Entire home/apt,True,True,3,358,4.47,17,2,False
+Horfield,Entire home/apt,True,False,1,102,4.53,32,9,False
+Central,Private room,False,True,3,312,4.86,51,2,False
+Stoke Bishop,Entire home/apt,True,False,2,86,4.97,72,4,False
+Cotham,Entire home/apt,True,False,1,82,4.86,28,4,False
+Cotham,Entire home/apt,True,True,4,37,4.92,26,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,0,5.0,4,2,True
+Ashley,Entire home/apt,True,True,3,305,4.86,91,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,41,4.95,109,4,False
+Lockleaze,Private room,False,False,1,82,4.96,247,1,False
+Ashley,Private room,False,False,1,53,5.0,1,1,False
+Ashley,Entire home/apt,True,False,1,0,4.97,31,4,True
+Ashley,Private room,False,False,1,66,,0,1,False
+Eastville,Entire home/apt,True,False,1,267,4.91,11,6,False
+Eastville,Entire home/apt,True,True,5,365,5.0,2,8,False
+Lockleaze,Entire home/apt,True,True,22,83,5.0,5,7,False
+Central,Entire home/apt,True,True,34,0,4.65,20,5,True
+Bishopston & Ashley Down,Entire home/apt,True,True,3,3,5.0,11,4,True
+Bishopston & Ashley Down,Private room,False,True,3,9,4.91,44,2,False
+Frome Vale,Entire home/apt,True,True,3,150,4.67,58,4,False
+Lawrence Hill,Private room,False,False,1,197,4.85,310,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,343,4.81,95,8,False
+Clifton,Entire home/apt,True,True,129,350,4.35,51,2,False
+Brislington East,Private room,False,True,4,91,4.85,27,1,False
+Central,Entire home/apt,True,False,1,268,4.55,11,2,False
+Clifton,Entire home/apt,True,False,1,266,4.88,74,3,False
+Frome Vale,Entire home/apt,True,True,3,327,4.76,21,5,False
+Windmill Hill,Entire home/apt,True,True,22,0,4.67,18,4,True
+Clifton Down,Entire home/apt,True,True,65,339,4.8,45,4,False
+Clifton Down,Entire home/apt,True,True,65,304,4.38,34,4,False
+Clifton Down,Entire home/apt,True,True,65,363,4.46,26,7,False
+Clifton Down,Entire home/apt,True,True,65,352,4.69,49,8,False
+Southmead,Entire home/apt,True,True,28,70,,0,8,True
+Lawrence Hill,Private room,False,False,2,0,4.89,66,2,True
+Lawrence Hill,Entire home/apt,True,False,1,0,4.5,2,7,True
+Southville,Entire home/apt,True,False,1,344,4.72,90,4,False
+Southville,Entire home/apt,True,False,1,0,5.0,17,4,True
+Southville,Entire home/apt,True,True,47,96,4.88,113,4,False
+St George West,Entire home/apt,True,False,1,0,4.81,21,3,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,357,5.0,8,4,False
+Southville,Entire home/apt,True,False,1,192,4.93,42,2,False
+Southville,Entire home/apt,True,False,2,0,4.75,12,2,True
+Ashley,Entire home/apt,True,True,17,316,4.57,44,4,False
+St George Central,Entire home/apt,True,False,1,308,4.93,96,12,False
+Bishopsworth,Entire home/apt,True,False,1,72,4.91,114,3,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,217,4.5,2,2,False
+Brislington West,Entire home/apt,True,False,1,0,5.0,40,2,True
+Windmill Hill,Entire home/apt,True,False,2,148,4.83,46,8,False
+Brislington East,Entire home/apt,True,False,1,68,5.0,4,5,False
+Easton,Entire home/apt,True,False,1,332,5.0,5,4,False
+Clifton,Entire home/apt,True,False,1,288,4.91,182,5,False
+Brislington West,Entire home/apt,True,False,2,345,4.94,53,4,False
+Southville,Entire home/apt,True,False,1,314,4.63,54,5,False
+Horfield,Entire home/apt,True,False,1,211,4.87,23,6,False
+Cotham,Entire home/apt,True,True,4,350,4.48,27,2,False
+Horfield,Entire home/apt,True,True,129,351,4.35,23,2,False
+Horfield,Entire home/apt,True,True,129,349,4.56,16,2,False
+Clifton Down,Entire home/apt,True,True,22,359,4.78,18,6,False
+Clifton Down,Entire home/apt,True,True,22,164,,0,6,False
+Brislington West,Entire home/apt,True,True,4,272,4.82,101,8,False
+Redland,Entire home/apt,True,True,28,360,4.67,3,4,False
+Redland,Entire home/apt,True,True,28,323,5.0,2,4,False
+Redland,Entire home/apt,True,True,28,358,4.44,9,2,False
+Redland,Entire home/apt,True,True,28,354,4.14,7,2,False
+Redland,Entire home/apt,True,True,28,344,5.0,3,4,False
+Windmill Hill,Entire home/apt,True,False,2,118,4.82,62,2,False
+Cotham,Entire home/apt,True,True,4,352,4.59,160,2,False
+Eastville,Private room,False,False,2,8,4.96,82,2,True
+Bedminster,Entire home/apt,True,False,1,0,4.93,29,2,True
+Clifton,Entire home/apt,True,True,129,207,4.61,36,4,False
+Ashley,Entire home/apt,True,False,1,117,4.89,57,6,False
+Filwood,Entire home/apt,True,False,1,321,4.9,29,9,False
+Clifton,Entire home/apt,True,False,1,76,4.97,63,2,False
+Hengrove & Whitchurch Park,Entire home/apt,True,False,1,360,,0,4,False
+Lawrence Hill,Private room,False,False,1,340,4.92,77,2,False
+Clifton Down,Entire home/apt,True,True,22,354,4.96,23,4,False
+Clifton Down,Entire home/apt,True,True,22,165,4.67,3,4,False
+Ashley,Entire home/apt,True,False,2,64,5.0,9,4,False
+Eastville,Private room,False,False,1,363,4.93,41,1,False
+Clifton Down,Entire home/apt,True,True,22,300,4.91,32,4,False
+Ashley,Private room,False,False,1,257,4.89,97,2,False
+Cotham,Entire home/apt,True,True,4,354,4.49,81,2,False
+Southville,Entire home/apt,True,False,2,0,4.78,18,5,True
+Clifton Down,Entire home/apt,True,True,22,165,5.0,3,4,False
+Clifton Down,Entire home/apt,True,True,22,332,4.76,21,4,False
+Eastville,Private room,False,False,1,28,5.0,15,1,False
+Easton,Private room,False,False,1,128,5.0,20,2,False
+Redland,Entire home/apt,True,False,1,66,4.86,118,4,False
+Filwood,Private room,False,True,3,78,4.5,4,1,True
+Filwood,Private room,False,True,3,109,4.0,5,1,True
+Southmead,Private room,False,False,1,130,4.92,258,2,False
+Southville,Entire home/apt,True,True,47,214,4.84,100,6,False
+Frome Vale,Private room,False,False,2,203,4.95,38,1,False
+Eastville,Private room,False,False,1,88,4.96,54,2,False
+Easton,Entire home/apt,True,False,1,174,4.86,42,6,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,261,4.93,143,4,False
+Central,Entire home/apt,True,False,1,136,4.83,135,10,False
+Cotham,Entire home/apt,True,False,1,364,5.0,12,6,False
+Central,Entire home/apt,True,True,129,355,3.77,13,2,False
+Easton,Entire home/apt,True,False,1,127,5.0,12,4,False
+Southville,Entire home/apt,True,False,1,16,4.81,104,4,False
+Windmill Hill,Entire home/apt,True,False,1,172,4.89,47,4,True
+Central,Entire home/apt,True,True,65,353,4.77,13,2,False
+Central,Entire home/apt,True,True,65,363,4.6,10,2,False
+Central,Entire home/apt,True,True,65,363,4.5,4,2,False
+Central,Entire home/apt,True,True,65,364,4.5,10,2,False
+St George West,Entire home/apt,True,False,1,250,4.84,76,2,False
+Clifton Down,Entire home/apt,True,False,1,3,4.98,108,4,True
+St George Central,Entire home/apt,True,False,1,348,4.94,83,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,163,4.99,77,4,False
+Central,Entire home/apt,True,False,1,129,4.74,46,4,False
+Ashley,Entire home/apt,True,True,17,313,4.68,19,4,False
+Lockleaze,Private room,False,True,5,323,4.88,16,1,False
+Central,Entire home/apt,True,True,20,311,4.8,82,2,False
+Stoke Bishop,Private room,False,False,2,207,5.0,34,1,False
+St George Troopers Hill,Entire home/apt,True,False,1,41,4.93,59,6,False
+Central,Entire home/apt,True,True,33,271,4.38,53,1,False
+St George Central,Private room,False,False,1,360,5.0,5,1,False
+Clifton Down,Entire home/apt,True,True,4,6,4.95,148,2,False
+Eastville,Private room,False,False,1,60,,0,2,False
+Horfield,Private room,False,False,1,85,5.0,8,1,False
+Bedminster,Private room,False,False,1,0,4.96,52,2,True
+Southville,Entire home/apt,True,True,3,221,4.92,113,2,False
+Central,Entire home/apt,True,True,9,334,4.72,25,2,True
+Central,Entire home/apt,True,True,9,334,4.75,12,2,True
+Central,Entire home/apt,True,False,1,227,4.75,24,4,False
+Clifton Down,Entire home/apt,True,True,9,334,4.81,62,3,True
+Clifton Down,Entire home/apt,True,True,9,340,4.73,41,2,True
+Ashley,Entire home/apt,True,True,17,307,4.33,9,2,False
+Knowle,Entire home/apt,True,True,3,268,4.86,7,15,False
+Lockleaze,Entire home/apt,True,False,1,238,,0,2,False
+Stockwood,Entire home/apt,True,True,28,26,5.0,1,11,False
+Southville,Entire home/apt,True,True,129,340,4.64,45,4,False
+Clifton,Entire home/apt,True,False,1,341,4.81,26,2,False
+Lawrence Hill,Entire home/apt,True,True,47,319,4.98,129,6,False
+Lawrence Hill,Entire home/apt,True,True,47,231,4.98,123,6,False
+Hartcliffe & Withywood,Entire home/apt,True,False,1,270,4.67,6,4,False
+Cotham,Entire home/apt,True,True,20,352,4.67,3,8,False
+Ashley,Entire home/apt,True,False,1,0,5.0,17,2,True
+Clifton Down,Entire home/apt,True,True,20,292,4.94,94,4,False
+Lawrence Hill,Entire home/apt,True,True,47,312,4.89,131,6,False
+Lawrence Hill,Entire home/apt,True,True,47,221,4.95,75,4,False
+Lawrence Hill,Entire home/apt,True,True,47,197,4.85,68,4,False
+Lawrence Hill,Entire home/apt,True,True,47,202,4.93,55,4,False
+Lawrence Hill,Entire home/apt,True,True,47,231,4.92,64,4,False
+Lawrence Hill,Entire home/apt,True,True,47,234,4.93,122,6,False
+Southville,Entire home/apt,True,False,1,55,4.94,93,2,False
+Cotham,Entire home/apt,True,True,129,359,4.48,21,4,False
+Stoke Bishop,Entire home/apt,True,True,28,92,4.88,24,4,False
+Central,Entire home/apt,True,True,5,58,4.82,28,6,False
+Easton,Private room,False,False,2,82,4.94,18,1,False
+Hotwells & Harbourside,Entire home/apt,True,True,22,78,4.89,36,4,False
+Cotham,Private room,False,False,1,356,5.0,3,2,False
+Eastville,Private room,False,False,1,265,,0,2,False
+Brislington East,Entire home/apt,True,False,1,312,4.74,148,4,False
+Brislington East,Private room,False,True,4,182,4.97,30,1,False
+Redland,Private room,False,False,1,306,4.82,135,2,True
+Clifton Down,Entire home/apt,True,True,65,362,4.5,26,4,False
+Clifton Down,Entire home/apt,True,True,65,362,4.45,20,4,False
+Redland,Entire home/apt,True,False,1,169,5.0,8,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,338,4.55,33,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,301,4.59,51,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,306,4.57,99,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,278,4.56,48,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,311,4.61,38,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,320,4.57,49,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,129,337,4.62,78,4,False
+Brislington West,Entire home/apt,True,False,1,340,4.38,56,6,False
+Cotham,Entire home/apt,True,False,1,4,5.0,3,8,True
+Southville,Entire home/apt,True,False,1,132,4.82,103,4,False
+Ashley,Entire home/apt,True,True,129,68,4.53,30,10,False
+Eastville,Entire home/apt,True,True,18,331,4.5,14,6,False
+Easton,Entire home/apt,True,False,1,251,4.88,75,3,False
+Frome Vale,Private room,False,False,2,361,4.95,97,1,False
+Clifton Down,Entire home/apt,True,False,1,231,5.0,46,2,False
+Windmill Hill,Private room,False,False,1,0,5.0,44,2,True
+Southville,Entire home/apt,True,False,1,93,4.95,133,4,False
+Frome Vale,Entire home/apt,True,False,1,45,4.92,234,3,False
+Lockleaze,Private room,False,False,1,342,4.93,86,2,False
+Lawrence Hill,Entire home/apt,True,False,1,107,4.35,31,4,False
+Windmill Hill,Entire home/apt,True,False,1,264,4.6,5,3,False
+Windmill Hill,Entire home/apt,True,False,2,211,4.93,45,4,False
+Filwood,Private room,False,False,1,56,5.0,7,1,False
+St George Troopers Hill,Private room,False,False,2,203,4.94,54,2,False
+Lawrence Hill,Entire home/apt,True,False,1,306,4.9,10,2,False
+Hartcliffe & Withywood,Private room,False,False,1,269,,0,1,False
+Ashley,Entire home/apt,True,False,1,160,4.71,92,5,False
+Ashley,Entire home/apt,True,True,129,68,4.72,29,6,False
+St George Central,Entire home/apt,True,False,1,217,4.86,274,4,False
+Cotham,Entire home/apt,True,False,1,87,,0,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,89,,0,5,False
+Lawrence Hill,Entire home/apt,True,True,20,267,4.82,92,4,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,264,1.0,1,4,False
+St George West,Private room,False,False,1,136,5.0,6,2,False
+Lawrence Hill,Entire home/apt,True,True,20,285,4.89,56,4,False
+Lawrence Hill,Entire home/apt,True,True,20,333,4.85,39,4,False
+Clifton,Entire home/apt,True,False,1,251,4.94,207,2,False
+Central,Entire home/apt,True,False,1,264,4.97,38,4,False
+Clifton Down,Entire home/apt,True,False,2,346,4.85,59,3,False
+Lawrence Hill,Entire home/apt,True,True,129,348,4.21,57,4,False
+Clifton,Entire home/apt,True,False,1,215,4.91,146,4,False
+Lawrence Hill,Private room,False,False,1,2,4.82,22,1,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,122,4.95,154,2,False
+Clifton,Entire home/apt,True,True,129,303,4.54,48,2,False
+Horfield,Entire home/apt,True,False,1,290,4.17,64,12,False
+Lockleaze,Entire home/apt,True,True,10,10,4.33,18,5,False
+Ashley,Private room,False,False,1,0,4.99,84,2,True
+Bedminster,Entire home/apt,True,False,2,310,4.88,144,7,False
+Clifton Down,Entire home/apt,True,True,3,362,4.86,49,5,False
+Clifton Down,Entire home/apt,True,True,3,362,4.93,45,4,False
+Hengrove & Whitchurch Park,Entire home/apt,True,False,1,365,4.88,101,6,False
+Cotham,Entire home/apt,True,False,1,160,4.76,215,2,False
+Ashley,Entire home/apt,True,True,5,79,4.14,22,2,False
+Easton,Private room,False,True,3,162,4.89,9,2,False
+Easton,Private room,False,False,1,88,,0,2,False
+Easton,Entire home/apt,True,False,1,125,5.0,20,2,False
+Ashley,Entire home/apt,True,True,25,78,4.34,38,2,False
+Knowle,Private room,False,False,1,318,4.96,201,1,False
+Lawrence Hill,Entire home/apt,True,True,3,326,4.97,92,6,False
+Clifton,Entire home/apt,True,False,1,270,4.95,58,4,False
+Hartcliffe & Withywood,Entire home/apt,True,False,1,207,4.92,297,2,False
+Cotham,Private room,False,True,4,231,4.52,29,2,False
+Henbury & Brentry,Private room,False,False,2,263,5.0,12,1,False
+Bishopston & Ashley Down,Entire home/apt,True,True,3,343,4.55,29,6,False
+Clifton,Entire home/apt,True,True,129,268,4.65,37,4,False
+Central,Entire home/apt,True,True,18,326,4.33,12,6,False
+Frome Vale,Entire home/apt,True,False,2,269,,0,7,False
+Lawrence Hill,Entire home/apt,True,True,3,296,4.96,113,6,False
+St George West,Private room,False,False,1,328,5.0,2,1,False
+Ashley,Entire home/apt,True,True,22,352,4.42,31,10,False
+Southville,Entire home/apt,True,True,47,244,4.98,81,5,False
+Horfield,Entire home/apt,True,False,2,176,5.0,2,10,False
+Eastville,Private room,False,False,1,258,5.0,17,1,False
+Clifton,Entire home/apt,True,False,1,341,4.47,99,2,False
+Clifton Down,Entire home/apt,True,False,1,292,4.56,18,8,False
+Eastville,Private room,False,True,3,42,4.74,34,1,False
+Eastville,Entire home/apt,True,False,1,153,4.86,50,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,364,,0,4,True
+Ashley,Entire home/apt,True,True,4,337,4.88,67,2,False
+Eastville,Entire home/apt,True,False,1,184,5.0,7,4,False
+Ashley,Private room,False,False,2,0,4.92,13,2,True
+Brislington West,Entire home/apt,True,True,129,270,4.39,31,4,False
+Central,Entire home/apt,True,True,3,82,5.0,1,5,False
+Hotwells & Harbourside,Entire home/apt,True,True,4,302,4.73,101,6,False
+Clifton,Entire home/apt,True,True,3,2,4.99,79,4,True
+Henbury & Brentry,Entire home/apt,True,False,1,215,4.94,18,2,False
+Ashley,Entire home/apt,True,False,2,0,4.93,15,2,True
+Ashley,Entire home/apt,True,False,1,84,4.94,18,4,False
+Cotham,Entire home/apt,True,True,5,355,4.63,38,3,False
+Windmill Hill,Entire home/apt,True,False,1,345,4.73,167,2,False
+Ashley,Entire home/apt,True,True,22,164,,0,10,False
+St George West,Private room,False,False,1,269,,0,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,28,222,4.83,6,7,False
+Clifton,Entire home/apt,True,False,1,187,4.89,90,4,False
+Lawrence Hill,Entire home/apt,True,False,1,207,4.85,264,6,False
+Lawrence Hill,Entire home/apt,True,False,2,332,4.84,155,3,False
+Redland,Private room,False,False,1,257,4.86,272,2,False
+Brislington East,Private room,False,True,4,179,4.86,7,1,False
+Central,Entire home/apt,True,True,5,248,4.67,12,2,False
+Hengrove & Whitchurch Park,Entire home/apt,True,True,4,344,4.97,93,6,False
+Ashley,Private room,False,True,3,141,,0,1,False
+Easton,Entire home/apt,True,False,1,234,,0,2,False
+Clifton Down,Entire home/apt,True,False,1,272,5.0,85,6,False
+Lawrence Hill,Entire home/apt,True,True,6,350,4.52,52,5,False
+Ashley,Entire home/apt,True,False,1,173,5.0,2,5,False
+Eastville,Entire home/apt,True,True,18,333,4.64,11,6,False
+Filwood,Private room,False,False,1,1,4.85,54,1,True
+Ashley,Entire home/apt,True,True,25,96,4.7,37,4,False
+Ashley,Entire home/apt,True,True,25,78,4.5,22,2,False
+Frome Vale,Entire home/apt,True,False,2,358,4.0,8,6,False
+Stoke Bishop,Private room,False,False,1,263,5.0,65,2,False
+Frome Vale,Entire home/apt,True,False,2,358,4.67,91,6,False
+Windmill Hill,Entire home/apt,True,True,3,133,4.71,17,3,False
+Southville,Entire home/apt,True,True,5,120,4.9,92,4,False
+Clifton Down,Entire home/apt,True,True,22,328,4.57,14,5,False
+Lockleaze,Private room,False,False,1,3,4.97,230,2,True
+Windmill Hill,Entire home/apt,True,False,1,0,4.82,11,6,True
+Lawrence Hill,Entire home/apt,True,True,7,356,4.82,33,4,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,51,4.94,71,4,False
+Bishopsworth,Entire home/apt,True,False,1,64,4.92,52,6,False
+Central,Entire home/apt,True,False,1,269,,0,2,False
+Eastville,Entire home/apt,True,False,1,180,4.89,28,6,False
+Clifton Down,Private room,False,True,4,125,3.33,6,2,False
+Clifton Down,Private room,False,True,4,125,3.0,1,3,False
+Clifton Down,Private room,False,True,4,125,1.67,3,2,False
+Clifton Down,Private room,False,True,4,125,,0,1,False
+Cotham,Entire home/apt,True,False,1,23,4.33,40,2,False
+Ashley,Entire home/apt,True,False,2,116,4.48,112,5,False
+Easton,Private room,False,False,2,82,5.0,5,1,False
+Southville,Private room,False,False,1,8,4.91,23,2,False
+Ashley,Entire home/apt,True,True,7,255,4.69,26,5,False
+Clifton,Entire home/apt,True,False,1,302,4.97,86,6,False
+Frome Vale,Entire home/apt,True,False,2,343,4.73,86,4,False
+Frome Vale,Entire home/apt,True,False,2,343,4.5,10,4,False
+Stoke Bishop,Entire home/apt,True,False,1,343,4.83,115,8,False
+Ashley,Entire home/apt,True,False,1,348,4.77,13,4,False
+Windmill Hill,Entire home/apt,True,False,1,66,5.0,8,6,False
+Southville,Entire home/apt,True,False,1,26,4.95,100,2,False
+Southville,Entire home/apt,True,False,1,156,4.93,43,2,False
+Ashley,Entire home/apt,True,True,5,307,4.82,22,8,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,2,5.0,6,8,True
+Brislington East,Entire home/apt,True,True,10,96,4.79,67,3,False
+Brislington East,Entire home/apt,True,True,10,91,4.76,55,4,False
+Redland,Entire home/apt,True,False,1,284,4.82,61,1,False
+Easton,Private room,False,False,1,269,4.0,2,1,False
+Ashley,Entire home/apt,True,False,1,241,4.86,200,4,False
+Southville,Entire home/apt,True,True,3,0,4.86,21,6,True
+Clifton Down,Entire home/apt,True,False,1,86,4.88,8,4,False
+Cotham,Entire home/apt,True,False,1,263,,0,6,False
+Easton,Private room,False,False,1,259,5.0,34,2,False
+St George West,Private room,False,False,2,266,4.78,64,2,False
+Windmill Hill,Entire home/apt,True,True,3,91,3.5,2,3,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,319,4.8,81,8,False
+Bishopston & Ashley Down,Private room,False,False,1,268,4.82,49,2,False
+Clifton,Entire home/apt,True,True,129,357,,0,10,False
+Central,Entire home/apt,True,False,1,103,4.8,25,6,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,364,5.0,1,6,False
+Southville,Entire home/apt,True,False,2,228,4.72,53,8,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,34,164,4.6,5,6,False
+Clifton Down,Entire home/apt,True,False,1,121,4.8,45,6,False
+Ashley,Private room,False,True,7,0,4.95,97,1,True
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,234,4.98,46,4,False
+Bishopston & Ashley Down,Entire home/apt,True,True,3,346,3.5,8,4,False
+Bedminster,Entire home/apt,True,False,1,0,5.0,10,2,True
+St George West,Private room,False,False,2,355,4.88,57,2,False
+Hengrove & Whitchurch Park,Private room,False,False,1,269,,0,1,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,58,4.88,41,2,False
+Southville,Private room,False,False,2,88,5.0,7,2,False
+Eastville,Entire home/apt,True,False,1,365,4.93,14,2,False
+Cotham,Entire home/apt,True,False,1,0,4.92,13,2,True
+Ashley,Private room,False,False,1,88,4.92,36,2,False
+Ashley,Private room,False,False,2,1,5.0,25,2,True
+Hotwells & Harbourside,Entire home/apt,True,True,9,334,4.43,7,2,True
+Hotwells & Harbourside,Entire home/apt,True,True,9,334,4.67,9,2,True
+St George West,Entire home/apt,True,True,3,85,,0,6,False
+Hotwells & Harbourside,Entire home/apt,True,True,9,334,4.33,3,2,True
+Hotwells & Harbourside,Entire home/apt,True,True,9,334,4.5,14,2,True
+Central,Entire home/apt,True,True,20,326,4.74,38,2,False
+Lawrence Hill,Entire home/apt,True,True,20,44,4.91,11,2,False
+Southville,Entire home/apt,True,False,1,4,5.0,34,2,True
+Ashley,Entire home/apt,True,False,1,83,,0,6,False
+Easton,Private room,False,False,2,11,4.8,20,2,True
+St George West,Entire home/apt,True,False,1,172,5.0,5,6,False
+Easton,Entire home/apt,True,False,2,260,4.55,22,2,False
+Ashley,Entire home/apt,True,False,1,55,4.89,71,3,False
+Redland,Private room,False,False,1,0,4.59,22,4,True
+Southville,Entire home/apt,True,True,5,22,4.92,78,6,False
+Southville,Private room,False,False,1,82,4.89,46,2,False
+Horfield,Entire home/apt,True,False,1,217,5.0,14,4,False
+Brislington East,Entire home/apt,True,False,1,68,4.88,16,4,False
+Clifton,Entire home/apt,True,False,1,154,5.0,1,8,False
+Redland,Entire home/apt,True,False,1,267,5.0,23,4,False
+Clifton,Entire home/apt,True,False,1,278,,0,2,False
+Bedminster,Entire home/apt,True,False,1,96,4.94,16,4,False
+Horfield,Entire home/apt,True,False,1,174,4.97,71,10,False
+Brislington East,Entire home/apt,True,True,6,349,4.82,11,5,False
+Clifton Down,Entire home/apt,True,False,1,328,4.81,77,6,False
+Clifton Down,Entire home/apt,True,True,22,165,4.0,3,5,False
+Henbury & Brentry,Private room,False,False,2,359,5.0,5,1,False
+Southmead,Private room,False,False,1,74,5.0,75,2,False
+St George Troopers Hill,Private room,False,False,2,115,4.91,55,2,False
+Brislington East,Entire home/apt,True,False,1,299,4.99,197,10,False
+Central,Entire home/apt,True,False,1,310,4.86,69,2,False
+Windmill Hill,Entire home/apt,True,False,1,49,5.0,11,6,False
+Lockleaze,Entire home/apt,True,False,2,91,5.0,7,5,False
+Brislington West,Entire home/apt,True,False,1,48,5.0,48,2,False
+Central,Entire home/apt,True,True,4,0,4.84,37,2,True
+Stoke Bishop,Entire home/apt,True,False,1,355,5.0,7,4,False
+Windmill Hill,Entire home/apt,True,False,1,355,4.77,62,10,False
+Brislington West,Entire home/apt,True,False,1,267,4.93,14,2,False
+Brislington East,Entire home/apt,True,False,1,87,5.0,11,3,False
+Central,Entire home/apt,True,True,5,326,4.47,86,2,False
+Clifton Down,Entire home/apt,True,False,1,0,4.89,9,4,True
+Central,Entire home/apt,True,False,2,0,4.83,6,3,True
+Ashley,Entire home/apt,True,False,1,0,4.5,2,10,True
+Windmill Hill,Private room,False,False,2,0,5.0,11,2,True
+Ashley,Entire home/apt,True,True,17,325,4.63,8,4,False
+Bedminster,Private room,False,False,1,73,5.0,8,2,False
+Easton,Private room,False,False,1,0,5.0,18,2,True
+St George Central,Entire home/apt,True,False,1,290,4.88,74,3,False
+Redland,Entire home/apt,True,False,1,80,,0,2,False
+St George West,Entire home/apt,True,True,47,359,4.81,47,5,False
+Clifton Down,Entire home/apt,True,True,3,355,4.91,23,5,False
+Central,Entire home/apt,True,False,1,250,4.99,177,2,False
+Windmill Hill,Private room,False,False,1,44,5.0,30,2,False
+Ashley,Entire home/apt,True,True,20,57,,0,8,False
+Ashley,Entire home/apt,True,True,8,362,5.0,17,10,False
+Clifton,Entire home/apt,True,True,20,0,4.91,44,6,True
+Brislington West,Entire home/apt,True,True,6,0,4.37,27,4,True
+Windmill Hill,Private room,False,False,2,251,4.98,45,2,False
+Ashley,Entire home/apt,True,False,1,267,4.5,2,8,False
+Cotham,Entire home/apt,True,False,1,85,4.75,48,2,False
+Hartcliffe & Withywood,Private room,False,False,1,365,,0,2,False
+Bedminster,Entire home/apt,True,False,1,165,4.94,142,1,False
+Lawrence Hill,Entire home/apt,True,False,1,0,4.57,14,2,True
+St George West,Entire home/apt,True,False,1,362,4.91,11,4,False
+Hengrove & Whitchurch Park,Private room,False,False,1,126,5.0,53,1,False
+Ashley,Entire home/apt,True,False,1,248,4.9,97,4,False
+Windmill Hill,Entire home/apt,True,False,1,220,5.0,26,8,False
+Windmill Hill,Entire home/apt,True,False,1,13,5.0,9,4,False
+Cotham,Entire home/apt,True,True,34,0,4.33,9,4,True
+Bishopston & Ashley Down,Private room,False,False,1,364,5.0,2,2,False
+Clifton,Entire home/apt,True,True,20,163,4.2,10,6,False
+St George Central,Entire home/apt,True,False,1,343,4.75,16,6,False
+Cotham,Entire home/apt,True,True,34,0,4.72,32,4,True
+Cotham,Entire home/apt,True,True,34,0,4.52,23,4,True
+Horfield,Entire home/apt,True,False,1,149,4.93,68,7,False
+Horfield,Private room,False,True,8,159,4.5,4,2,False
+Horfield,Private room,False,True,8,359,5.0,1,2,False
+Horfield,Private room,False,True,8,337,4.8,5,2,False
+Clifton,Entire home/apt,True,False,2,351,4.79,19,2,False
+Cotham,Entire home/apt,True,True,34,0,4.8,25,4,True
+Ashley,Private room,False,True,3,285,4.98,41,1,False
+Horfield,Private room,False,True,15,90,4.59,22,2,False
+Horfield,Private room,False,True,15,124,4.65,23,2,False
+Horfield,Private room,False,True,15,124,4.8,30,2,False
+Horfield,Private room,False,True,15,86,4.8,10,2,False
+Clifton,Private room,False,False,1,310,4.92,171,2,False
+Horfield,Private room,False,True,15,67,4.65,31,2,False
+Horfield,Private room,False,True,15,72,4.91,23,2,False
+Brislington East,Private room,False,False,1,361,4.9,31,2,False
+St George Central,Private room,False,False,1,0,4.72,69,2,True
+Southville,Private room,False,False,2,115,4.98,216,1,False
+Filwood,Private room,False,False,1,365,5.0,1,1,False
+Knowle,Private room,False,False,1,146,5.0,17,2,False
+Southmead,Entire home/apt,True,True,34,342,4.71,14,5,False
+Easton,Entire home/apt,True,False,1,1,5.0,13,4,True
+Lockleaze,Private room,False,False,2,35,4.95,42,2,False
+Hillfields,Entire home/apt,True,False,1,111,4.86,56,2,False
+Bedminster,Entire home/apt,True,False,1,224,5.0,2,4,False
+Clifton Down,Entire home/apt,True,False,1,358,,0,2,False
+Hillfields,Entire home/apt,True,False,1,172,5.0,6,2,False
+Hengrove & Whitchurch Park,Private room,False,False,1,179,4.94,36,1,False
+Ashley,Entire home/apt,True,False,1,232,5.0,32,4,False
+Central,Entire home/apt,True,True,5,318,4.77,70,4,False
+Southmead,Entire home/apt,True,True,22,90,5.0,5,8,False
+Stoke Bishop,Private room,False,False,2,214,5.0,85,3,False
+Southville,Entire home/apt,True,False,1,258,4.98,64,4,False
+Central,Private room,False,False,2,0,5.0,24,2,True
+Easton,Private room,False,False,1,80,5.0,2,1,False
+Central,Entire home/apt,True,True,20,314,4.78,37,2,False
+Frome Vale,Entire home/apt,True,False,1,205,4.96,47,2,False
+Clifton,Entire home/apt,True,False,1,261,4.8,118,4,False
+Easton,Entire home/apt,True,False,1,265,5.0,6,2,False
+Knowle,Private room,False,False,1,329,5.0,28,2,False
+Clifton,Entire home/apt,True,False,1,263,,0,2,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,282,4.99,181,2,False
+Easton,Entire home/apt,True,False,1,334,4.96,105,2,False
+Ashley,Entire home/apt,True,True,4,0,4.19,62,3,True
+Cotham,Private room,False,False,1,23,4.92,62,1,True
+Hillfields,Entire home/apt,True,False,1,101,4.69,13,7,False
+Eastville,Entire home/apt,True,True,5,149,1.0,1,7,False
+Horfield,Entire home/apt,True,True,10,13,4.3,43,11,True
+Central,Entire home/apt,True,True,65,302,4.76,51,2,False
+Central,Entire home/apt,True,True,65,319,4.81,36,4,False
+Central,Entire home/apt,True,True,65,266,4.86,7,2,False
+Central,Entire home/apt,True,True,65,345,4.6,20,2,False
+Central,Entire home/apt,True,True,65,350,4.38,16,2,False
+Eastville,Entire home/apt,True,True,18,338,4.64,28,11,False
+Central,Entire home/apt,True,True,65,351,4.86,50,2,False
+Central,Entire home/apt,True,True,65,346,4.87,31,2,False
+Central,Entire home/apt,True,True,65,330,4.8,40,2,False
+Central,Entire home/apt,True,True,65,341,4.72,29,2,False
+Brislington West,Entire home/apt,True,False,1,326,4.94,16,4,False
+Easton,Entire home/apt,True,True,5,1,3.0,2,2,False
+Stoke Bishop,Entire home/apt,True,False,1,300,5.0,1,4,False
+Bishopston & Ashley Down,Entire home/apt,True,True,3,352,4.14,28,6,False
+Southville,Private room,False,False,1,60,4.91,32,2,False
+Ashley,Entire home/apt,True,False,2,81,4.66,68,4,False
+Eastville,Private room,False,False,1,1,4.94,32,1,False
+Clifton,Entire home/apt,True,False,1,217,4.96,55,4,False
+Easton,Entire home/apt,True,True,5,4,1.5,2,2,False
+Clifton,Entire home/apt,True,False,1,15,4.92,105,4,False
+Central,Entire home/apt,True,False,1,226,4.86,66,6,False
+Easton,Entire home/apt,True,False,1,87,4.88,33,4,False
+Easton,Entire home/apt,True,True,5,1,3.67,12,4,False
+Horfield,Entire home/apt,True,True,5,365,4.81,16,7,False
+Cotham,Entire home/apt,True,True,28,155,4.83,6,4,False
+Hengrove & Whitchurch Park,Entire home/apt,True,True,4,348,4.92,24,6,False
+Cotham,Entire home/apt,True,False,1,2,4.93,14,2,True
+St George Central,Private room,False,False,1,212,4.83,6,1,False
+St George Central,Private room,False,False,1,365,,0,1,False
+Clifton Down,Entire home/apt,True,False,2,245,4.98,102,4,False
+Easton,Entire home/apt,True,True,4,264,4.79,38,4,False
+Lawrence Hill,Entire home/apt,True,False,2,336,4.83,118,3,False
+Easton,Entire home/apt,True,True,28,165,5.0,1,4,False
+Cotham,Entire home/apt,True,True,28,85,4.82,17,1,False
+Central,Entire home/apt,True,True,34,268,4.5,4,6,False
+Ashley,Entire home/apt,True,False,2,15,4.95,21,4,False
+Lockleaze,Entire home/apt,True,False,1,60,4.47,34,4,False
+Windmill Hill,Entire home/apt,True,False,1,0,5.0,11,4,True
+Frome Vale,Entire home/apt,True,True,3,357,4.72,36,6,False
+Frome Vale,Entire home/apt,True,True,3,328,4.84,49,7,False
+Frome Vale,Entire home/apt,True,True,3,356,4.45,33,3,False
+St George West,Entire home/apt,True,True,47,354,4.81,48,3,False
+Hengrove & Whitchurch Park,Private room,False,False,1,342,4.9,29,1,False
+Ashley,Private room,False,False,1,267,4.95,19,2,False
+Central,Entire home/apt,True,True,65,358,4.67,146,2,False
+Central,Entire home/apt,True,True,65,354,4.68,25,2,False
+Central,Entire home/apt,True,True,65,348,3.8,10,2,False
+Stoke Bishop,Entire home/apt,True,False,1,257,5.0,18,2,False
+Easton,Entire home/apt,True,False,1,10,5.0,27,4,False
+Lawrence Hill,Entire home/apt,True,True,129,0,4.57,21,2,True
+Lawrence Hill,Entire home/apt,True,True,129,0,4.14,21,2,True
+Lawrence Hill,Entire home/apt,True,True,129,0,3.93,14,2,True
+Lawrence Hill,Entire home/apt,True,True,129,0,4.36,22,2,True
+Lawrence Hill,Entire home/apt,True,True,129,87,4.25,12,2,False
+Stoke Bishop,Entire home/apt,True,False,1,309,4.85,60,4,False
+Ashley,Private room,False,False,1,6,4.97,32,2,False
+Ashley,Entire home/apt,True,False,1,90,5.0,1,2,False
+Ashley,Private room,False,False,1,0,4.74,42,2,True
+Lawrence Hill,Entire home/apt,True,True,12,0,4.56,32,2,True
+Ashley,Entire home/apt,True,False,1,0,4.91,11,2,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,344,4.8,5,4,False
+Bishopsworth,Entire home/apt,True,False,1,35,4.93,27,4,False
+Eastville,Entire home/apt,True,False,1,229,5.0,1,5,False
+Stoke Bishop,Private room,False,False,2,365,,0,3,False
+Stoke Bishop,Private room,False,False,2,358,3.6,5,6,False
+Lockleaze,Private room,False,True,5,365,3.0,4,2,False
+Hillfields,Entire home/apt,True,False,1,267,5.0,3,4,False
+Lockleaze,Private room,False,True,5,328,1.5,2,2,False
+Bedminster,Entire home/apt,True,False,1,20,4.6,25,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,0,4.36,22,6,True
+Clifton Down,Entire home/apt,True,False,1,132,5.0,65,2,False
+Easton,Entire home/apt,True,True,5,1,2.67,3,2,False
+Frome Vale,Entire home/apt,True,True,6,267,4.83,41,5,False
+Clifton,Entire home/apt,True,False,1,15,4.87,23,2,False
+Westbury-on-Trym & Henleaze,Private room,False,True,7,357,4.67,3,1,False
+Stoke Bishop,Private room,False,True,7,365,3.5,2,3,False
+Westbury-on-Trym & Henleaze,Private room,False,True,7,364,,0,1,False
+Westbury-on-Trym & Henleaze,Private room,False,True,7,358,2.0,1,1,False
+Westbury-on-Trym & Henleaze,Private room,False,True,7,360,,0,1,False
+Hotwells & Harbourside,Entire home/apt,True,True,5,248,4.68,63,3,False
+Redland,Private room,False,False,1,362,4.67,9,1,False
+Stockwood,Private room,False,False,1,109,,0,1,False
+Cotham,Entire home/apt,True,True,28,89,4.79,28,3,False
+Cotham,Entire home/apt,True,True,28,149,4.58,19,6,False
+Lockleaze,Entire home/apt,True,False,1,127,5.0,3,8,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,209,4.85,48,6,False
+Southville,Private room,False,True,12,0,4.23,213,2,True
+Lawrence Hill,Private room,False,False,1,0,5.0,25,2,True
+Filwood,Entire home/apt,True,False,2,282,4.67,3,7,False
+Redland,Private room,False,False,2,334,5.0,10,2,False
+Redland,Entire home/apt,True,False,2,334,4.97,33,2,False
+Filwood,Entire home/apt,True,False,2,335,5.0,1,7,False
+Ashley,Entire home/apt,True,False,1,349,4.96,53,4,False
+Lockleaze,Private room,False,True,5,359,4.7,10,2,False
+Bishopsworth,Private room,False,False,1,52,5.0,1,2,False
+Central,Entire home/apt,True,True,129,329,4.36,66,2,False
+Frome Vale,Entire home/apt,True,False,1,0,4.58,89,2,True
+Clifton,Entire home/apt,True,False,1,353,5.0,7,6,False
+Ashley,Entire home/apt,True,False,2,0,4.83,18,4,True
+Hotwells & Harbourside,Entire home/apt,True,True,5,328,4.0,1,2,False
+Ashley,Entire home/apt,True,False,1,344,4.44,32,5,False
+Filwood,Private room,False,False,1,359,5.0,27,2,True
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,34,0,4.91,11,5,True
+Cotham,Entire home/apt,True,False,1,204,5.0,4,9,False
+Clifton,Entire home/apt,True,True,34,0,5.0,3,4,True
+Central,Entire home/apt,True,True,9,334,4.9,10,4,True
+Redland,Entire home/apt,True,False,1,172,4.88,24,3,False
+Clifton Down,Entire home/apt,True,True,28,328,4.52,29,5,False
+Henbury & Brentry,Entire home/apt,True,False,1,300,4.91,11,8,False
+Cotham,Entire home/apt,True,True,25,87,4.36,14,2,False
+Cotham,Entire home/apt,True,True,25,89,4.57,23,4,False
+Ashley,Private room,False,False,2,0,4.75,12,2,True
+Cotham,Entire home/apt,True,True,25,41,4.7,23,2,False
+St George Central,Entire home/apt,True,False,1,175,5.0,6,6,False
+Hartcliffe & Withywood,Entire home/apt,True,False,1,37,4.89,18,2,False
+Southville,Entire home/apt,True,True,34,137,4.78,9,10,False
+Southville,Entire home/apt,True,True,34,137,5.0,1,10,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,24,5.0,2,6,False
+Clifton Down,Entire home/apt,True,True,65,350,4.85,20,4,False
+Clifton,Entire home/apt,True,True,65,338,4.78,63,4,False
+Clifton Down,Entire home/apt,True,True,65,321,4.33,3,2,False
+Clifton Down,Entire home/apt,True,True,65,346,4.81,16,2,False
+Clifton,Entire home/apt,True,True,65,360,4.75,16,2,False
+Clifton,Entire home/apt,True,True,65,355,4.8,44,2,False
+Central,Entire home/apt,True,True,65,329,4.81,32,4,False
+Clifton,Entire home/apt,True,True,65,356,4.84,25,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,25,226,4.79,19,4,False
+Clifton,Entire home/apt,True,False,1,2,4.25,8,2,True
+Horfield,Entire home/apt,True,True,22,87,5.0,5,7,False
+Southville,Entire home/apt,True,True,5,348,4.63,70,2,False
+Central,Entire home/apt,True,False,1,19,4.71,17,8,False
+Brislington East,Private room,False,False,1,162,4.85,65,3,False
+Southville,Entire home/apt,True,False,1,0,5.0,23,2,True
+Southmead,Private room,False,False,2,325,4.9,21,1,False
+Easton,Entire home/apt,True,True,3,0,5.0,7,6,True
+Lawrence Hill,Entire home/apt,True,False,1,218,4.95,73,4,False
+Ashley,Private room,False,True,3,277,5.0,2,1,False
+Lawrence Hill,Entire home/apt,True,True,6,2,4.64,106,6,True
+Bishopsworth,Entire home/apt,True,False,1,363,5.0,4,7,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,362,,0,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,65,292,4.44,9,4,False
+Central,Entire home/apt,True,True,65,292,4.63,51,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,65,346,4.7,64,2,False
+Southville,Entire home/apt,True,True,65,354,4.81,70,6,False
+Central,Entire home/apt,True,True,65,314,4.81,75,7,False
+St George Central,Entire home/apt,True,False,1,364,4.87,30,2,False
+Ashley,Entire home/apt,True,True,4,0,4.86,7,4,True
+Hotwells & Harbourside,Entire home/apt,True,True,47,343,4.88,41,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,326,4.92,62,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,122,4.93,43,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,289,4.93,15,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,148,4.75,12,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,145,4.67,6,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,88,4.82,11,2,False
+Central,Private room,False,True,9,337,4.07,30,1,False
+Central,Entire home/apt,True,True,25,51,4.56,9,4,False
+Bishopston & Ashley Down,Entire home/apt,True,True,25,0,4.13,8,5,True
+Clifton,Entire home/apt,True,False,1,199,5.0,16,6,False
+Stoke Bishop,Entire home/apt,True,False,1,364,5.0,1,8,False
+Southmead,Entire home/apt,True,False,2,160,4.59,32,6,False
+Knowle,Entire home/apt,True,False,1,88,5.0,40,2,False
+Central,Entire home/apt,True,True,129,304,4.3,46,4,False
+St George West,Entire home/apt,True,False,1,188,4.76,38,4,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,361,,0,8,False
+Clifton,Entire home/apt,True,False,2,294,,0,2,False
+Ashley,Entire home/apt,True,True,28,298,4.33,3,3,False
+Hillfields,Entire home/apt,True,False,1,302,5.0,12,2,False
+Southmead,Private room,False,False,1,291,4.98,47,1,False
+Clifton,Entire home/apt,True,True,26,357,4.83,6,8,False
+Brislington East,Entire home/apt,True,True,6,365,5.0,1,5,False
+Avonmouth & Lawrence Weston,Private room,False,False,1,0,3.0,4,2,True
+Lawrence Hill,Entire home/apt,True,False,1,365,,0,1,False
+Central,Entire home/apt,True,False,1,64,4.75,117,3,False
+Bishopsworth,Entire home/apt,True,False,2,217,4.96,74,6,False
+Lawrence Hill,Entire home/apt,True,True,129,148,4.67,3,2,False
+Lawrence Hill,Entire home/apt,True,True,129,0,4.43,7,2,True
+Lawrence Hill,Entire home/apt,True,True,129,0,4.38,8,2,True
+Lawrence Hill,Entire home/apt,True,True,129,0,4.13,16,2,True
+Lawrence Hill,Entire home/apt,True,True,129,0,3.6,5,2,True
+St George West,Entire home/apt,True,False,1,174,5.0,1,4,False
+Southmead,Entire home/apt,True,False,1,0,4.79,52,5,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,3,361,5.0,7,2,False
+Windmill Hill,Entire home/apt,True,False,1,274,4.96,67,6,False
+Ashley,Entire home/apt,True,True,11,279,5.0,7,16,False
+Brislington East,Entire home/apt,True,False,1,168,4.98,113,2,False
+Central,Entire home/apt,True,True,17,334,,0,2,False
+Ashley,Entire home/apt,True,True,17,359,4.0,1,4,False
+Central,Entire home/apt,True,True,129,355,4.15,27,2,False
+Central,Entire home/apt,True,True,129,360,3.0,2,2,False
+Southville,Entire home/apt,True,False,2,53,3.6,5,2,False
+Ashley,Entire home/apt,True,False,1,344,,0,2,False
+Hillfields,Entire home/apt,True,False,1,172,5.0,2,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,18,324,5.0,2,16,False
+Frome Vale,Entire home/apt,True,False,1,264,5.0,12,2,False
+Central,Entire home/apt,True,True,6,350,4.4,10,4,False
+Easton,Entire home/apt,True,False,1,0,4.3,10,7,True
+St George Central,Entire home/apt,True,False,1,5,5.0,1,2,True
+Bishopston & Ashley Down,Entire home/apt,True,False,2,0,5.0,1,7,True
+Central,Entire home/apt,True,True,6,365,4.6,5,4,False
+Ashley,Entire home/apt,True,True,11,320,4.96,28,16,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,32,5.0,16,6,False
+Lawrence Hill,Entire home/apt,True,False,1,357,4.4,5,5,False
+Henbury & Brentry,Entire home/apt,True,False,1,283,5.0,6,2,False
+Cotham,Entire home/apt,True,False,1,205,,0,6,True
+Horfield,Private room,False,True,5,328,4.75,4,1,False
+Horfield,Private room,False,True,5,360,4.5,2,1,False
+Horfield,Private room,False,True,5,349,4.92,12,1,False
+Redland,Entire home/apt,True,True,47,105,4.97,39,4,False
+Brislington East,Entire home/apt,True,False,1,350,4.72,18,8,False
+Clifton Down,Entire home/apt,True,True,47,173,4.96,67,6,False
+Windmill Hill,Entire home/apt,True,False,1,357,4.81,26,6,False
+Eastville,Private room,False,False,2,177,4.88,16,2,False
+Eastville,Entire home/apt,True,False,1,364,,0,4,False
+Clifton,Entire home/apt,True,False,1,0,5.0,6,4,True
+Central,Entire home/apt,True,False,2,3,4.82,83,6,True
+Cotham,Entire home/apt,True,True,25,77,4.68,22,4,False
+Brislington West,Entire home/apt,True,False,1,60,5.0,13,4,False
+St George Central,Entire home/apt,True,False,1,4,5.0,34,4,True
+Clifton,Entire home/apt,True,False,1,320,4.52,42,4,False
+Lockleaze,Entire home/apt,True,True,22,83,,0,8,False
+Bishopsworth,Entire home/apt,True,True,22,83,4.88,8,5,False
+Clifton Down,Entire home/apt,True,True,5,174,4.77,47,7,False
+Ashley,Entire home/apt,True,False,1,0,5.0,7,4,True
+Central,Entire home/apt,True,True,3,274,4.94,34,12,False
+Lawrence Hill,Private room,False,False,1,325,4.95,191,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,97,,0,7,False
+Central,Entire home/apt,True,False,1,162,4.98,52,2,False
+Ashley,Private room,False,False,1,267,4.7,20,2,False
+Brislington West,Entire home/apt,True,True,6,356,4.45,22,7,False
+Easton,Entire home/apt,True,True,8,67,4.67,9,5,False
+Southville,Entire home/apt,True,True,12,0,4.25,12,4,True
+Southville,Entire home/apt,True,True,12,0,4.17,6,6,True
+Central,Entire home/apt,True,False,1,246,4.95,58,2,False
+Central,Entire home/apt,True,False,1,330,2.5,4,2,False
+Cotham,Entire home/apt,True,False,1,14,4.92,12,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,2,364,2.0,1,4,False
+Clifton Down,Entire home/apt,True,False,1,11,5.0,11,2,True
+Central,Entire home/apt,True,True,4,344,4.66,64,2,False
+Southville,Entire home/apt,True,False,1,21,4.9,84,2,False
+Frome Vale,Private room,False,False,1,0,5.0,8,2,True
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,346,5.0,2,4,False
+Central,Entire home/apt,True,False,1,79,5.0,2,4,False
+Southmead,Entire home/apt,True,False,2,78,4.84,77,9,False
+Easton,Entire home/apt,True,False,1,0,4.96,23,4,True
+Filwood,Private room,False,False,1,357,4.92,39,2,False
+Clifton,Entire home/apt,True,True,65,41,4.81,52,10,False
+Henbury & Brentry,Entire home/apt,True,True,129,326,4.0,5,7,False
+Windmill Hill,Entire home/apt,True,False,1,16,5.0,11,6,False
+Bishopsworth,Entire home/apt,True,True,34,0,4.78,9,7,True
+Central,Private room,False,False,1,331,4.77,92,2,False
+Clifton Down,Entire home/apt,True,False,1,361,4.9,20,9,False
+Lawrence Hill,Private room,False,False,1,73,4.95,87,2,False
+Windmill Hill,Entire home/apt,True,False,1,244,4.93,42,2,False
+Hillfields,Private room,False,False,1,359,4.48,44,2,False
+Windmill Hill,Entire home/apt,True,False,1,335,4.89,95,5,False
+Easton,Entire home/apt,True,False,1,15,4.92,13,2,False
+Central,Entire home/apt,True,True,4,343,4.58,103,2,False
+Central,Entire home/apt,True,True,9,0,5.0,3,3,True
+Central,Entire home/apt,True,True,9,0,3.67,3,4,True
+Redland,Entire home/apt,True,True,3,46,5.0,8,1,False
+Windmill Hill,Entire home/apt,True,False,1,115,5.0,8,6,False
+Easton,Entire home/apt,True,False,1,350,4.2,10,4,False
+Filwood,Entire home/apt,True,True,34,70,4.0,1,4,False
+Filwood,Private room,False,False,1,0,5.0,6,2,True
+Central,Entire home/apt,True,True,129,320,4.57,51,2,False
+Central,Entire home/apt,True,True,129,296,4.42,50,2,False
+Central,Entire home/apt,True,True,129,236,4.67,64,6,False
+Central,Entire home/apt,True,True,129,28,4.67,86,6,True
+Central,Entire home/apt,True,True,129,263,4.47,36,6,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,344,4.89,18,4,False
+St George Central,Entire home/apt,True,True,34,299,4.56,9,6,False
+Ashley,Entire home/apt,True,False,1,52,5.0,8,4,True
+Easton,Private room,False,True,3,335,5.0,26,2,False
+Windmill Hill,Entire home/apt,True,False,1,0,4.8,5,4,True
+Brislington West,Entire home/apt,True,True,3,346,4.87,15,6,False
+Cotham,Private room,False,False,1,55,5.0,11,1,False
+Henbury & Brentry,Entire home/apt,True,False,1,358,,0,2,True
+Lockleaze,Entire home/apt,True,True,8,361,5.0,7,10,False
+Lawrence Hill,Entire home/apt,True,True,12,0,4.58,19,2,True
+Bishopston & Ashley Down,Private room,False,False,1,0,5.0,2,1,True
+Clifton Down,Entire home/apt,True,False,1,177,4.99,96,3,False
+Ashley,Entire home/apt,True,False,1,54,4.85,55,10,False
+Redland,Entire home/apt,True,False,1,0,5.0,25,4,True
+Brislington West,Entire home/apt,True,True,10,0,4.4,15,2,True
+Ashley,Entire home/apt,True,True,7,325,5.0,9,7,False
+Ashley,Entire home/apt,True,True,7,316,4.27,11,4,False
+Bedminster,Private room,False,False,1,0,4.93,15,2,True
+Windmill Hill,Private room,False,False,1,169,4.87,68,2,False
+Central,Entire home/apt,True,False,1,104,5.0,1,2,False
+Clifton,Entire home/apt,True,True,129,329,4.0,8,2,False
+Clifton Down,Private room,False,False,1,341,4.92,50,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,117,4.94,18,6,False
+Lockleaze,Private room,False,False,1,364,,0,2,False
+Ashley,Entire home/apt,True,True,5,69,4.75,48,4,False
+Ashley,Entire home/apt,True,False,1,312,4.92,147,2,False
+Henbury & Brentry,Entire home/apt,True,False,1,342,5.0,7,7,False
+Filwood,Private room,False,False,1,267,4.56,9,2,False
+St George Troopers Hill,Private room,False,False,1,333,4.75,4,2,False
+Redland,Entire home/apt,True,True,3,69,5.0,5,1,False
+Hartcliffe & Withywood,Entire home/apt,True,False,1,365,,0,7,False
+Clifton Down,Entire home/apt,True,False,1,20,1.0,1,8,False
+Clifton Down,Private room,False,False,1,0,4.86,28,2,True
+Redland,Entire home/apt,True,False,1,14,5.0,3,9,False
+Clifton Down,Entire home/apt,True,False,1,3,5.0,11,2,False
+Horfield,Private room,False,True,5,314,5.0,4,1,False
+Horfield,Private room,False,True,5,272,4.86,7,1,False
+Redland,Entire home/apt,True,True,7,326,,0,9,False
+Bishopsworth,Entire home/apt,True,False,1,358,,0,6,False
+Redland,Entire home/apt,True,False,2,357,4.92,13,3,False
+Lawrence Hill,Entire home/apt,True,False,1,309,4.51,116,2,False
+Redland,Entire home/apt,True,False,1,329,4.94,115,2,False
+Ashley,Entire home/apt,True,False,2,77,4.82,22,4,False
+Ashley,Entire home/apt,True,False,1,56,4.92,25,3,False
+Clifton Down,Entire home/apt,True,False,1,316,5.0,2,2,False
+Ashley,Entire home/apt,True,True,11,303,4.98,84,8,False
+Clifton,Entire home/apt,True,True,65,362,4.75,20,2,False
+Clifton,Entire home/apt,True,True,65,281,4.5,16,2,False
+Ashley,Entire home/apt,True,True,129,359,4.29,14,2,False
+Ashley,Entire home/apt,True,True,129,331,4.61,33,2,False
+Windmill Hill,Entire home/apt,True,True,3,162,4.33,3,2,False
+Central,Entire home/apt,True,True,129,0,4.31,13,2,True
+Lawrence Hill,Private room,False,False,1,329,4.86,14,2,False
+Clifton Down,Entire home/apt,True,False,2,312,4.98,42,4,False
+Lockleaze,Entire home/apt,True,False,1,349,4.69,13,12,False
+St George Troopers Hill,Entire home/apt,True,False,1,305,4.78,9,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,3,286,4.52,25,3,False
+Cotham,Private room,False,True,3,334,4.75,12,2,False
+Frome Vale,Entire home/apt,True,False,1,110,4.98,43,3,False
+St George Central,Entire home/apt,True,False,2,159,4.5,10,2,False
+St George Central,Entire home/apt,True,False,2,180,4.5,4,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,26,277,4.75,4,6,False
+Clifton,Entire home/apt,True,False,1,298,4.85,54,4,False
+Southmead,Private room,False,False,1,358,,0,1,False
+Avonmouth & Lawrence Weston,Private room,False,False,2,362,4.75,16,2,False
+Central,Entire home/apt,True,True,5,0,4.5,16,2,True
+Eastville,Entire home/apt,True,False,1,345,4.96,26,11,False
+Cotham,Entire home/apt,True,True,17,310,4.92,37,4,False
+Cotham,Entire home/apt,True,True,17,338,4.92,37,2,False
+Cotham,Entire home/apt,True,True,17,307,5.0,15,6,False
+Southville,Entire home/apt,True,True,17,338,4.82,44,2,False
+Hillfields,Private room,False,False,1,298,5.0,1,2,False
+Brislington East,Private room,False,False,1,87,5.0,1,1,False
+Clifton Down,Entire home/apt,True,False,1,282,4.81,94,5,False
+Bedminster,Entire home/apt,True,False,1,352,5.0,6,4,False
+Hotwells & Harbourside,Private room,False,False,1,0,5.0,10,2,True
+Clifton,Entire home/apt,True,False,1,86,4.39,38,2,False
+Clifton,Entire home/apt,True,True,20,359,4.42,19,6,False
+Easton,Entire home/apt,True,False,2,7,5.0,19,4,False
+Easton,Private room,False,False,2,0,5.0,9,1,True
+Cotham,Private room,False,True,3,1,5.0,6,1,True
+St George West,Entire home/apt,True,False,1,75,4.83,6,6,False
+Stoke Bishop,Private room,False,False,2,124,5.0,4,5,False
+Lockleaze,Entire home/apt,True,False,1,82,4.87,15,4,False
+Clifton,Entire home/apt,True,False,1,265,5.0,4,2,False
+St George West,Entire home/apt,True,True,3,94,5.0,2,4,False
+Cotham,Entire home/apt,True,False,2,356,4.82,39,6,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,296,5.0,14,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,8,80,5.0,4,11,False
+Hotwells & Harbourside,Entire home/apt,True,True,5,0,4.84,77,6,True
+Southville,Entire home/apt,True,False,1,270,4.5,2,1,False
+Brislington West,Entire home/apt,True,False,2,242,4.84,49,6,False
+Brislington West,Private room,False,False,1,263,5.0,40,2,False
+Bedminster,Entire home/apt,True,False,1,9,5.0,4,8,False
+Clifton Down,Entire home/apt,True,False,1,84,4.8,25,4,False
+Henbury & Brentry,Entire home/apt,True,True,8,279,4.89,9,8,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,4,89,4.5,2,5,False
+St George Central,Private room,False,False,1,0,5.0,9,2,True
+Bedminster,Entire home/apt,True,False,1,0,5.0,1,5,True
+Easton,Entire home/apt,True,True,10,4,4.83,23,11,True
+Easton,Entire home/apt,True,True,3,122,5.0,1,4,False
+Bedminster,Entire home/apt,True,False,1,82,5.0,2,6,False
+Central,Entire home/apt,True,False,2,53,5.0,8,6,True
+Lawrence Hill,Private room,False,False,2,267,5.0,18,2,False
+Lawrence Hill,Entire home/apt,True,False,1,210,4.96,137,4,False
+Central,Entire home/apt,True,True,4,348,4.6,58,2,False
+Hengrove & Whitchurch Park,Entire home/apt,True,False,1,364,5.0,1,2,False
+Bedminster,Entire home/apt,True,False,2,83,,0,5,False
+Windmill Hill,Private room,False,False,1,84,4.92,93,2,False
+Central,Entire home/apt,True,True,129,0,3.8,5,2,True
+Hotwells & Harbourside,Entire home/apt,True,False,1,351,4.44,18,3,False
+Lawrence Hill,Entire home/apt,True,True,7,0,4.56,9,6,True
+Central,Entire home/apt,True,False,1,2,4.91,23,6,True
+Southmead,Private room,False,True,8,210,5.0,9,1,False
+Easton,Private room,False,False,1,154,4.88,8,2,False
+Central,Entire home/apt,True,True,4,363,4.74,42,2,False
+Central,Hotel room,False,True,6,362,4.33,3,3,False
+Central,Hotel room,False,True,6,362,4.38,13,2,False
+Central,Hotel room,False,True,6,362,3.0,2,2,False
+Central,Hotel room,False,True,6,359,4.5,6,2,False
+Central,Hotel room,False,True,6,362,4.0,4,2,False
+Ashley,Entire home/apt,True,True,4,203,5.0,7,14,False
+Southmead,Entire home/apt,True,False,2,95,4.59,17,5,False
+Easton,Entire home/apt,True,True,22,48,5.0,4,6,False
+Lawrence Hill,Private room,False,False,1,280,5.0,11,2,True
+Ashley,Entire home/apt,True,False,1,343,4.95,88,6,False
+Central,Entire home/apt,True,False,2,324,4.33,3,6,False
+Henbury & Brentry,Entire home/apt,True,True,34,355,4.5,4,5,False
+Lockleaze,Entire home/apt,True,False,1,0,4.67,9,5,True
+Eastville,Entire home/apt,True,True,26,86,5.0,1,8,True
+St George West,Entire home/apt,True,False,1,93,5.0,1,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,65,347,4.09,11,1,False
+Hotwells & Harbourside,Entire home/apt,True,True,65,328,4.35,20,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,65,272,4.0,7,2,False
+Hotwells & Harbourside,Entire home/apt,True,True,65,307,4.39,18,2,False
+Central,Entire home/apt,True,False,1,302,5.0,1,2,False
+Central,Entire home/apt,True,True,3,317,4.72,18,2,False
+Central,Entire home/apt,True,True,3,349,4.88,8,2,False
+Bishopston & Ashley Down,Private room,False,False,1,298,4.94,125,2,False
+Central,Private room,False,False,1,344,4.74,27,1,False
+Redland,Entire home/apt,True,True,3,365,,0,6,False
+Lawrence Hill,Entire home/apt,True,True,20,294,4.77,43,4,False
+Easton,Private room,False,True,3,17,5.0,27,2,True
+Ashley,Private room,False,False,1,298,4.5,2,2,False
+Clifton Down,Entire home/apt,True,True,129,0,4.5,4,2,True
+Southville,Entire home/apt,True,False,1,68,4.97,37,12,False
+Clifton,Entire home/apt,True,False,2,31,,0,2,True
+Ashley,Private room,False,True,3,342,5.0,14,2,False
+St George West,Private room,False,True,3,273,5.0,4,2,False
+Ashley,Private room,False,False,1,364,5.0,1,2,False
+Eastville,Entire home/apt,True,False,2,277,4.9,31,8,False
+Windmill Hill,Entire home/apt,True,False,1,340,4.84,32,4,False
+St George Troopers Hill,Entire home/apt,True,False,1,0,5.0,24,4,True
+Southville,Entire home/apt,True,True,5,336,4.71,7,2,False
+Knowle,Entire home/apt,True,False,1,328,4.84,25,3,False
+Central,Hotel room,False,True,6,362,,0,2,False
+Brislington West,Entire home/apt,True,True,5,345,4.76,63,5,False
+Hotwells & Harbourside,Private room,False,False,1,155,4.93,28,1,False
+Ashley,Entire home/apt,True,False,2,179,4.38,8,4,False
+Bedminster,Entire home/apt,True,False,1,289,4.97,76,5,False
+Redland,Entire home/apt,True,False,1,266,4.96,26,5,False
+Southmead,Entire home/apt,True,False,1,363,,0,3,False
+Clifton Down,Entire home/apt,True,True,20,15,4.93,14,7,False
+Ashley,Private room,False,True,3,315,4.93,15,2,False
+Frome Vale,Entire home/apt,True,False,1,8,4.25,8,11,False
+Horfield,Entire home/apt,True,False,2,12,4.38,13,6,True
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,22,83,3.0,2,9,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,5,275,5.0,7,6,False
+Ashley,Private room,False,True,3,315,,0,4,False
+Southmead,Entire home/apt,True,True,10,8,4.36,14,6,False
+Southville,Entire home/apt,True,False,1,116,4.46,26,2,False
+Hillfields,Entire home/apt,True,True,6,357,5.0,1,3,False
+Westbury-on-Trym & Henleaze,Private room,False,False,1,323,4.97,39,2,False
+Ashley,Entire home/apt,True,True,6,340,4.75,77,8,False
+Hotwells & Harbourside,Entire home/apt,True,True,13,0,5.0,6,8,True
+Ashley,Entire home/apt,True,False,2,25,4.88,64,4,False
+Ashley,Entire home/apt,True,False,1,100,5.0,4,3,False
+Bedminster,Entire home/apt,True,False,1,84,4.84,45,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,2,362,,0,4,False
+Frome Vale,Entire home/apt,True,False,1,365,,0,8,False
+Bishopston & Ashley Down,Private room,False,False,2,356,,0,1,False
+Hillfields,Entire home/apt,True,True,6,361,5.0,5,3,False
+Central,Entire home/apt,True,False,1,154,4.98,42,6,False
+Central,Private room,False,False,1,12,4.96,55,1,False
+Ashley,Entire home/apt,True,False,2,3,4.83,6,4,True
+Easton,Private room,False,False,2,268,,0,2,False
+Windmill Hill,Private room,False,False,1,22,5.0,10,2,False
+Stockwood,Entire home/apt,True,True,22,0,5.0,2,10,True
+Bedminster,Entire home/apt,True,False,1,342,4.79,33,3,False
+Lawrence Hill,Entire home/apt,True,True,7,323,4.75,4,4,False
+Lawrence Hill,Private room,False,False,1,0,4.5,2,1,True
+Hillfields,Private room,False,False,1,365,,0,2,False
+Clifton,Private room,False,True,3,46,5.0,4,1,False
+Southville,Entire home/apt,True,True,5,357,4.45,20,2,False
+Stoke Bishop,Private room,False,False,1,127,5.0,8,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,10,32,4.38,8,6,False
+Redland,Entire home/apt,True,True,47,275,4.93,29,6,False
+Cotham,Entire home/apt,True,True,17,74,4.91,35,6,False
+Brislington East,Entire home/apt,True,False,1,0,5.0,11,4,True
+Lawrence Hill,Private room,False,False,2,302,5.0,45,2,False
+Easton,Entire home/apt,True,False,1,255,,0,2,False
+St George West,Private room,False,False,1,256,4.62,13,1,False
+Horfield,Entire home/apt,True,True,3,57,4.82,22,7,False
+Central,Entire home/apt,True,False,2,0,5.0,6,2,True
+Horfield,Entire home/apt,True,True,26,352,4.0,4,10,False
+Southville,Entire home/apt,True,False,2,218,4.95,19,2,False
+Lockleaze,Entire home/apt,True,False,2,0,4.9,31,4,False
+Clifton Down,Private room,False,False,1,10,4.98,41,2,False
+Lawrence Hill,Entire home/apt,True,True,7,323,4.83,12,6,False
+St George Troopers Hill,Entire home/apt,True,True,18,353,,0,8,False
+Windmill Hill,Entire home/apt,True,False,1,28,4.86,28,5,False
+Brislington West,Private room,False,False,2,351,5.0,11,2,False
+Clifton,Entire home/apt,True,False,2,153,4.94,32,2,False
+Bedminster,Entire home/apt,True,False,1,8,,0,6,False
+Southville,Private room,False,True,7,363,,0,2,False
+Southville,Shared room,False,True,7,363,,0,3,False
+Southville,Shared room,False,True,7,307,,0,5,False
+Southville,Private room,False,True,7,361,,0,1,False
+Southville,Shared room,False,True,7,363,,0,1,False
+Southville,Shared room,False,True,7,363,,0,4,False
+Central,Entire home/apt,True,True,5,58,4.56,9,6,False
+Lawrence Hill,Entire home/apt,True,False,1,287,4.58,36,2,False
+Easton,Private room,False,False,2,0,5.0,5,2,True
+Brislington West,Private room,False,True,3,146,4.75,4,2,False
+Windmill Hill,Private room,False,True,3,158,5.0,5,2,False
+Brislington West,Private room,False,True,3,160,5.0,2,2,False
+Horfield,Private room,False,False,1,82,4.97,38,2,False
+Frome Vale,Entire home/apt,True,True,3,365,,0,12,False
+Horfield,Entire home/apt,True,True,129,87,4.4,5,8,False
+Lawrence Hill,Private room,False,False,2,319,5.0,12,1,False
+Frome Vale,Entire home/apt,True,True,8,365,5.0,7,12,False
+Lawrence Hill,Private room,False,False,2,24,5.0,8,2,False
+Lawrence Hill,Entire home/apt,True,False,2,39,5.0,10,6,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,350,4.97,35,2,False
+Lockleaze,Entire home/apt,True,False,1,351,4.88,17,8,False
+Lockleaze,Entire home/apt,True,False,1,77,4.97,30,2,False
+Central,Entire home/apt,True,True,129,0,4.47,17,2,True
+Central,Entire home/apt,True,True,129,0,2.5,2,2,True
+Central,Entire home/apt,True,True,129,5,4.43,21,2,True
+Central,Entire home/apt,True,True,129,0,4.63,16,2,True
+Central,Entire home/apt,True,True,129,0,4.5,6,2,True
+Central,Entire home/apt,True,True,129,0,3.67,3,2,True
+Bishopsworth,Private room,False,False,1,214,5.0,2,2,False
+Brislington East,Entire home/apt,True,False,1,362,4.97,33,4,False
+Frome Vale,Entire home/apt,True,False,2,169,5.0,7,7,False
+Horfield,Entire home/apt,True,True,22,88,,0,8,False
+Frome Vale,Entire home/apt,True,True,3,270,5.0,2,12,False
+Bedminster,Entire home/apt,True,False,1,265,,0,5,False
+Clifton Down,Private room,False,False,1,228,5.0,10,2,False
+Southville,Entire home/apt,True,True,5,342,3.86,7,2,False
+St George West,Entire home/apt,True,False,1,0,4.67,9,5,True
+Central,Entire home/apt,True,True,3,0,4.33,36,5,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,22,82,5.0,2,8,False
+Southville,Entire home/apt,True,True,4,1,4.61,18,4,True
+Southville,Entire home/apt,True,True,4,1,4.8,15,2,True
+Southville,Entire home/apt,True,True,4,88,4.6,5,2,False
+Southville,Entire home/apt,True,True,4,92,5.0,8,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,85,4.91,11,2,False
+Bedminster,Entire home/apt,True,False,2,190,4.8,5,4,False
+Ashley,Entire home/apt,True,False,1,114,4.82,28,6,False
+Clifton,Entire home/apt,True,False,1,284,4.94,16,2,False
+Clifton,Entire home/apt,True,False,1,328,,0,11,False
+Avonmouth & Lawrence Weston,Private room,False,True,3,23,5.0,7,1,False
+Avonmouth & Lawrence Weston,Private room,False,True,3,84,5.0,5,1,False
+Lockleaze,Private room,False,False,1,67,4.73,41,1,False
+Ashley,Entire home/apt,True,False,1,62,5.0,12,2,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,365,,0,2,False
+Southville,Private room,False,False,2,141,5.0,78,1,False
+Clifton Down,Entire home/apt,True,True,3,74,4.5,4,5,False
+Central,Entire home/apt,True,False,2,324,4.95,21,6,False
+Ashley,Entire home/apt,True,True,25,0,4.0,3,4,True
+Eastville,Entire home/apt,True,False,1,313,5.0,3,6,False
+Hillfields,Entire home/apt,True,True,15,86,4.88,26,2,False
+St George West,Entire home/apt,True,False,1,249,4.91,11,2,False
+Easton,Entire home/apt,True,True,26,176,,0,11,False
+Southmead,Entire home/apt,True,True,4,363,,0,5,False
+Clifton,Entire home/apt,True,True,17,335,4.72,29,2,False
+Southville,Private room,False,False,1,0,4.94,51,2,True
+Southmead,Private room,False,True,4,364,,0,2,False
+Southmead,Private room,False,True,4,350,5.0,5,1,False
+Clifton,Entire home/apt,True,False,1,0,4.89,9,4,True
+Bishopston & Ashley Down,Entire home/apt,True,False,1,82,4.8,20,3,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,7,349,5.0,8,12,False
+Windmill Hill,Entire home/apt,True,False,1,216,4.8,5,6,False
+Central,Entire home/apt,True,True,7,347,4.4,5,2,False
+Horfield,Private room,False,False,1,361,5.0,1,1,False
+Cotham,Entire home/apt,True,True,34,0,4.63,8,6,True
+Hillfields,Entire home/apt,True,False,1,333,5.0,18,7,False
+Southmead,Entire home/apt,True,False,1,237,4.17,12,6,False
+Clifton,Entire home/apt,True,True,20,359,3.5,2,6,False
+Hengrove & Whitchurch Park,Private room,False,False,1,0,4.73,15,2,True
+Clifton,Entire home/apt,True,False,1,78,4.72,29,4,False
+Horfield,Entire home/apt,True,True,34,359,4.8,5,7,False
+Windmill Hill,Entire home/apt,True,True,18,360,5.0,2,8,False
+Hotwells & Harbourside,Entire home/apt,True,True,18,328,,0,8,False
+Central,Entire home/apt,True,True,18,305,4.75,4,6,False
+Central,Private room,False,True,20,363,4.65,17,4,False
+Central,Private room,False,True,20,364,4.64,25,4,False
+Central,Private room,False,True,20,361,4.27,22,2,False
+Cotham,Private room,False,True,20,362,3.5,2,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,63,5.0,11,7,False
+Ashley,Entire home/apt,True,False,1,173,4.93,15,2,False
+Hartcliffe & Withywood,Entire home/apt,True,True,18,1,4.57,7,10,False
+Ashley,Entire home/apt,True,True,6,269,4.78,27,6,False
+St George Central,Entire home/apt,True,False,1,220,4.91,47,4,False
+Clifton,Entire home/apt,True,False,1,156,4.42,48,4,False
+Windmill Hill,Entire home/apt,True,True,34,291,4.4,5,9,False
+Easton,Entire home/apt,True,False,1,4,4.43,7,4,True
+Bedminster,Private room,False,False,1,354,,0,1,False
+Brislington West,Private room,False,False,2,365,,0,1,False
+Eastville,Entire home/apt,True,True,8,365,5.0,5,10,False
+Clifton Down,Entire home/apt,True,False,2,0,4.67,3,5,True
+Ashley,Entire home/apt,True,False,2,339,4.82,11,4,False
+Ashley,Entire home/apt,True,False,1,365,5.0,6,4,False
+Lockleaze,Entire home/apt,True,False,1,329,5.0,7,6,False
+Frome Vale,Entire home/apt,True,False,1,317,4.71,7,4,False
+Lockleaze,Private room,False,False,1,0,4.76,21,1,True
+Southville,Entire home/apt,True,False,1,56,5.0,1,6,False
+Eastville,Entire home/apt,True,False,1,0,5.0,1,4,True
+Bedminster,Entire home/apt,True,False,1,298,4.88,8,4,False
+Southville,Entire home/apt,True,True,6,251,4.7,46,8,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,68,4.92,13,1,False
+Southville,Entire home/apt,True,False,1,290,4.97,33,6,False
+Stoke Bishop,Entire home/apt,True,False,2,279,4.91,22,11,False
+Filwood,Entire home/apt,True,False,1,338,4.84,19,4,False
+Horfield,Entire home/apt,True,True,15,48,5.0,9,12,False
+Frome Vale,Entire home/apt,True,True,4,349,4.85,13,2,False
+Hengrove & Whitchurch Park,Entire home/apt,True,False,1,323,4.9,50,2,False
+Horfield,Private room,False,False,1,361,,0,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,63,,0,4,False
+Ashley,Private room,False,False,1,257,,0,2,False
+Eastville,Entire home/apt,True,True,26,365,,0,9,False
+St George West,Entire home/apt,True,False,1,353,4.67,9,6,False
+Horfield,Private room,False,True,8,23,5.0,1,2,False
+Horfield,Entire home/apt,True,False,2,352,4.67,9,4,False
+Clifton,Entire home/apt,True,True,26,129,4.0,1,6,False
+Clifton,Entire home/apt,True,True,65,324,4.45,38,7,False
+Easton,Private room,False,False,2,156,5.0,6,2,False
+Central,Private room,False,False,1,231,4.75,4,1,False
+Brislington West,Entire home/apt,True,False,1,0,5.0,4,6,True
+Clifton Down,Entire home/apt,True,False,1,1,5.0,27,4,True
+Clifton,Entire home/apt,True,True,26,365,,0,6,False
+Hotwells & Harbourside,Entire home/apt,True,True,3,258,4.78,9,5,False
+Knowle,Entire home/apt,True,False,1,4,4.85,20,5,True
+Lockleaze,Entire home/apt,True,False,2,8,4.91,11,4,False
+Easton,Private room,False,False,1,330,,0,1,False
+Cotham,Entire home/apt,True,False,1,331,4.83,24,4,False
+Horfield,Entire home/apt,True,False,2,37,5.0,2,5,False
+Stockwood,Entire home/apt,True,False,1,337,4.88,67,3,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,0,4.87,15,5,True
+Eastville,Entire home/apt,True,True,26,365,,0,8,False
+Eastville,Entire home/apt,True,True,26,365,,0,10,False
+Eastville,Entire home/apt,True,True,26,365,,0,10,False
+Lawrence Hill,Entire home/apt,True,True,26,324,,0,9,False
+Lawrence Hill,Entire home/apt,True,True,26,365,,0,11,False
+Horfield,Entire home/apt,True,False,1,340,4.97,37,4,False
+Horfield,Entire home/apt,True,True,26,365,,0,10,False
+Clifton,Entire home/apt,True,True,33,278,4.28,39,2,False
+Clifton,Entire home/apt,True,True,33,277,4.1,10,4,False
+Clifton,Entire home/apt,True,True,33,262,5.0,1,4,False
+Ashley,Entire home/apt,True,False,2,328,5.0,1,5,False
+Lockleaze,Entire home/apt,True,False,1,365,5.0,9,12,False
+Clifton,Entire home/apt,True,True,3,167,4.91,22,6,False
+Lockleaze,Entire home/apt,True,False,1,356,5.0,14,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,255,4.98,81,2,False
+Central,Private room,False,True,12,0,5.0,2,1,True
+Windmill Hill,Private room,False,True,3,160,4.91,22,2,False
+Central,Entire home/apt,True,False,1,365,,0,2,False
+St George Central,Private room,False,False,2,202,4.0,2,2,False
+Clifton,Entire home/apt,True,False,1,248,5.0,27,6,False
+Horfield,Entire home/apt,True,True,7,342,5.0,4,4,False
+St George Central,Private room,False,False,2,249,5.0,2,2,False
+Cotham,Entire home/apt,True,False,1,305,4.88,41,3,False
+Clifton,Entire home/apt,True,True,26,365,,0,8,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,12,4.75,4,8,False
+Central,Entire home/apt,True,True,5,37,4.71,7,6,False
+Central,Entire home/apt,True,False,1,362,4.67,9,2,False
+Clifton Down,Entire home/apt,True,False,1,46,4.78,23,4,False
+Hotwells & Harbourside,Private room,False,False,2,275,4.67,3,3,False
+Southville,Entire home/apt,True,False,1,62,,0,2,False
+Clifton,Entire home/apt,True,True,25,0,4.36,11,4,True
+Easton,Private room,False,True,3,20,5.0,1,2,True
+Ashley,Entire home/apt,True,True,3,354,,0,1,False
+Hotwells & Harbourside,Entire home/apt,True,True,10,33,4.33,12,6,False
+Brislington East,Entire home/apt,True,True,3,46,5.0,13,9,False
+Bishopston & Ashley Down,Entire home/apt,True,True,129,349,4.63,16,2,False
+Bedminster,Private room,False,False,2,125,5.0,7,2,False
+Cotham,Private room,False,False,2,290,,0,1,False
+Avonmouth & Lawrence Weston,Private room,False,False,1,360,,0,2,False
+Lawrence Hill,Private room,False,True,12,313,4.1,10,1,False
+Lawrence Hill,Entire home/apt,True,True,12,0,4.0,1,2,True
+Ashley,Entire home/apt,True,False,1,327,4.88,32,2,False
+Cotham,Entire home/apt,True,False,1,47,4.89,36,3,True
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,2,342,4.8,20,4,False
+Ashley,Entire home/apt,True,True,4,0,5.0,1,3,True
+Easton,Entire home/apt,True,True,34,336,4.0,3,4,False
+Southville,Private room,False,False,1,60,5.0,17,2,False
+Clifton Down,Entire home/apt,True,True,129,248,4.89,18,2,False
+Clifton Down,Entire home/apt,True,True,129,301,4.77,22,2,False
+Clifton Down,Entire home/apt,True,True,129,79,4.76,34,6,False
+Hartcliffe & Withywood,Private room,False,False,1,298,,0,1,False
+Brislington West,Entire home/apt,True,True,3,0,4.77,39,8,True
+Bishopsworth,Entire home/apt,True,False,1,140,4.97,32,5,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,92,4.33,3,6,False
+Eastville,Entire home/apt,True,False,1,363,4.57,7,3,False
+Central,Private room,False,True,9,0,5.0,1,1,True
+Central,Entire home/apt,True,True,9,0,3.5,6,2,True
+Clifton Down,Entire home/apt,True,False,2,362,4.93,15,5,False
+Southmead,Private room,False,False,2,172,5.0,16,2,False
+Southville,Entire home/apt,True,False,1,100,,0,4,False
+Lockleaze,Entire home/apt,True,False,1,355,4.89,9,4,False
+Hartcliffe & Withywood,Entire home/apt,True,False,2,341,5.0,3,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,341,4.71,14,4,False
+Easton,Entire home/apt,True,False,1,251,4.94,35,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,91,5.0,7,5,False
+Ashley,Entire home/apt,True,False,1,301,4.69,13,4,False
+Clifton Down,Entire home/apt,True,True,22,341,4.0,8,8,False
+Cotham,Entire home/apt,True,True,17,355,4.85,20,4,False
+Cotham,Entire home/apt,True,True,17,329,4.7,20,4,False
+Cotham,Entire home/apt,True,True,17,358,4.79,14,4,False
+Bishopsworth,Entire home/apt,True,False,2,365,5.0,13,8,False
+Bishopston & Ashley Down,Private room,False,False,1,67,5.0,11,2,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,355,5.0,20,2,False
+Brislington West,Entire home/apt,True,True,129,346,4.07,15,2,False
+Brislington West,Entire home/apt,True,True,129,361,3.5,4,2,False
+Brislington West,Entire home/apt,True,True,129,352,2.0,1,2,False
+Brislington West,Entire home/apt,True,True,129,359,4.38,8,2,False
+Southmead,Entire home/apt,True,False,2,353,5.0,1,2,False
+Clifton Down,Entire home/apt,True,True,22,365,,0,8,False
+Lawrence Hill,Entire home/apt,True,True,4,172,5.0,8,2,False
+Brislington West,Entire home/apt,True,True,129,342,4.87,15,2,False
+Brislington West,Entire home/apt,True,True,129,345,5.0,5,2,False
+Lockleaze,Entire home/apt,True,True,3,61,4.83,12,4,False
+Bishopston & Ashley Down,Entire home/apt,True,True,3,75,5.0,8,4,False
+Brislington East,Entire home/apt,True,False,1,348,4.67,3,4,False
+Brislington West,Entire home/apt,True,False,1,90,4.86,7,4,False
+Clifton,Entire home/apt,True,False,1,143,5.0,27,6,False
+Hotwells & Harbourside,Entire home/apt,True,True,34,190,4.6,10,2,False
+Bedminster,Private room,False,False,2,306,4.9,10,2,False
+Lawrence Hill,Entire home/apt,True,False,1,336,4.88,17,6,False
+Clifton Down,Entire home/apt,True,True,22,322,4.6,5,6,False
+Central,Entire home/apt,True,False,2,188,,0,2,False
+Clifton,Entire home/apt,True,False,1,157,4.26,23,7,False
+Clifton,Entire home/apt,True,False,2,244,4.9,30,3,False
+Clifton,Entire home/apt,True,True,7,145,1.0,1,6,False
+Southmead,Entire home/apt,True,False,1,328,,0,2,False
+Bedminster,Entire home/apt,True,True,3,39,5.0,2,4,False
+Hotwells & Harbourside,Entire home/apt,True,True,18,350,4.6,5,10,False
+Ashley,Entire home/apt,True,True,10,0,4.67,6,2,True
+Eastville,Entire home/apt,True,True,7,361,,0,10,False
+Lawrence Hill,Entire home/apt,True,True,4,0,4.88,8,2,True
+Southville,Entire home/apt,True,True,34,4,4.81,16,4,True
+Windmill Hill,Entire home/apt,True,False,1,276,4.9,20,6,False
+Bedminster,Entire home/apt,True,False,1,48,4.92,12,6,False
+Central,Entire home/apt,True,False,2,173,4.83,6,2,False
+Bishopston & Ashley Down,Private room,False,False,2,10,5.0,2,2,False
+Avonmouth & Lawrence Weston,Private room,False,True,3,77,4.86,14,1,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,6,5.0,32,4,False
+Southville,Private room,False,True,6,157,4.92,13,2,False
+Brislington East,Entire home/apt,True,False,1,65,4.0,10,6,False
+Windmill Hill,Entire home/apt,True,False,1,86,,0,4,False
+Brislington West,Entire home/apt,True,False,1,37,4.86,14,6,False
+St George West,Private room,False,False,1,78,5.0,9,2,False
+St George Central,Entire home/apt,True,True,8,76,5.0,2,10,False
+Brislington West,Entire home/apt,True,False,2,353,4.56,9,4,False
+Brislington East,Entire home/apt,True,True,7,339,5.0,3,4,False
+Cotham,Private room,False,False,1,358,5.0,4,2,False
+Filwood,Private room,False,False,2,310,5.0,12,2,False
+St George West,Entire home/apt,True,True,34,0,4.5,2,3,True
+Central,Entire home/apt,True,True,34,294,5.0,17,4,False
+Ashley,Entire home/apt,True,True,25,0,4.47,15,4,True
+Ashley,Entire home/apt,True,True,25,70,4.79,14,6,False
+Hartcliffe & Withywood,Entire home/apt,True,False,1,178,5.0,3,4,False
+Lawrence Hill,Entire home/apt,True,False,1,344,4.46,13,4,False
+Eastville,Entire home/apt,True,True,7,58,5.0,3,10,True
+Southville,Entire home/apt,True,True,17,340,4.92,12,2,False
+Central,Entire home/apt,True,True,25,89,4.17,6,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,223,4.94,31,2,False
+Clifton,Entire home/apt,True,False,1,343,4.8,5,6,False
+Southmead,Entire home/apt,True,True,8,362,5.0,1,6,False
+Central,Entire home/apt,True,False,2,76,,0,2,False
+Hillfields,Entire home/apt,True,True,34,358,4.85,13,5,False
+Clifton Down,Entire home/apt,True,True,34,308,4.9,10,4,False
+Lawrence Hill,Entire home/apt,True,True,18,354,4.33,9,6,False
+Horfield,Entire home/apt,True,False,1,69,4.88,16,3,False
+St George Central,Entire home/apt,True,True,6,343,5.0,2,7,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,327,5.0,29,2,False
+St George Central,Entire home/apt,True,True,6,291,5.0,6,7,False
+Bishopsworth,Entire home/apt,True,False,2,365,,0,8,False
+Lawrence Hill,Private room,False,False,2,314,5.0,1,3,False
+Windmill Hill,Entire home/apt,True,True,7,359,5.0,1,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,0,5.0,7,4,True
+Easton,Entire home/apt,True,False,1,13,5.0,2,4,False
+Southmead,Entire home/apt,True,False,2,356,4.88,8,8,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,332,4.57,42,8,False
+Clifton Down,Entire home/apt,True,True,34,294,4.75,12,2,False
+Ashley,Entire home/apt,True,True,22,77,4.67,3,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,7,227,4.85,27,2,False
+Clifton Down,Entire home/apt,True,False,1,190,5.0,1,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,7,319,4.84,32,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,7,231,4.97,37,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,7,346,4.73,15,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,363,5.0,4,3,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,313,4.75,8,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,349,5.0,3,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,349,5.0,5,5,False
+Hillfields,Private room,False,True,9,356,4.85,13,12,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,276,,0,8,False
+Clifton,Entire home/apt,True,False,1,61,4.97,38,2,False
+Filwood,Entire home/apt,True,True,8,28,4.81,21,7,False
+Redland,Entire home/apt,True,True,129,1,4.8,5,4,True
+Hotwells & Harbourside,Entire home/apt,True,False,1,34,,0,4,False
+Clifton,Entire home/apt,True,True,47,132,4.93,15,4,False
+Clifton,Entire home/apt,True,True,47,135,4.89,18,2,False
+Hillfields,Private room,False,True,9,356,,0,2,False
+Hillfields,Private room,False,True,9,356,3.67,3,2,False
+Hillfields,Private room,False,True,9,356,,0,2,False
+Hillfields,Private room,False,True,9,356,,0,2,False
+Hillfields,Private room,False,True,9,356,4.29,7,2,False
+Hillfields,Private room,False,True,9,356,4.0,1,2,False
+Clifton Down,Entire home/apt,True,False,2,325,5.0,22,4,False
+Clifton Down,Entire home/apt,True,True,34,297,4.64,11,2,False
+Bishopsworth,Entire home/apt,True,False,1,324,,0,2,False
+Ashley,Entire home/apt,True,False,1,19,5.0,4,3,False
+Lawrence Hill,Entire home/apt,True,True,4,351,,0,4,False
+Knowle,Entire home/apt,True,False,1,2,5.0,1,5,True
+Clifton,Entire home/apt,True,False,1,31,4.88,8,4,False
+Horfield,Entire home/apt,True,False,1,0,5.0,6,7,True
+Clifton,Entire home/apt,True,True,25,14,4.45,11,4,False
+Henbury & Brentry,Entire home/apt,True,False,1,0,4.8,15,5,True
+Horfield,Private room,False,False,1,268,5.0,3,2,False
+Stoke Bishop,Entire home/apt,True,False,1,314,4.8,5,6,False
+Clifton Down,Entire home/apt,True,True,34,287,4.83,6,2,False
+Central,Entire home/apt,True,False,1,115,5.0,23,4,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,3,361,5.0,3,6,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,True,3,361,5.0,1,8,False
+Frome Vale,Entire home/apt,True,False,1,0,3.67,3,14,True
+Lawrence Hill,Entire home/apt,True,False,2,312,4.67,6,6,False
+Bedminster,Entire home/apt,True,False,1,0,5.0,5,2,True
+Lawrence Hill,Entire home/apt,True,False,2,308,4.45,11,6,False
+Lockleaze,Entire home/apt,True,False,1,365,,0,1,False
+Hillfields,Private room,False,False,2,320,4.78,9,2,False
+Brislington East,Entire home/apt,True,False,1,364,,0,6,False
+Filwood,Entire home/apt,True,False,1,73,4.9,20,5,False
+Bishopsworth,Private room,False,False,1,45,4.88,8,2,False
+Clifton,Entire home/apt,True,False,1,170,4.63,16,4,False
+St George Central,Private room,False,True,8,350,,0,2,False
+St George Troopers Hill,Private room,False,True,8,359,2.0,1,2,False
+St George Troopers Hill,Private room,False,True,8,359,5.0,2,1,False
+St George Troopers Hill,Private room,False,True,8,91,,0,1,False
+Brislington West,Private room,False,False,2,55,4.89,9,2,False
+Easton,Entire home/apt,True,False,1,344,4.96,25,4,False
+Clifton,Entire home/apt,True,True,22,339,5.0,4,7,False
+Clifton Down,Entire home/apt,True,True,22,341,4.75,12,9,False
+Clifton,Entire home/apt,True,True,22,365,,0,7,False
+Hengrove & Whitchurch Park,Entire home/apt,True,True,3,346,4.63,32,12,False
+Clifton Down,Entire home/apt,True,True,22,365,,0,9,False
+Southmead,Private room,False,False,1,255,4.88,16,2,False
+Eastville,Entire home/apt,True,False,1,216,4.86,7,6,False
+Knowle,Entire home/apt,True,False,1,147,,0,4,False
+Southmead,Entire home/apt,True,True,25,60,5.0,6,8,False
+Bedminster,Private room,False,False,1,358,4.79,14,2,False
+Clifton,Entire home/apt,True,False,1,10,4.92,13,4,False
+Bedminster,Private room,False,False,1,364,4.7,10,2,False
+Ashley,Entire home/apt,True,False,2,328,4.5,2,4,False
+Windmill Hill,Entire home/apt,True,True,25,88,,0,6,False
+Brislington West,Entire home/apt,True,False,2,350,5.0,3,4,False
+Central,Entire home/apt,True,False,2,10,4.0,3,2,True
+Horfield,Entire home/apt,True,True,3,76,4.69,48,6,False
+Clifton,Entire home/apt,True,False,1,169,4.67,3,4,False
+Clifton Down,Entire home/apt,True,True,3,146,,0,13,False
+Central,Entire home/apt,True,False,1,122,5.0,1,2,False
+Central,Entire home/apt,True,True,3,359,,0,2,False
+Ashley,Entire home/apt,True,True,3,348,,0,5,False
+Windmill Hill,Entire home/apt,True,False,2,54,4.0,5,3,False
+St George Central,Entire home/apt,True,True,3,352,,0,5,False
+Ashley,Entire home/apt,True,True,8,365,,0,10,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,8,365,,0,8,True
+Southville,Private room,False,True,6,155,5.0,4,2,False
+Ashley,Entire home/apt,True,True,25,68,4.2,5,4,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,157,4.86,7,4,False
+Clifton Down,Private room,False,False,1,209,4.91,43,2,False
+Lawrence Hill,Private room,False,False,1,304,4.86,22,2,False
+Eastville,Entire home/apt,True,True,7,361,,0,9,False
+Brislington West,Entire home/apt,True,False,2,304,4.38,13,4,False
+Hengrove & Whitchurch Park,Entire home/apt,True,True,7,37,,0,7,True
+St George Central,Entire home/apt,True,True,4,252,5.0,6,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,7,5.0,1,2,True
+Brislington West,Entire home/apt,True,True,26,358,5.0,1,10,False
+Southville,Entire home/apt,True,True,7,204,4.67,15,2,False
+Brislington West,Private room,False,False,2,55,4.33,3,1,False
+Ashley,Entire home/apt,True,False,1,365,5.0,1,6,False
+Central,Entire home/apt,True,True,4,0,4.58,12,2,True
+Knowle,Entire home/apt,True,True,3,264,,0,3,False
+Ashley,Private room,False,False,1,79,4.88,16,1,False
+Easton,Entire home/apt,True,True,7,358,5.0,1,4,False
+Central,Private room,False,True,4,340,5.0,6,2,False
+Brislington West,Entire home/apt,True,True,7,356,,0,4,False
+Windmill Hill,Private room,False,True,3,155,4.74,31,2,False
+Central,Entire home/apt,True,True,22,88,,0,4,False
+Easton,Private room,False,False,1,141,4.83,18,2,False
+Central,Entire home/apt,True,False,2,163,5.0,1,5,False
+Ashley,Entire home/apt,True,True,26,354,5.0,2,8,False
+Horfield,Entire home/apt,True,False,1,0,5.0,1,6,True
+Brislington West,Entire home/apt,True,False,1,318,4.86,29,2,False
+Lawrence Hill,Entire home/apt,True,True,4,198,5.0,1,4,False
+Lockleaze,Private room,False,False,1,105,4.67,3,1,False
+Stockwood,Entire home/apt,True,False,1,44,4.88,8,6,False
+Brislington West,Entire home/apt,True,False,1,308,4.92,12,5,False
+Southville,Entire home/apt,True,False,1,234,4.8,5,4,False
+Hotwells & Harbourside,Entire home/apt,True,False,1,0,5.0,3,2,True
+Bishopston & Ashley Down,Entire home/apt,True,False,1,255,4.86,7,3,False
+St George Central,Private room,False,False,1,364,,0,2,False
+St George West,Private room,False,False,2,53,5.0,10,1,False
+Easton,Private room,False,False,1,248,5.0,5,2,False
+Easton,Entire home/apt,True,False,2,143,4.89,9,10,False
+Lawrence Hill,Entire home/apt,True,True,129,18,4.0,6,4,False
+Brislington West,Entire home/apt,True,True,26,365,5.0,1,10,False
+Hillfields,Entire home/apt,True,False,1,119,5.0,5,6,False
+Horfield,Entire home/apt,True,False,2,169,4.9,10,9,False
+Bishopsworth,Entire home/apt,True,False,1,349,5.0,1,5,False
+Ashley,Entire home/apt,True,True,26,365,,0,8,False
+Bedminster,Entire home/apt,True,False,2,32,5.0,5,4,False
+Stoke Bishop,Entire home/apt,True,False,1,112,4.33,6,6,False
+Frome Vale,Entire home/apt,True,False,1,360,4.5,2,12,False
+Clifton Down,Entire home/apt,True,True,7,358,5.0,2,2,False
+Easton,Entire home/apt,True,True,7,354,,0,2,False
+Windmill Hill,Entire home/apt,True,False,1,173,5.0,6,4,False
+Stoke Bishop,Entire home/apt,True,False,2,313,5.0,2,2,False
+Lawrence Hill,Entire home/apt,True,False,1,361,5.0,2,2,False
+Ashley,Entire home/apt,True,True,7,363,5.0,1,7,False
+Easton,Entire home/apt,True,True,7,329,5.0,2,2,False
+St George Central,Entire home/apt,True,True,7,345,5.0,3,4,False
+Clifton,Entire home/apt,True,False,1,351,5.0,9,4,False
+Brislington East,Private room,False,False,1,39,5.0,5,2,False
+Frome Vale,Entire home/apt,True,False,1,339,5.0,10,2,False
+Clifton Down,Entire home/apt,True,True,34,165,4.5,6,4,False
+Bishopsworth,Entire home/apt,True,True,26,45,,0,2,True
+Bishopsworth,Entire home/apt,True,True,26,45,5.0,2,6,True
+Brislington East,Entire home/apt,True,False,1,267,,0,2,False
+Southmead,Private room,False,True,8,54,3.5,2,1,False
+Windmill Hill,Entire home/apt,True,True,26,46,3.0,2,6,True
+Hengrove & Whitchurch Park,Entire home/apt,True,False,2,364,5.0,2,7,False
+Bishopston & Ashley Down,Entire home/apt,True,True,6,168,4.89,9,6,False
+Ashley,Entire home/apt,True,True,6,164,5.0,5,5,False
+Ashley,Entire home/apt,True,True,6,173,4.2,5,4,False
+Ashley,Entire home/apt,True,True,6,168,4.75,8,4,False
+Filwood,Entire home/apt,True,False,1,349,,0,9,False
+Henbury & Brentry,Entire home/apt,True,False,2,173,5.0,3,6,False
+Easton,Private room,False,False,1,0,4.33,6,1,True
+Windmill Hill,Entire home/apt,True,False,1,67,5.0,4,4,False
+Ashley,Entire home/apt,True,True,25,0,4.88,8,2,True
+Clifton,Entire home/apt,True,True,3,234,4.0,1,6,False
+Windmill Hill,Entire home/apt,True,False,1,81,,0,4,False
+Clifton Down,Entire home/apt,True,True,28,318,,0,4,False
+Central,Entire home/apt,True,False,1,355,5.0,1,4,False
+Clifton,Entire home/apt,True,False,1,279,4.5,4,2,False
+Brislington West,Entire home/apt,True,True,26,365,,0,10,False
+Brislington East,Entire home/apt,True,True,26,312,,0,4,False
+Clifton,Entire home/apt,True,True,25,54,5.0,3,4,False
+Redland,Entire home/apt,True,False,1,302,4.64,11,4,False
+Ashley,Entire home/apt,True,False,1,4,5.0,7,6,True
+Clifton,Entire home/apt,True,True,4,109,5.0,5,2,False
+Horfield,Entire home/apt,True,True,34,144,4.5,4,10,False
+Stockwood,Private room,False,False,2,114,4.4,5,3,False
+Eastville,Entire home/apt,True,False,1,351,5.0,2,9,False
+Avonmouth & Lawrence Weston,Private room,False,False,2,364,5.0,5,1,False
+Ashley,Entire home/apt,True,True,6,172,,0,3,False
+Redland,Entire home/apt,True,True,6,161,4.33,6,3,False
+Bedminster,Entire home/apt,True,True,6,349,4.62,13,8,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,351,5.0,3,3,False
+Eastville,Entire home/apt,True,False,1,79,,0,4,False
+Central,Entire home/apt,True,True,129,38,4.0,3,4,False
+Southville,Entire home/apt,True,True,7,25,4.75,12,5,False
+Southville,Private room,False,False,1,0,4.0,29,2,True
+Bishopston & Ashley Down,Entire home/apt,True,False,1,10,,0,12,True
+Stoke Bishop,Entire home/apt,True,False,1,248,5.0,10,6,False
+St George Troopers Hill,Entire home/apt,True,True,7,353,5.0,2,4,False
+Frome Vale,Entire home/apt,True,False,2,162,5.0,1,6,False
+Filwood,Entire home/apt,True,False,1,365,5.0,1,5,False
+Redland,Entire home/apt,True,True,6,297,4.85,13,10,False
+Westbury-on-Trym & Henleaze,Private room,False,True,15,353,5.0,2,2,False
+Westbury-on-Trym & Henleaze,Private room,False,True,15,64,5.0,2,3,False
+Westbury-on-Trym & Henleaze,Private room,False,True,15,84,3.0,1,2,False
+Westbury-on-Trym & Henleaze,Private room,False,True,15,357,5.0,4,2,False
+Filwood,Entire home/apt,True,False,1,346,5.0,5,8,False
+Ashley,Private room,False,False,2,81,5.0,1,1,False
+Westbury-on-Trym & Henleaze,Private room,False,True,15,90,4.67,3,2,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,15,63,5.0,1,11,False
+Bishopsworth,Entire home/apt,True,False,1,329,5.0,3,4,False
+Clifton Down,Entire home/apt,True,True,129,0,5.0,1,2,True
+Hartcliffe & Withywood,Private room,False,False,1,53,,0,2,False
+Brislington West,Entire home/apt,True,True,3,345,5.0,3,6,False
+Hartcliffe & Withywood,Entire home/apt,True,False,2,341,,0,3,False
+Hillfields,Private room,False,False,2,347,5.0,7,1,False
+Cotham,Private room,False,False,1,350,,0,2,False
+Southville,Entire home/apt,True,False,1,212,4.0,1,4,False
+Clifton Down,Entire home/apt,True,False,1,108,,0,4,False
+Clifton,Entire home/apt,True,False,1,351,5.0,12,2,False
+Hillfields,Entire home/apt,True,False,1,337,5.0,7,8,False
+Clifton Down,Entire home/apt,True,False,1,261,4.87,23,2,False
+Easton,Private room,False,False,1,0,5.0,1,2,True
+Southmead,Entire home/apt,True,True,9,187,5.0,1,4,False
+Ashley,Private room,False,True,6,17,5.0,12,10,False
+Southville,Entire home/apt,True,False,1,28,5.0,7,4,False
+Brislington East,Entire home/apt,True,False,2,363,,0,2,False
+Eastville,Entire home/apt,True,False,1,134,5.0,8,10,False
+Clifton Down,Entire home/apt,True,True,129,260,3.75,4,2,False
+Ashley,Private room,False,True,6,266,4.73,15,2,False
+Ashley,Private room,False,True,6,265,5.0,13,2,False
+Ashley,Private room,False,True,6,269,5.0,6,2,False
+Ashley,Private room,False,True,6,267,5.0,6,2,False
+Ashley,Private room,False,True,6,267,5.0,11,2,False
+Frome Vale,Entire home/apt,True,True,34,312,5.0,5,2,False
+Stockwood,Private room,False,False,2,293,5.0,6,1,False
+Ashley,Private room,False,False,1,173,5.0,1,1,False
+Bishopsworth,Entire home/apt,True,False,1,8,5.0,3,2,False
+Bishopsworth,Private room,False,False,1,280,,0,1,False
+Henbury & Brentry,Entire home/apt,True,False,2,143,4.67,3,6,False
+Lawrence Hill,Entire home/apt,True,False,1,262,4.0,1,2,False
+Hengrove & Whitchurch Park,Entire home/apt,True,True,3,61,5.0,3,6,False
+Easton,Entire home/apt,True,False,1,350,5.0,8,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,False,1,109,5.0,2,3,False
+Clifton,Entire home/apt,True,True,20,333,5.0,1,6,False
+Redland,Entire home/apt,True,False,1,252,4.75,4,2,False
+St George West,Entire home/apt,True,False,1,13,4.5,2,2,False
+Ashley,Entire home/apt,True,False,2,363,,0,6,False
+Clifton,Entire home/apt,True,False,2,88,5.0,5,2,False
+Clifton Down,Entire home/apt,True,True,28,364,,0,6,False
+Clifton Down,Entire home/apt,True,True,28,364,,0,5,False
+Horfield,Entire home/apt,True,False,1,353,,0,5,False
+Windmill Hill,Entire home/apt,True,False,1,267,,0,2,False
+Redland,Entire home/apt,True,True,25,341,5.0,2,2,False
+Clifton,Entire home/apt,True,False,2,75,5.0,8,2,False
+Horfield,Entire home/apt,True,False,1,363,4.4,10,3,False
+Eastville,Entire home/apt,True,False,1,54,3.86,7,4,False
+Horfield,Private room,False,True,3,141,5.0,6,2,False
+Cotham,Entire home/apt,True,False,1,34,5.0,2,4,False
+Eastville,Entire home/apt,True,False,2,1,5.0,1,4,True
+Horfield,Private room,False,True,3,186,4.82,11,2,False
+Horfield,Private room,False,True,3,349,4.9,10,1,False
+Avonmouth & Lawrence Weston,Private room,False,True,3,59,,0,4,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,340,,0,6,False
+Lockleaze,Entire home/apt,True,False,1,241,,0,6,False
+Hengrove & Whitchurch Park,Private room,False,False,1,354,5.0,9,1,False
+Clifton,Entire home/apt,True,True,3,290,,0,8,False
+Ashley,Entire home/apt,True,False,1,343,4.5,4,2,False
+Eastville,Entire home/apt,True,True,3,270,,0,9,False
+Lawrence Hill,Entire home/apt,True,True,26,203,5.0,1,9,False
+Westbury-on-Trym & Henleaze,Entire home/apt,True,True,17,356,,0,2,False
+Clifton,Entire home/apt,True,True,25,87,,0,2,False
+St George West,Entire home/apt,True,False,1,44,4.5,2,4,False
+Filwood,Entire home/apt,True,False,1,365,5.0,3,6,False
+Central,Entire home/apt,True,False,1,50,,0,4,False
+St George Troopers Hill,Entire home/apt,True,True,18,324,,0,11,False
+Avonmouth & Lawrence Weston,Entire home/apt,True,False,1,163,5.0,1,6,False
+St George West,Entire home/apt,True,False,1,311,5.0,1,6,False
+Windmill Hill,Entire home/apt,True,True,26,365,,0,4,False
+Cotham,Private room,False,False,1,318,4.94,16,2,False
+Eastville,Entire home/apt,True,True,7,337,5.0,1,6,False
+Ashley,Entire home/apt,True,False,1,222,,0,2,False
+Central,Entire home/apt,True,True,3,123,3.0,1,2,False
+St George Central,Entire home/apt,True,False,1,350,4.8,5,6,False
+Filwood,Entire home/apt,True,False,1,346,5.0,2,14,False
+Eastville,Entire home/apt,True,True,18,312,,0,16,False
+Redland,Entire home/apt,True,True,7,49,,0,4,False
+Stockwood,Entire home/apt,True,True,3,83,4.0,3,13,False
+Southville,Entire home/apt,True,True,3,117,,0,7,False
+Clifton,Entire home/apt,True,False,1,109,,0,8,False
+Central,Entire home/apt,True,True,3,129,3.0,1,4,False
+Ashley,Private room,False,False,2,43,,0,2,False
+Central,Entire home/apt,True,False,1,359,5.0,1,4,False
+Windmill Hill,Private room,False,True,3,152,5.0,11,2,False
+Bedminster,Entire home/apt,True,False,1,336,5.0,2,5,False
+Lawrence Hill,Private room,False,True,7,279,,0,2,False
+Southmead,Entire home/apt,True,True,22,76,5.0,1,10,False
+Ashley,Private room,False,False,1,30,5.0,4,2,False
+St George Troopers Hill,Entire home/apt,True,False,2,349,,0,2,False
+Henbury & Brentry,Entire home/apt,True,True,7,240,4.0,1,4,False
+Ashley,Private room,False,False,1,94,5.0,2,4,False
+Easton,Entire home/apt,True,False,1,253,,0,7,False
+Clifton,Private room,False,False,1,80,5.0,2,1,False
+Lockleaze,Entire home/apt,True,False,1,351,,0,3,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,363,,0,3,False
+Hotwells & Harbourside,Entire home/apt,True,False,2,354,2.0,1,5,False
+Hillfields,Entire home/apt,True,True,15,44,4.86,7,3,False
+Hotwells & Harbourside,Entire home/apt,True,True,47,320,,0,8,False
+Cotham,Entire home/apt,True,False,1,346,,0,2,False
+St George Troopers Hill,Entire home/apt,True,False,1,88,,0,7,False
+Bedminster,Private room,False,False,2,30,5.0,1,1,False
+Central,Entire home/apt,True,False,1,70,5.0,1,6,False
+Easton,Private room,False,False,1,74,5.0,1,2,False
+Easton,Entire home/apt,True,False,2,252,,0,4,False
+Southville,Entire home/apt,True,False,1,339,,0,4,False
+Southmead,Private room,False,True,3,31,,0,1,False
+Brislington West,Private room,False,False,1,328,,0,1,False
+Frome Vale,Entire home/apt,True,False,1,365,,0,5,False
+Ashley,Entire home/apt,True,False,1,131,,0,2,False
+Clifton,Entire home/apt,True,True,47,122,,0,6,False
+Southville,Private room,False,True,6,150,5.0,3,2,False
+Frome Vale,Private room,False,False,1,76,,0,1,False
+Lawrence Hill,Entire home/apt,True,False,2,347,,0,2,False
+Clifton Down,Entire home/apt,True,True,34,166,,0,2,False
+Stockwood,Entire home/apt,True,True,129,24,,0,4,False
+Southville,Private room,False,True,6,339,,0,2,False
+Easton,Entire home/apt,True,False,2,308,,0,10,False
+Hotwells & Harbourside,Entire home/apt,True,True,34,160,,0,8,False
+Central,Entire home/apt,True,True,3,312,,0,6,False
+Lawrence Hill,Entire home/apt,True,True,4,53,,0,4,False
+Brislington East,Entire home/apt,True,False,1,262,,0,2,False
+Clifton,Entire home/apt,True,True,3,339,,0,2,False
+Bishopston & Ashley Down,Entire home/apt,True,False,1,337,,0,6,False
+Hillfields,Private room,False,False,1,357,,0,1,False
+Southville,Entire home/apt,True,True,6,179,,0,6,False
+Southville,Private room,False,True,6,351,,0,4,False
+Ashley,Entire home/apt,True,False,1,355,,0,2,False
+Ashley,Entire home/apt,True,False,2,362,,0,6,False
+Easton,Entire home/apt,True,True,25,117,,0,2,False
+Redland,Private room,False,True,3,90,,0,1,False
+Filwood,Private room,False,False,1,357,,0,2,False
+Ashley,Private room,False,False,1,281,,0,2,False
+Bedminster,Entire home/apt,True,True,18,176,,0,14,False
